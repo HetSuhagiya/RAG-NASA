@@ -1,0 +1,2650 @@
+[
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 1,
+    "section_path": [],
+    "page_title": null,
+    "blocks": []
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 2,
+    "section_path": [],
+    "page_title": null,
+    "blocks": []
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 3,
+    "section_path": [
+      "Introduction",
+      "7 Things to Know About Ingenuity"
+    ],
+    "page_title": "Introduction",
+    "blocks": [
+      {
+        "kind": "H1",
+        "text": "Introduction",
+        "source_indices": [
+          1
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "NASA’s Ingenuity Mars Helicopter is the first aircraft humanity has sent to another planet to attempt powered, controlled flight. If its experimental flight test program succeeds, the data returned could benefit future explorations of the Red Planet – including those by astronauts – by adding the aerial dimension, which is not available today.",
+        "source_indices": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "While Ingenuity is a technology experiment that is separate from the rover’s science mission, the helicopter launched to Mars on July 30, 2020, attached to the belly of NASA’s Mars 2020 Perseverance rover. They will land together in Jezero Crater on Feb. 18, 2021.",
+        "source_indices": [
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "For more on the Perseverance rover, visit go.nasa.gov/perseverance-landing-press-kit",
+        "source_indices": [
+          10
+        ]
+      },
+      {
+        "kind": "H2",
+        "text": "7 Things to Know About Ingenuity",
+        "source_indices": [
+          2
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "NASA’s Ingenuity Mars Helicopter is small but mighty. In a mere six years, it went from being an implausible prospect to a 4-pound (1.8-kg), space-certified companion to Mars aboard the Perseverance rover. And when Ingenuity arrives at Mars, it will aim to push the limits of flight. Here are seven things you should know about Ingenuity:",
+        "source_indices": [
+          21,
+          22,
+          23,
+          24
+        ]
+      },
+      {
+        "kind": "H3",
+        "text": "1. Ingenuity is an experimental flight test.",
+        "source_indices": [
+          25
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ingenuity is what is known as a technology demonstration",
+        "source_indices": [
+          11
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "– a project that seeks to test a new capability for the first time, with limited scope. Previous groundbreaking technology demonstrations include the Mars Pathfinder rover, Sojourner, and the Mars Cube One (MarCO) CubeSats that flew by Mars in 2018.",
+        "source_indices": [
+          12,
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The helicopter does not carry science instruments and is a ride-along on the Mars 2020 Perseverance mission. Ingenuity’s objective is an engineering one: to demonstrate rotorcraft flight in the extremely thin atmosphere of Mars.",
+        "source_indices": [
+          17,
+          18,
+          19,
+          20
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 4,
+    "section_path": [
+      "Introduction",
+      "7 Things to Know About Ingenuity"
+    ],
+    "page_title": null,
+    "blocks": [
+      {
+        "kind": "H3",
+        "text": "2. Ingenuity will attempt the first powered, controlled flight on another planet – a feat with a high degree of difficulty.",
+        "source_indices": [
+          21,
+          22
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Mars has beyond bone-chilling temperatures, with nights as cold as minus 130 degrees Fahrenheit (minus 90 degrees Celsius) at Jezero Crater. These temperatures will push the original design limits of the off-the-shelf parts used in Ingenuity. Tests on Earth at the predicted temperatures indicate they should work as designed, but the team is looking forward to the real test at Mars. One of Ingenuity’s first objectives when it gets to the Red Planet is just to survive the frigid Martian night for the first time.",
+        "source_indices": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Mars has a rarefied atmosphere – just about 1% of the density of our atmosphere on Earth. Because the Mars atmosphere is so much less dense, Ingenuity is designed to be light, with rotor blades that are much larger and spin much faster than what would be required for a helicopter of Ingenuity’s mass on Earth. Mars does give the helicopter a little help: The gravity there is only about one-third that of Earth’s. That means slightly more mass can be lifted at a given spin rate.",
+        "source_indices": [
+          25,
+          26,
+          27,
+          28,
+          29
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ingenuity will attempt up to five test flights within a 30-Martian-day (31-Earth-day) demonstration window.",
+        "source_indices": [
+          30
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Its pioneering aspirations are similar to those of the Wright brothers’ Flyer, which achieved the first powered, controlled flight on Earth.",
+        "source_indices": [
+          31,
+          32
+        ]
+      },
+      {
+        "kind": "H3",
+        "text": "3. Ingenuity relies upon the Mars 2020 Perseverance spacecraft for safe passage to Mars and for operations on the Red Planet’s surface.",
+        "source_indices": [
+          23,
+          24
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ingenuity is nestled up sideways under the belly of the Perseverance rover, with a cover to protect it from the debris kicked up during landing. Both the rover and the helicopter are safely ensconced inside a clamshell-like entry capsule during the 293-million-mile (471-million-kilometer) journey to Mars. The power system on the Mars 2020 spacecraft periodically charges Ingenuity’s batteries on the way there.",
+        "source_indices": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "To reach the Martian surface, Ingenuity rides along on Perseverance’s entry, descent, and landing system, which features a supersonic parachute, new “brains” for avoiding hazards autonomously, and components for the maneuver known as the sky crane. Only about 50% of the attempts to land on Mars, by any space agency, have been successful.",
+        "source_indices": [
+          33,
+          34,
+          35,
+          36
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 5,
+    "section_path": [
+      "Introduction",
+      "7 Things to Know About Ingenuity"
+    ],
+    "page_title": null,
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "Once a suitable site to deploy the helicopter is found, the rover’s Mars Helicopter Delivery System will shed the landing cover, rotate the helicopter to a legs-down configuration, and gently drop Ingenuity on the surface in the first few months after landing. Throughout the helicopter’s commissioning and flight test campaign, the rover will assist in communications back and forth from Earth. The rover team also plans to collect some images of Ingenuity.",
+        "source_indices": [
+          32,
+          33,
+          34,
+          35,
+          36
+        ]
+      },
+      {
+        "kind": "H3",
+        "text": "4. Ingenuity is smart for a small robot.",
+        "source_indices": [
+          30
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Delays are an inherent part of communicating with spacecraft across interplanetary distances, which means the helicopter’s flight controllers at JPL won’t be able to control the helicopter with a joystick or to look at engineering data or images from each flight until well after the flight takes place.",
+        "source_indices": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Therefore, Ingenuity will make some of its own decisions, based on parameters set by its engineers on Earth. Ingenuity has a kind of programmable thermostat, for instance, that will keep it warm on Mars. During flight, Ingenuity will analyze sensor data and images of the terrain to ensure it stays on the flight path programmed by project engineers.",
+        "source_indices": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "kind": "H3",
+        "text": "5. Ingenuity has already demonstrated feats of engineering.",
+        "source_indices": [
+          31
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "It took humankind centuries and a lot of trial and error to figure out how to fly planes and helicopters on Earth. In careful steps over six years, engineers on the Ingenuity team were able to demonstrate that it was possible to build something ultra-lightweight that could generate enough lift in Mars’ thin atmosphere to take off from the ground, and that could operate and survive autonomously in the challenging Martian environment. These accomplishments have already pushed the boundaries of flight.",
+        "source_indices": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ingenuity has now survived the dynamic environment around launch and proved it can charge its off-the-shelf batteries in space. Flying over the surface of Mars will confirm results from flight tests performed in special space simulation chambers and provide insights into operating a helicopter on Mars.",
+        "source_indices": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 6,
+    "section_path": [
+      "Introduction",
+      "7 Things to Know About Ingenuity"
+    ],
+    "page_title": null,
+    "blocks": [
+      {
+        "kind": "H3",
+        "text": "6. The Ingenuity team counts success one step at a time.",
+        "source_indices": [
+          33
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Given Ingenuity’s experimental nature, the team has a long list of milestones the helicopter must pass before it can take off and land in the spring of 2021. The team will celebrate each milestone:",
+        "source_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Surviving the cruise to Mars and landing on the Red Planet",
+        "source_indices": [
+          6,
+          7
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Safely deploying to the surface from the belly of the Perseverance rover",
+        "source_indices": [
+          8,
+          9
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Autonomously keeping warm through the intensely cold Martian nights",
+        "source_indices": [
+          10,
+          11
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Autonomously charging itself with its solar panel",
+        "source_indices": [
+          12
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Successfully communicating to and from the helicopter via a subsystem known as the Mars Helicopter Base Station on the rover",
+        "source_indices": [
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "If the first experimental flight test on another planet is successful, the Ingenuity team will attempt more test flights.",
+        "source_indices": [
+          16,
+          17
+        ]
+      },
+      {
+        "kind": "H3",
+        "text": "7. If Ingenuity succeeds, future Mars exploration could include an ambitious aerial dimension.",
+        "source_indices": [
+          30,
+          31
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ingenuity is intended to demonstrate technologies needed for flying in the Martian atmosphere. If successful, these technologies could enable other advanced robotic flying vehicles that might be part of future robotic and human missions to Mars. Possible uses of a future helicopter on Mars include offering a unique viewpoint not provided by current orbiters high overhead, or by rovers and landers on the ground; high-definition images and reconnaissance for robots or humans; and access to terrain that is difficult for rovers to reach. A future helicopter could even help carry light but vital payloads from one site to another.",
+        "source_indices": [
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 7,
+    "section_path": [
+      "Media Services"
+    ],
+    "page_title": "Media Services",
+    "blocks": [
+      {
+        "kind": "H1",
+        "text": "Media Services",
+        "source_indices": [
+          1
+        ]
+      },
+      {
+        "kind": "H2",
+        "text": "Media Contacts",
+        "source_indices": [
+          2
+        ]
+      },
+      {
+        "kind": "H4",
+        "text": "Policy/Program Management",
+        "source_indices": [
+          3
+        ]
+      },
+      {
+        "kind": "caption",
+        "text": "NASA Headquarters, Washington",
+        "source_indices": [
+          6
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Grey Hautaluoma 202-358-0668 grey.hautaluoma-1@nasa.gov",
+        "source_indices": [
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Alana Johnson 202-358-1501 alana.r.johnson@nasa.gov",
+        "source_indices": [
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Joshua Handal 202-358-2307 joshua.a.handal@nasa.gov",
+        "source_indices": [
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "kind": "H4",
+        "text": "Ingenuity Mars Helicopter Technology Demonstration",
+        "source_indices": [
+          4,
+          5
+        ]
+      },
+      {
+        "kind": "caption",
+        "text": "NASA’s Jet Propulsion Laboratory, Southern California",
+        "source_indices": [
+          7
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "DC Agle 818-393-9011 agle@jpl.nasa.gov",
+        "source_indices": [
+          17,
+          18,
+          19
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Andrew Good 818-393-2433 626-840-4291 (cell) andrew.c.good@jpl.nasa.gov",
+        "source_indices": [
+          20,
+          21,
+          22,
+          23
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Jia-Rui Cook 818-354-0724 626-524-6483 (cell) jccook@jpl.nasa.gov",
+        "source_indices": [
+          24,
+          25,
+          26,
+          27
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 8,
+    "section_path": [
+      "Media Services"
+    ],
+    "page_title": null,
+    "blocks": [
+      {
+        "kind": "H2",
+        "text": "Products and Events",
+        "source_indices": [
+          1
+        ]
+      },
+      {
+        "kind": "H3",
+        "text": "News Releases, Features, and Status Reports",
+        "source_indices": [
+          29
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "News, updates, and other information about the Ingenuity Mars Helicopter will be available at nasa.gov/mars and the Ingenuity website.",
+        "source_indices": [
+          2,
+          3
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The latest information about landing activities can be found on the Perseverance rover’s landing page.",
+        "source_indices": [
+          4
+        ]
+      },
+      {
+        "kind": "H3",
+        "text": "Video and Images",
+        "source_indices": [
+          30
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Two Ingenuity Mars Helicopter media reels are available in the NASA Image and Video Library: animations and b-roll.",
+        "source_indices": [
+          5,
+          6
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ingenuity image and video galleries are available at NASA’s Mars site and Planetary Photojournal.",
+        "source_indices": [
+          7
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "A collection of Perseverance rover and Ingenuity Mars Helicopter videos is also available at https://vimeo. com/showcase/7377243.",
+        "source_indices": [
+          8,
+          9
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The NASA image use policy is available here. The JPL image use policy is available here.",
+        "source_indices": [
+          10,
+          11
+        ]
+      },
+      {
+        "kind": "H3",
+        "text": "Media Events",
+        "source_indices": [
+          31
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The most current information about upcoming Mars 2020 Perseverance rover and Ingenuity Mars Helicopter media events and where they may be viewed can be found in the Perseverance landing toolkit. More information on NASA TV and streaming channels can be found below in the Watch Online section.",
+        "source_indices": [
+          12,
+          13,
+          14
+        ]
+      },
+      {
+        "kind": "H4",
+        "text": "Briefings and Availabilities",
+        "source_indices": [
+          32
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "A virtual news conference previewing the Mars landing will take place on Jan. 27, 2021, at 4:30 p.m. EST (1:30 p.m. PST). Members of the media may dial into a telecon line to ask questions by contacting Rexana Vizza, rexana.v.vizza@jpl.nasa.gov. Members of the public can submit questions via social media with the tag #CountdownToMars.",
+        "source_indices": [
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "A pre-landing news conference including the helicopter is scheduled for Feb. 16, 2021, 1 p.m. EST (10 a.m. PST), originating from NASA’s Jet Propulsion Laboratory in Southern California. Because of the ongoing coronavirus pandemic, media participation in these briefings will be virtual. Members of the media interested in asking questions during the briefing should contact Rexana Vizza, rexana.v.vizza@jpl.nasa.gov.",
+        "source_indices": [
+          19,
+          20,
+          21,
+          22
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "A post-landing news conference at JPL is expected to begin approximately one and a half hours after landing.",
+        "source_indices": [
+          23,
+          24
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Additional news conferences after landing will be scheduled as events warrant. All news briefings will be broadcast and livestreamed.",
+        "source_indices": [
+          25,
+          26
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Interviews with mission team members may be arranged by calling the JPL newsroom at 818-354-5011 or filling out the form at https://bit.ly/mars-landing-media.",
+        "source_indices": [
+          27,
+          28
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 9,
+    "section_path": [
+      "Media Services"
+    ],
+    "page_title": null,
+    "blocks": [
+      {
+        "kind": "H4",
+        "text": "Live Landing Feed",
+        "source_indices": [
+          18
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "A live video feed of key landing activities and commentary from the mission control areas at JPL will be broadcast. This live commentary show is expected to begin at 2:15 p.m. EST (11:15 a.m. PST) and last for about two hours.",
+        "source_indices": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "A Spanish-language simulcast will also be available on the NASA en Español YouTube channel and the @ NASA_es social media accounts",
+        "source_indices": [
+          4,
+          5
+        ]
+      },
+      {
+        "kind": "H4",
+        "text": "On-Site Media Logistics",
+        "source_indices": [
+          19
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "News media representatives who would like to cover the Mars 2020 Perseverance and Ingenuity Mars Helicopter landing in person at JPL must be accredited in advance. All accreditation requests should be submitted to Rexana Vizza, rexana.v.vizza@jpl.nasa.gov.",
+        "source_indices": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Due to the ongoing COVID-19 pandemic, JPL will be credentialing a limited number of media for on-site access. State and local restrictions, as well as federal guidelines, will determine the scope of and rules for in-person activities and are subject to change. Only U.S. citizens or green card holders representing U.S. media outlets and U.S.-based reporters for international outlets will be considered for credentials. Requests must have been submitted by Jan. 14, 2021, to Rexana Vizza, rexana.v.vizza@jpl.nasa.gov.",
+        "source_indices": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "NASA will provide ample opportunities for members of the media to cover the landing remotely, including virtual participation in news briefings.",
+        "source_indices": [
+          14,
+          15
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Members of the media interested in in-person interviews with mission team members (subject to coronavirus restrictions) may call the JPL newsroom at 818-354-5011.",
+        "source_indices": [
+          16,
+          17
+        ]
+      },
+      {
+        "kind": "H2",
+        "text": "How to Watch (Live and On Demand)",
+        "source_indices": [
+          20
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "News briefings and landing commentary will be livestreamed on NASA TV, NASA.gov/live, and YouTube. com/NASA. On-demand recordings will also be available after the live events have finished on YouTube. Any additional feeds or streams will be listed in the Watch Online section of the Mars 2020 Perseverance mission website.",
+        "source_indices": [
+          21,
+          22,
+          23,
+          24
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "NASA TV channels are digital C-band signals carried by QPSK/DVB-S modulation on satellite Galaxy-13, transponder 11, at 127 degrees west longitude, with a downlink frequency of 3920 MHz, vertical polarization, data rate of 38.80 MHz, symbol rate of 28.0681 Mbps and 3/4 FEC. A Digital Video Broadcast-compliant Integrated Receiver Decoder is needed for reception. For more information about NASA TV’s programming schedule, visit http://www.nasa.gov/ntv.",
+        "source_indices": [
+          25,
+          26,
+          27,
+          28,
+          29
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "A clean feed of mission activities will also be available on the NASA TV media channel and YouTube.com/ JPLRaw.",
+        "source_indices": [
+          30,
+          31
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 10,
+    "section_path": [
+      "Media Services"
+    ],
+    "page_title": null,
+    "blocks": [
+      {
+        "kind": "H4",
+        "text": "Eyes on the Solar System",
+        "source_indices": [
+          3
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Follow the journey of the Mars 2020 Perseverance spacecraft with Ingenuity inside in real time through NASA’s Eyes on the Solar System.",
+        "source_indices": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "H3",
+        "text": "Additional Resources on the Web",
+        "source_indices": [
+          13
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Online and PDF versions of this press kit are available online at go.nasa.gov/ingenuity-press-kit.",
+        "source_indices": [
+          4
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The Mars 2020 Perseverance press kit is available online at go.nasa.gov/perseverance-landing-press-kit.",
+        "source_indices": [
+          5
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Additional information about the Ingenuity is available on the Mars Helicopter page.",
+        "source_indices": [
+          6
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "A 3D model of the helicopter is also available.",
+        "source_indices": [
+          7
+        ]
+      },
+      {
+        "kind": "H3",
+        "text": "Social Media",
+        "source_indices": [
+          14
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Join the conversation and get mission updates about the Ingenuity Mars Helicopter, the Perseverance rover, JPL, and NASA via these accounts:",
+        "source_indices": [
+          8,
+          9
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Twitter: @NASAPersevere, @NASAJPL, @NASAMars, @NASA Facebook: /NASAPersevere, /NASAJPL, /NASAMars, /NASA Instagram: @NASAJPL, @NASA",
+        "source_indices": [
+          10,
+          11,
+          12
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 11,
+    "section_path": [
+      "Quick Facts"
+    ],
+    "page_title": "Quick Facts",
+    "blocks": [
+      {
+        "kind": "H1",
+        "text": "Quick Facts",
+        "source_indices": [
+          1
+        ]
+      },
+      {
+        "kind": "H2",
+        "text": "Helicopter Names",
+        "source_indices": [
+          4
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ingenuity Mars Helicopter, submitted by Vaneeza Rupani of Tuscaloosa County High School in Northport, Alabama.",
+        "source_indices": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 12,
+    "section_path": [
+      "Quick Facts"
+    ],
+    "page_title": null,
+    "blocks": [
+      {
+        "kind": "H2",
+        "text": "Spacecraft",
+        "source_indices": [
+          13
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Weight: About 4.0 pounds (1.8 kilograms) on Earth, and about 1.5 pounds (0.68 kilograms) on Mars",
+        "source_indices": [
+          2
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Height: 1.6 feet (0.49 meters)",
+        "source_indices": [
+          3
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Rotor system: Four specially made carbon fiber blades arranged into two 4-foot-long (1.2-meter-long) counter-rotating rotors that spin at roughly 2,400 rpm",
+        "source_indices": [
+          4,
+          5
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Fuselage (body) dimensions: 5.4 inches by 7.7 inches by 6.4 inches (13.6 centimeters by 19.5 centimeters by 16.3 centimeters); four carbon composite landing legs, each 1.26 feet (0.384 meters) long, giving the helicopter about 5 inches (13 centimeters) of clearance above the ground",
+        "source_indices": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Power: Solar array on top of the rotor system charges six lithium-ion batteries",
+        "source_indices": [
+          9
+        ]
+      },
+      {
+        "kind": "H3",
+        "text": "Cameras",
+        "source_indices": [
+          1
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Two cameras on Ingenuity: One color with a horizon-facing view for terrain images and one black-and-white for navigation.",
+        "source_indices": [
+          10,
+          11
+        ]
+      },
+      {
+        "kind": "H2",
+        "text": "Launch",
+        "source_indices": [
+          19
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Launch: July 30, 2020, 7:50 a.m. EDT (4:50 a.m. PDT)",
+        "source_indices": [
+          14
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Launch site: Space Launch Complex 41, Cape Canaveral Air Force Station, Florida",
+        "source_indices": [
+          15
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Launch vehicle: United Launch Alliance (ULA) Atlas V 541",
+        "source_indices": [
+          16
+        ]
+      },
+      {
+        "kind": "H4",
+        "text": "Spacecraft’s distance to travel from Earth to Mars (July 30 launch): 293 million miles (471",
+        "source_indices": [
+          17
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "million kilometers)",
+        "source_indices": [
+          18
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 13,
+    "section_path": [
+      "Quick Facts"
+    ],
+    "page_title": null,
+    "blocks": [
+      {
+        "kind": "H2",
+        "text": "Surface Mission",
+        "source_indices": [
+          10
+        ]
+      },
+      {
+        "kind": "H2",
+        "text": "Mars",
+        "source_indices": [
+          23
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Time of Mars landing: Feb. 18, 2021, 3:55 p.m. EST (12:55 p.m. PST). The time of day at the landing site will be 3:53 p.m. local mean solar time.",
+        "source_indices": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Landing site: Jezero Crater, about 18 degrees latitude, 77 degrees longitude",
+        "source_indices": [
+          5,
+          6
+        ]
+      },
+      {
+        "kind": "H4",
+        "text": "Ingenuity flight test program duration: Up to 30",
+        "source_indices": [
+          7
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Martian days (about 31 Earth days)",
+        "source_indices": [
+          8
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Size: Approximately half the diameter of Earth but twice the diameter of Earth’s Moon. As a desert planet, Mars has roughly the same amount of surface area as the dry land on Earth.",
+        "source_indices": [
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Mass: About 10% of Earth’s",
+        "source_indices": [
+          16
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Gravity: About 38% as strong as Earth’s",
+        "source_indices": [
+          17
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Orbit: Elliptical and about 1.5 times farther from the Sun than Earth is (about 141.5 million miles or 227.7 million kilometers from the Sun, on average)",
+        "source_indices": [
+          18,
+          19,
+          20
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Year: One Mars year (one revolution around the Sun) takes 687 Earth days",
+        "source_indices": [
+          21,
+          22
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 14,
+    "section_path": [
+      "Quick Facts"
+    ],
+    "page_title": null,
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "Day: One Mars day, or sol (one rotation), is 24 hours, 39 minutes, 35 seconds long.",
+        "source_indices": [
+          2
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Atmosphere: About 1% the density of Earth’s atmosphere at the surface",
+        "source_indices": [
+          3
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Temperature: Surface temperature averages minus 64 degrees Fahrenheit (minus 53 degrees Celsius); varies from minus 199 Fahrenheit (minus 128 Celsius) during a polar night to 80 Fahrenheit (27 Celsius) midday at the equator at closest point in orbit to Sun",
+        "source_indices": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Distance from Earth on Feb. 18, 2021: 127 million miles (205 million kilometers)",
+        "source_indices": [
+          7
+        ]
+      },
+      {
+        "kind": "H2",
+        "text": "Program",
+        "source_indices": [
+          10
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "NASA has invested about $85 million to build the Ingenuity Mars Helicopter, accommodate it on Perseverance, and operate the helicopter on Mars.",
+        "source_indices": [
+          8,
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 15,
+    "section_path": [
+      "Mission",
+      "Overview"
+    ],
+    "page_title": "Mission: Overview",
+    "blocks": [
+      {
+        "kind": "H1",
+        "text": "Mission: Overview",
+        "source_indices": [
+          1
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The Ingenuity Mars Helicopter and the Mars 2020 Perseverance rover launched together from Cape Canaveral, Florida, on July 30, 2020. Both will arrive at the surface of Mars’ Jezero Crater on Feb. 18, 2021. Once the Perseverance team has completed a detailed checkout of the rover’s systems and subsystems and once both the rover and helicopter teams have agreed upon a good drop-off location, Ingenuity will be deployed and begin its flight test program. This is expected to take place in the first few months after landing. The Ingenuity Mars Helicopter flight test program will span no more than 30 sols (a sol is one Mars day, which is 24 hours, 39 minutes, and 35.244 seconds).",
+        "source_indices": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "As soon as the Ingenuity technology demonstration is complete, the Mars 2020 rover will transition into its science operations phase. During a prime mission that will last at least one Mars year (about 687 Earth days), Perseverance’s investigations in Jezero Crater will address high-priority science goals for Mars exploration",
+        "source_indices": [
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "– among them, searching for signs of ancient microbial life and collecting Martian rock and regolith (broken rock and dust) for future return to Earth. The results of Ingenuity’s flight test program will have no bearing on the Mars 2020 Perseverance rover mission’s science goals or success. Find more information about the mission in the Perseverance rover press kit.",
+        "source_indices": [
+          12,
+          13,
+          14,
+          15
+        ]
+      },
+      {
+        "kind": "H2",
+        "text": "Helicopter Objectives",
+        "source_indices": [
+          16
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The helicopter team has a sequence of objectives for this high-risk, high-reward project. The team has already successfully completed the first major objective:",
+        "source_indices": [
+          17,
+          18
+        ]
+      },
+      {
+        "kind": "H4",
+        "text": "To demonstrate powered flight in the thin atmosphere of Mars is possible.",
+        "source_indices": [
+          19
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• The Martian atmosphere is only about 1% as thick as Earth’s, making it very difficult to generate the lift necessary to fly.",
+        "source_indices": [
+          20,
+          21
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• The team has successfully designed, built, and flight-tested Ingenuity in a Mars-like atmospheric environment in a special chamber on Earth.",
+        "source_indices": [
+          22,
+          23
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 16,
+    "section_path": [
+      "Mission",
+      "Overview"
+    ],
+    "page_title": null,
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "After the testing on Earth, the team now aims:",
+        "source_indices": [
+          1
+        ]
+      },
+      {
+        "kind": "H4",
+        "text": "To actually fly the helicopter on Mars.",
+        "source_indices": [
+          2
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• The flight tests at Mars will inform the team of the actual performance in the true environment of Mars compared to the models assumed for the environment and the flight tests that took place on Earth.",
+        "source_indices": [
+          3,
+          4
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• The Ingenuity team will attempt up to five flight tests during its 30-sol experiment window. Each successful flight will allow the team to consider expanding the test envelope for the next flight. If data suggests the mission did not meet expectations, the team may elect to reproduce the previous flight profile.",
+        "source_indices": [
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• The helicopter will start each flight from a 33-by-33-foot (10-by-10-meter) airfield and end back in this airfield.",
+        "source_indices": [
+          9,
+          10
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• The helicopter will fly at altitudes of 10-15 feet (3-5 meters) in altitude and travel as far as 160 feet (50 meters) downrange and back to the starting area.",
+        "source_indices": [
+          11,
+          12
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Engineers will fly the helicopter for no more than about 90 seconds on each flight.",
+        "source_indices": [
+          13
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The helicopter experiment will also inform engineers about:",
+        "source_indices": [
+          14
+        ]
+      },
+      {
+        "kind": "H4",
+        "text": "Use of miniaturized flying technology in space.",
+        "source_indices": [
+          15
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• To fit within the payload space on the Perseverance rover’s belly while also maintaining the capability to fly in Mars’ thin atmosphere, Ingenuity was designed to be as light and compact as possible (about 4 pounds, or 1.8 kilograms, on Earth).",
+        "source_indices": [
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Its onboard computers, batteries, sensors, and heaters all fit within a fuselage that is about the size of a tissue box.",
+        "source_indices": [
+          19,
+          20
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• In addition to having to be small and lightweight, the helicopter’s components had to be stress-tested to be sure they could survive the cold temperatures and radiation in deep space and on Mars.",
+        "source_indices": [
+          21,
+          22
+        ]
+      },
+      {
+        "kind": "H4",
+        "text": "Autonomous operations of an aerial system at another planet or moon.",
+        "source_indices": [
+          23
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Like the rover, the helicopter is too far from Earth to be operated with a joystick. So engineers will learn to operate the aerial vehicle from many millions of miles away.",
+        "source_indices": [
+          24,
+          25
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• The helicopter is designed to fly, land, communicate, manage its energy, and keep warm autonomously.",
+        "source_indices": [
+          26
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Innovative mathematical algorithms will allow flight in the thin atmosphere, keep track of the helicopter’s movements, and ensure it remains on the planned flight path.",
+        "source_indices": [
+          27,
+          28
+        ]
+      },
+      {
+        "kind": "H2",
+        "text": "Future Implications",
+        "source_indices": [
+          33
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The fundamental mathematical models, simulations, and design approach used for Ingenuity position NASA to consider incorporating small helicopters into mission plans for future robotic and human exploration at Mars.",
+        "source_indices": [
+          30,
+          31,
+          32
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 17,
+    "section_path": [
+      "Mission",
+      "Overview"
+    ],
+    "page_title": null,
+    "blocks": [
+      {
+        "kind": "list_item",
+        "text": "• Taking to the air would give scientists a new perspective of a region’s geology and allow them to peer into areas too steep or slippery to send a rover.",
+        "source_indices": [
+          2,
+          3
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Future generations of Mars helicopters could provide a supporting role as robotic scouts, surveying terrain from above.",
+        "source_indices": [
+          4,
+          5
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• These future helicopters could also collect samples or carry an instrument payload for in-situ scientific investigation. In addition, a future Mars helicopter could help carry light but vital payloads from one site to another.",
+        "source_indices": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "kind": "H2",
+        "text": "Getting to Mars",
+        "source_indices": [
+          11
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The Mars Helicopter was designed to fly at the Red Planet, but it needs help to survive the space environment and the extreme temperatures of interplanetary cruise or entry, descent, and landing (EDL) on Mars. For these phases of the project (as well as early surface operations before the helicopter’s deployment), Ingenuity will rely on the Mars 2020 Perseverance mission to provide power, a communications link to Earth, and shielding from both micrometeorites and entry heating.",
+        "source_indices": [
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 18,
+    "section_path": [
+      "Mission",
+      "Overview"
+    ],
+    "page_title": null,
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "The Perseverance rover, with Ingenuity attached to its belly and protected by a debris shield (that protects the helicopter from rocks kicked up during Perseverance’s landing), launched from Space Launch Complex 41 at Cape Canaveral Air Force Base on July 30, 2020, at 7:50 a.m. EDT (4:50 a.m. PDT) aboard a two-stage United Launch Alliance (ULA) Atlas V 541 rocket.",
+        "source_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "During cruise to Mars, the Perseverance rover, its descent stage, and the Ingenuity Mars Helicopter are encased inside a capsule known as an aeroshell; the aeroshell is attached to the disk-shaped, solar-powered cruise stage.",
+        "source_indices": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Among the numerous housekeeping tasks the mission team performs during cruise is a biweekly recharge of Ingenuity’s batteries. The closely monitored one- to two-hour operation includes checking the rotorcraft’s six lithium-ion batteries as well as bringing the charge level of each back up to about 35% – the level of charge the Ingenuity team has determined is optimal for battery health during cruise.",
+        "source_indices": [
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "To reach the Martian surface, Ingenuity remains attached to Perseverance’s chassis as the rover’s EDL system carries them to the surface in a fast-paced set of milestones that last about seven minutes. Not only is the choreography of EDL complex, but the time delay involved in communicating with Earth means that the spacecraft has to accomplish this choreography all by itself. Many engineers refer to this complex sequence of events as the “seven minutes of terror.”",
+        "source_indices": [
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Find more information about Perseverance’s interplanetary cruise and entry, descent, and landing in the Perseverance rover press kit.",
+        "source_indices": [
+          18,
+          19
+        ]
+      },
+      {
+        "kind": "H2",
+        "text": "Surface Phase",
+        "source_indices": [
+          20
+        ]
+      },
+      {
+        "kind": "H3",
+        "text": "Early Surface Operations",
+        "source_indices": [
+          25
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The rover should touch down in the Martian afternoon – about 3:53 p.m. local mean solar time. Soon after, the rover’s computer switches from entry, descent, and landing (EDL) mode to surface mode. This initiates autonomous activities for Sol 0, the first Martian day on the surface of the Red Planet.",
+        "source_indices": [
+          22,
+          23,
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 19,
+    "section_path": [
+      "Mission",
+      "Overview"
+    ],
+    "page_title": null,
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "During Perseverance’s Surface Operations Transition Phase, engineers begin the commissioning process, checking to confirm that all rover systems, subsystems, and instruments are ready to proceed with surface mission objectives. Still connected to the belly of the rover via the Mars Helicopter Delivery System, Ingenuity will receive its own checkout as well as a battery charging within a couple sols of landing.",
+        "source_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "For the first few months, including the time the helicopter is conducting test flights, the Perseverance and Ingenuity operations teams will work on Mars time, which means they will be setting their clocks to sync with the Martian day (about 40 minutes longer than an Earth day). This allows them to respond quickly to any issue the rover or helicopter might have and to prepare revised instructions for the next sol.",
+        "source_indices": [
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "kind": "H3",
+        "text": "Surveying Candidate Airfields",
+        "source_indices": [
+          18
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "After commissioning is complete, the rover and helicopter teams will search for the best natural airfield in the vicinity. The airfield is a 33-by-33-foot (10-by-10-meter) region where the helicopter will always take off and return. It will fly within an area called the flight zone. The rover will visit the top candidate airfield, using its navigation cameras to provide detailed surface imaging and digital elevation maps.",
+        "source_indices": [
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The Mars 2020 mission has determined that wherever Perseverance lands within its 4.8-by-4.1-mile (7.7-by-6.6-kilometer) landing ellipse, there is a 75% probability of finding a good airfield for Mars Helicopter flight operations within 330 feet (100 meters). But a certifiable airfield could be more distant and take longer to identify and confirm.",
+        "source_indices": [
+          14,
+          15,
+          16,
+          17
+        ]
+      },
+      {
+        "kind": "caption",
+        "text": "A schematic of the flight zone (blue oval)",
+        "source_indices": [
+          19
+        ]
+      },
+      {
+        "kind": "caption",
+        "text": "where Ingenuity will conduct its first flight",
+        "source_indices": [
+          20
+        ]
+      },
+      {
+        "kind": "caption",
+        "text": "activities. First, Perseverance will drop the",
+        "source_indices": [
+          21
+        ]
+      },
+      {
+        "kind": "caption",
+        "text": "debris shield covering Ingenuity, drive to",
+        "source_indices": [
+          22
+        ]
+      },
+      {
+        "kind": "caption",
+        "text": "the helipad (innermost box) to drop off the",
+        "source_indices": [
+          23
+        ]
+      },
+      {
+        "kind": "caption",
+        "text": "helicopter, and then move out to a safe",
+        "source_indices": [
+          24
+        ]
+      },
+      {
+        "kind": "caption",
+        "text": "distance at Twitcher’s Point (the star). The",
+        "source_indices": [
+          25
+        ]
+      },
+      {
+        "kind": "caption",
+        "text": "helicopter would start its test program",
+        "source_indices": [
+          26
+        ]
+      },
+      {
+        "kind": "caption",
+        "text": "at the helipad, fly out a pre-programmed",
+        "source_indices": [
+          27
+        ]
+      },
+      {
+        "kind": "caption",
+        "text": "flight path, and return again to the helipad.",
+        "source_indices": [
+          28
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 20,
+    "section_path": [
+      "Mission",
+      "Overview"
+    ],
+    "page_title": null,
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "Engineers looking for a desirable airfield will evaluate the following criteria:",
+        "source_indices": [
+          2
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Helipad (innermost box in graphic above): A 10-by-10-foot (3-by-3-meter) area where Perseverance will deploy the Ingenuity Mars Helicopter. Preferably, the box should be free of rocks more than 2 inches (5 centimeters) high and should be sloped no more than an average of around 5 degrees.",
+        "source_indices": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Airfield (larger box): A 33-by-33-foot (10-by-10-meter) area surrounding the helipad. The surface should have as few rocks as possible exceeding 2 inches (5 centimeters) in height and have an average slope of no more than approximately 4 degrees.",
+        "source_indices": [
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Flight zone (flattened oval): The area is defined by a boundary that extends horizontally 50 feet (15 meters) – in any direction – beyond the Mars Helicopter’s expected flight path during test flights. The terrain inside the zone must have sufficient visual features for the helicopter to track its movements using the onboard navigation camera.",
+        "source_indices": [
+          10,
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Debris shield deployment box (blue box above the oval): The location where the debris shield will be dropped (exposing the Mars Helicopter to the Martian environment for the first time). The box will be located 50 feet (15 meters) or more from the edge of the helipad. The optimal 10-by-10-foot (3-by-3-meter) box would have no more than a 10-degree slope and no obstructions (rock or surface bumps) that reduce rover ground clearance by over 2 inches (5 centimeters).",
+        "source_indices": [
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Twitcher’s point (star): Perseverance’s parking spot during the Ingenuity flight tests. “Twitcher” is a British (and now Martian) term for those who travel long distances to see a rare bird. Located about 330 feet (100 meters) from the edge of the flight zone, the site should be relatively level. Twitcher’s Point also must allow direct line-of-site between the rover and the helicopter during all portions of potential flight tests for optimal radio communications and imaging.",
+        "source_indices": [
+          19,
+          20,
+          21,
+          22,
+          23
+        ]
+      },
+      {
+        "kind": "H3",
+        "text": "Helicopter Deployment Phase",
+        "source_indices": [
+          34
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "This sequence of activities, which is expected to take 10 sols if all goes well, begins with the deployment of the debris shield and ends with the helicopter on the surface of Mars. Each step is accompanied by communications back to Earth (via the rover and orbiters and NASA’s Deep Space Network) along with periodic transmission of pictures taken by the rover’s cameras, including the WATSON imager that is part of the SHERLOC instrument located on the end of the rover’s robotic arm.",
+        "source_indices": [
+          24,
+          25,
+          26,
+          27,
+          28
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "This period will include the rover’s drive to the center of the helipad, the release of the lock on the Mars Helicopter Delivery System and slow rotation of the helicopter down to the surface, deployment of the helicopter’s legs, the charging of the batteries to 100%, and then the gentle drop 6 inches (15 centimeters) to the surface on the last sol. After the drop, Perseverance drives away to expose Ingenuity to the Sun so the helicopter can recharge its batteries.",
+        "source_indices": [
+          29,
+          30,
+          31,
+          32,
+          33
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 21,
+    "section_path": [
+      "Mission",
+      "Overview"
+    ],
+    "page_title": null,
+    "blocks": [
+      {
+        "kind": "H3",
+        "text": "Milestones",
+        "source_indices": [
+          19
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Once Ingenuity is deployed to the surface, it has 30 sols (31 Earth Days) to complete its activities. The first phase is a commissioning process that is expected to take about a week; then the first flight tests begin.",
+        "source_indices": [
+          2,
+          3
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "At the beginning of Ingenuity’s surface operations, the helicopter will aim to hit the following milestones:",
+        "source_indices": [
+          4,
+          5
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Autonomously keeping warm through the intensely cold Martian nights (as frigid as minus 130 degrees Fahrenheit, or minus 90 degrees Celsius).",
+        "source_indices": [
+          6,
+          7
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Autonomously charging with its solar panel.",
+        "source_indices": [
+          8
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Confirming the communications link: between the helicopter and its base station; between the base station and the rover’s communication system; and then between the rover and Earth, all the way back to the helicopter flight operators.",
+        "source_indices": [
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Unlocking its rotor blades, confirming blades can change their angle, or pitch, and then performing both low-speed (50 rpm) and high-speed (2,400 rpm) spin tests while still standing on the surface.",
+        "source_indices": [
+          12,
+          13
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Once Ingenuity is certified for its test flights, it will attempt:",
+        "source_indices": [
+          14
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Lifting off for the first time in the thin Martian atmosphere",
+        "source_indices": [
+          15
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Flying autonomously",
+        "source_indices": [
+          16
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Landing successfully",
+        "source_indices": [
+          17
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "If all those steps are successful, Ingenuity will attempt up to four additional test flights.",
+        "source_indices": [
+          18
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 22,
+    "section_path": [
+      "Mission",
+      "Overview"
+    ],
+    "page_title": null,
+    "blocks": [
+      {
+        "kind": "H3",
+        "text": "First Experimental Flight Test on Another World",
+        "source_indices": [
+          35
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Mars Flight Test No. 1 is scheduled to launch at about 11 a.m. local time on Mars, when winds in the area are expected to be lightest and the battery will be at an adequate state of charge. In addition to using existing wind models, the teams will also be regularly checking data from the rover’s Mars Environmental Dynamics Analyzer (MEDA) instrument, which will provide data on the winds in the vicinity.",
+        "source_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "By the time of liftoff, the helicopter’s flight computer will have autonomously run through a series of preflight checks and run the rotor system to around 2,400 rpm. If everything remains go, the computer will command the rotor blades to change their angle, or pitch, taking a deeper bite into the tenuous Martian atmosphere. The first attempt at powered, controlled flight from Mars will begin a fraction of a second later.",
+        "source_indices": [
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The goals of Flight Test No. 1: lift off, climb, hover, and land. Ingenuity will be tasked with climbing at about 3 feet per second (1 meter per second) to an altitude of about 10 feet (3 meters). Then it is expected to hover for about 20 seconds and descend at about 3 feet per second (1 meter per second) until touchdown.",
+        "source_indices": [
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Flight tests will be divided into three-sol blocks. In addition to flying the helicopter, engineers use the first sol of each block for activities, including finalizing and transmitting the command sequences and acquiring preliminary data after the flight test’s completion. As soon as these first glimpses (including two low-resolution images taken in-flight) are downlinked, the Ingenuity team will begin reconstructing the vehicle’s performance and planning the next sortie. The second day’s communication from the helicopter will include all the engineering data acquired during the test. The images taken during the flight (up to four black-and-white navigation and three color) will be received on Day 3, providing the helicopter team an even clearer “picture” of what took place in the air millions of miles away. Later that evening, the team will meet to decide whether to begin a new test block the following day and, if so, what kind of flight profile to attempt.",
+        "source_indices": [
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Flight Test No. 2 and Beyond If the team declares the first test flight a success, the goals of Flight Test No. 2 could be expanded to include climbing to 16 feet (5 meters) and then flying horizontally for a few feet (meters), flying horizontally back to descend, and landing within the airfield. Total flight time could be up to 90 seconds. Images from the helicopter’s navigation camera will later be used by project team members on Earth to evaluate the helicopter’s navigation performance.",
+        "source_indices": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "If the second experimental test flight is a success, the goals of Flight Test No. 3 could be expanded to test the helicopter’s ability to fly farther and faster – up to 160 feet (50 meters) from the airfield and then return. Total flight time could be up to 90 seconds.",
+        "source_indices": [
+          28,
+          29,
+          30
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "If the project timeline allows for Flight Tests No. 4 and 5, the goals and flight plans will be based on data returned from the first three tests. The flights could further explore Ingenuity’s aerial capabilities, including flying at a time of day where higher winds are expected and traveling farther downrange with more changes in altitude, heading, and airspeed.",
+        "source_indices": [
+          31,
+          32,
+          33,
+          34
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 23,
+    "section_path": [
+      "Mission",
+      "Overview"
+    ],
+    "page_title": null,
+    "blocks": [
+      {
+        "kind": "H2",
+        "text": "Perseverance’s Role",
+        "source_indices": [
+          2
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Based 330 feet (100 meters) from the center of Ingenuity’s airfield, Perseverance will have an unencumbered view of the helicopter, whether on the surface or in flight. The rover will act as a communications relay between Ingenuity, Mars orbiters, and mission controllers on Earth. Perseverance’s MEDA instrument is expected to provide meteorological information (including data on airborne dust), while its Mastcam-Z and navigation cameras will collect still images of Ingenuity – and possibly a video or two. The rover’s two microphones (one located on the SuperCam instrument; the other, on its chassis) will attempt to pick up the sounds of the flight operations.",
+        "source_indices": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "At the conclusion of the Ingenuity Mars Helicopter flight test program, Perseverance will begin to carry out its ambitious science mission: searching for signs of ancient microbial life, characterizing the climate and geology of Mars, and collecting carefully selected samples for future return to Earth. Find more on Perseverance’s science objectives in the Science section of the Perseverance rover press kit.",
+        "source_indices": [
+          10,
+          11,
+          12,
+          13
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 24,
+    "section_path": [
+      "Mission",
+      "Spacecraft"
+    ],
+    "page_title": "Mission: Spacecraft",
+    "blocks": [
+      {
+        "kind": "H1",
+        "text": "Mission: Spacecraft",
+        "source_indices": [
+          1
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Weighing just about 4 pounds (1.8 kilograms) on Earth but only 1.5 pounds (0.68 kilograms) on Mars, NASA’s Ingenuity Mars Helicopter is a small, autonomous rotorcraft designed to test – for the first time – powered, controlled flight in the thin Martian atmosphere. Ingenuity’s mission is a purely experimental flight test. If even only one test flight is achieved, it will provide NASA with a wealth of data and operational experience that can be applied to future aircraft designs for other worlds.",
+        "source_indices": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Because Ingenuity is a technology demonstration, there is no requirement to collect science data and there are no science instruments onboard. Instead, the helicopter carries a combination of custom-made and off-the-shelf components – many from the world of cell phone technology – including two cameras. These components are optimized for flight testing along with relaying engineering data and some imagery back to Earth.",
+        "source_indices": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 25,
+    "section_path": [
+      "Mission",
+      "Spacecraft"
+    ],
+    "page_title": null,
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "NASA’s Jet Propulsion Laboratory in Southern California oversaw the system architecture, design, and development. JPL also built the fuselage and integrated the full vehicle. AeroVironment of Simi Valley, California, built the rotor system, landing gear, and solar panel substrate. SolAero Technologies of Albuquerque, New Mexico, integrated the solar panel.",
+        "source_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "NASA Ames Research Center in California’s Silicon Valley and NASA’s Langley Research Center in Hampton, Virginia, provided rotorcraft expertise, computational fluid dynamics analysis, and optimization of the blade design.",
+        "source_indices": [
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "kind": "H3",
+        "text": "Rotor System",
+        "source_indices": [
+          16
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ingenuity’s rotor system features four carbon-fiber blades arranged into two 4-foot (1.2-meter) counter-rotating rotors that spin at about 2,400 rpm.",
+        "source_indices": [
+          9,
+          10
+        ]
+      },
+      {
+        "kind": "H3",
+        "text": "Fuselage",
+        "source_indices": [
+          17
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ingenuity’s fuselage is just 5.4 inches by 7.7 inches by 6.4 inches (13.6 centimeters by 19.5 centimeters by 16.3 centimeters) – about the size of a tissue box. Engineers have packed this tiny space with computers, batteries, sensors, heaters, and telecommunications hardware.",
+        "source_indices": [
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Four carbon composite landing legs, each about 1.26 feet (0.384 meters) long, give the helicopter 5.1 inches (0.13 meters) of clearance above a level surface.",
+        "source_indices": [
+          14,
+          15
+        ]
+      },
+      {
+        "kind": "H3",
+        "text": "Cameras",
+        "source_indices": [
+          18
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• One black-and-white 0.5 megapixel downward-facing navigation camera on the bottom of the fuselage.",
+        "source_indices": [
+          20
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• One color 13 megapixel horizon-facing terrain camera on one of the bottom edges of the fuselage.",
+        "source_indices": [
+          21
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 26,
+    "section_path": [
+      "Mission",
+      "Spacecraft"
+    ],
+    "page_title": null,
+    "blocks": [
+      {
+        "kind": "H3",
+        "text": "Flight Performance",
+        "source_indices": [
+          16
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Maximum anticipated altitude of Ingenuity during its flight tests is about 16 feet (5 meters).",
+        "source_indices": [
+          2
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• Maximum time aloft during any flight test is expected to be no more than 90 seconds.",
+        "source_indices": [
+          3
+        ]
+      },
+      {
+        "kind": "list_item",
+        "text": "• The helicopter’s downward-facing black-and-white camera will take images which are used for navigation (determining position and attitude) in real time during the flight. The horizon-facing color camera is expected to acquire a few color images during flight.",
+        "source_indices": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "kind": "H3",
+        "text": "Supporting Hardware",
+        "source_indices": [
+          17
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "To touch down inJezero Crater and perform successful flight operations there, Ingenuity will rely on the Perseverance rover and other major Mars 2020 spacecraft components.",
+        "source_indices": [
+          7,
+          8
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Perseverance Rover The size of a small SUV, Perseverance will explore Jezero Crater, collecting and caching the first samples from another planet for future return to Earth. Ingenuity will remain attached to Perseverance’s belly, encapsulated in a protective debris shield, until it is deployed for flight tests. During interplanetary cruise, landing, and early surface operations, Ingenuity will rely on the rover for electrical power and communications. Once Ingenuity is deployed on the surface, the rover will act as a communications relay between the helicopter and Earth, and also will document the flight tests with its onboard cameras.",
+        "source_indices": [
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 27,
+    "section_path": [
+      "Mission",
+      "Spacecraft"
+    ],
+    "page_title": null,
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "Mars Helicopter Delivery System",
+        "source_indices": [
+          20
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Designed collaboratively by Lockheed Martin Space in Denver, and the Mars 2020 and Mars Helicopter teams at NASA’s Jet Propulsion Laboratory, the Mars Helicopter Delivery System attaches Ingenuity to the belly of the rover during the journey to the Red Planet, landing, and early surface operation. A debris shield encapsulates and protects the helicopter and delivery system from rocks that could be kicked up during landing. The debris shield will remain in place until just days before Ingenuity is deployed to the surface. About 60 days after landing, the delivery system will deploy the helicopter, rotating and dropping it 5 inches (13 centimeters) or so (depending on surface variations) onto the Martian surface. After its job is complete (and Ingenuity is deployed), the delivery system will remain attached to the belly of Perseverance for the remainder of the rover’s mission.",
+        "source_indices": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Mars Helicopter Base Station",
+        "source_indices": [
+          18
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The Mars Helicopter Base Station, an electronics box installed in the Perseverance rover, carries the computers that monitor and regulate helicopter systems while it is attached to the rover and the communications gear that – after the helicopter’s deployment to the surface – stores and routes communications between Ingenuity, Perseverance, and Earth.",
+        "source_indices": [
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 28,
+    "section_path": [
+      "Mission",
+      "Spacecraft"
+    ],
+    "page_title": null,
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "Mars 2020 Cruise Stage, Aeroshell, and Descent Stage",
+        "source_indices": [
+          2
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Both the Perseverance rover and the Mars Helicopter depend upon the mission’s cruise stage, aeroshell, and descent stage to successfully navigate between Earth and Mars, and to safely land on the Red Planet.",
+        "source_indices": [
+          4,
+          5,
+          6,
+          7
+        ]
+      },
+      {
+        "kind": "H2",
+        "text": "Power",
+        "source_indices": [
+          8
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ingenuity is powered by a six lithium-ion battery system that is recharged daily by a solar array located atop its rotor system. Solar cells in the array are optimized for the solar spectrum encountered at Mars, and the stored energy is used to operate heaters for the cold Martian nights as well as power the helicopter during flight operations. Power expended by the helicopter during an up-to-90-second flight is about 350 watts.",
+        "source_indices": [
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      {
+        "kind": "H2",
+        "text": "Telecommunications: How Ingenuity Talks to Earth",
+        "source_indices": [
+          9,
+          10
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Communications between mission controllers back at JPL in Southern California and the Mars Helicopter are relayed by a string of assets. The antennas of NASA’s Deep Space Network send commands and other data from Earth directly to the Perseverance rover or to Mars orbiters that then relay those transmissions to Perseverance. Perseverance’s main computer relays the commands and data to the Helicopter Base Station on the rover, which then transmits them to the helicopter. Conversely, the base station collects transmissions from the helicopter, stores them, and routes the data through the rover’s main computer on a similar path back to the orbiters or occasionally, straight back to Earth.",
+        "source_indices": [
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 29,
+    "section_path": [
+      "Mission",
+      "Spacecraft"
+    ],
+    "page_title": null,
+    "blocks": [
+      {
+        "kind": "paragraph",
+        "text": "Ingenuity and the base station use a UHF telecom link (900 MHz) to communicate with each other. The system can relay data at up to 250 kilobytes per second over distances of up to 3,300 feet (1,000 meters). During flights, a one-way data stream will be sent in real time from the helicopter to the rover for storage and subsequent retransmission to Earth. After landing, the helicopter will re-transmit the inflight data stream and additional data from the flight.",
+        "source_indices": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "For more information on how Perseverance communicates with Earth, read the Telecommunications section of the rover’s press kit.",
+        "source_indices": [
+          7,
+          8
+        ]
+      },
+      {
+        "kind": "H2",
+        "text": "Biological Cleanliness",
+        "source_indices": [
+          9
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The United States has obligations under the international 1967 Outer Space Treaty to explore space in a manner that avoids the harmful contamination of celestial bodies and also any adverse effects to Earth’s environment resulting from any return of extraterrestrial matter. To help meet these obligations, NASA’s Planetary Protection Office draws up cleanliness standards known as planetary protection requirements. These requirements call for missions to take precautions to limit the amount of Earth-sourced biological material carried by NASA robotic spacecraft that travel to Mars. Flight hardware for the Mars 2020 Perseverance mission and the Ingenuity Mars Helicopter have been designed and built to meet NASA planetary protection requirements. NASA’s primary strategy for limiting Earth-based contamination of Mars is to be sure that all hardware going to the planet is biologically clean.",
+        "source_indices": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "To meet these cleanliness standards, engineers assembled the rover, the helicopter and other parts of the spacecraft in “clean rooms.” This type of room has powerful air filters that limit dust particles, and its surfaces and floors are frequently treated with strong cleaning solutions to kill and remove living microbes. Mission hardware is cleaned using techniques that have proven effective on many previous missions and are designed not to damage the spacecraft.",
+        "source_indices": [
+          19,
+          20,
+          21,
+          22,
+          23
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "At launch, the entire payload going to Mars (the Perseverance rover, the Ingenuity Mars Helicopter, and the cruise stage, aeroshell, and descent stage) will carry fewer than 500,000 bacterial spores (dormant forms of bacteria). This is a tiny number as far as spores go and wouldn’t even cover a typical smartphone camera lens. Of this number, the parts of the Mars 2020 spacecraft intended to land on Mars – including the rover, helicopter, the parachute, and the descent stage – were mandated to have no more than 300,000 spores in total. The helicopter was allotted 33,000 spores and ended up with a count of 21,900.",
+        "source_indices": [
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Find more information in the Biological Cleanliness section of the Perseverance rover press kit.",
+        "source_indices": [
+          30
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 30,
+    "section_path": [
+      "Mission",
+      "Landing Site"
+    ],
+    "page_title": "Mission: Jezero Crater",
+    "blocks": [
+      {
+        "kind": "H1",
+        "text": "Mission: Jezero Crater",
+        "source_indices": [
+          1
+        ]
+      },
+      {
+        "kind": "H2",
+        "text": "Jezero Crater",
+        "source_indices": [
+          12
+        ]
+      },
+      {
+        "kind": "caption",
+        "text": "Location where Perseverance will land, with the locations of other successful NASA Mars landings.",
+        "source_indices": [
+          10
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Perseverance and Ingenuity, which is attached to the rover’s belly, will land in Jezero Crater, located on the western edge of Isidis Planitia, a giant impact basin just north of the Martian equator at about 18 degrees latitude, 77 degrees longitude. Western Isidis presents some of the oldest and most scientifically interesting landscapes Mars has to offer. Scientists believe the 28-mile-wide (45-kilometer-wide) crater was home to a lake about 3.5 billion years ago – the word “Jezero” in several slavic languages means “lake” – as well as an ancient river delta. Together, they could have collected and preserved ancient organic molecules and other potential signs of microbial life from the water and sediments that flowed into the crater billions of years ago.",
+        "source_indices": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Find more on Jezero Crater in the Perseverance rover press kit’s Landing Site section.",
+        "source_indices": [
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 31,
+    "section_path": [
+      "Management"
+    ],
+    "page_title": "Management",
+    "blocks": [
+      {
+        "kind": "H1",
+        "text": "Management",
+        "source_indices": [
+          1
+        ]
+      },
+      {
+        "kind": "H2",
+        "text": "NASA Leadership",
+        "source_indices": [
+          6
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "At NASA Headquarters in Washington, Steve Jurczyk is the agency’s acting administrator. Thomas Zurbuchen is the associate administrator for the Science Mission Directorate. Lori Glaze is the director of the Planetary Science Division. Eric Lanson is the acting director of the Mars Exploration Program, and Michael Meyer is the chief Mars scientist at headquarters.",
+        "source_indices": [
+          9,
+          10,
+          11,
+          12
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "The Mars helicopter technology demonstration activity is supported by NASA’s Science Mission Directorate, the NASA Aeronautics Research Mission Directorate, and the NASA Space Technology Mission Directorate.",
+        "source_indices": [
+          13,
+          14
+        ]
+      },
+      {
+        "kind": "H2",
+        "text": "Ingenuity Mars Helicopter Technology Demonstration",
+        "source_indices": [
+          7,
+          8
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "At NASA Headquarters, Dave Lavery is the program executive for the Ingenuity Mars Helicopter. NASA’s Jet Propulsion Laboratory, a division of Caltech in Pasadena, California, manages the helicopter technology demonstration for NASA. At JPL, MiMi Aung is the project manager and J. (Bob) Balaram is chief engineer.",
+        "source_indices": [
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 32,
+    "section_path": [
+      "Gallery"
+    ],
+    "page_title": "Gallery",
+    "blocks": [
+      {
+        "kind": "H1",
+        "text": "Gallery",
+        "source_indices": [
+          1
+        ]
+      },
+      {
+        "kind": "H3",
+        "text": "Images",
+        "source_indices": [
+          2
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ingenuity / NASA Images and Video Library go.nasa.gov/ingenuity-media-collection",
+        "source_indices": [
+          3,
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "NASA HQ Photos / Flickr Gallery https://www.flickr.com/photos/ nasahqphoto/",
+        "source_indices": [
+          7,
+          8,
+          9
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ingenuity / NASA Mars Website go.nasa.gov/mars-helicopter-images",
+        "source_indices": [
+          10,
+          11
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ingenuity / Planetary Photojournal go.nasa.gov/ingenuity-photojournal",
+        "source_indices": [
+          12,
+          13
+        ]
+      }
+    ]
+  },
+  {
+    "document_name": "45586_ingenuity_landing_press_kit.pdf",
+    "page_number": 33,
+    "section_path": [
+      "Gallery"
+    ],
+    "page_title": null,
+    "blocks": [
+      {
+        "kind": "H3",
+        "text": "Web Videos",
+        "source_indices": [
+          1
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ingenuity Overview https://bit.ly/ingenuity-overview",
+        "source_indices": [
+          2,
+          3
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Naming Ingenuity http://bit.ly/naming-ingenuity-video",
+        "source_indices": [
+          4,
+          5
+        ]
+      },
+      {
+        "kind": "H3",
+        "text": "Animations and Raw Video",
+        "source_indices": [
+          16
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ingenuity Mars Helicopter B-Roll Media Reel https://go.nasa.gov/mars-helicopter-b-roll",
+        "source_indices": [
+          17,
+          18,
+          19,
+          20
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Mars Helicopter UHD Trailer https://bit.ly/ingenuity-trailer",
+        "source_indices": [
+          6,
+          7
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ingenuity and Perseverance Video Collection https://vimeo.com/showcase/7377243",
+        "source_indices": [
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ingenuity Mars Helicopter Animations Media Reel https://go.nasa.gov/mars-helicopter-animations",
+        "source_indices": [
+          21,
+          22,
+          23,
+          24
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Mars Helicopter Deployment System http://bit.ly/helicopter-deployment-video",
+        "source_indices": [
+          11,
+          12,
+          13,
+          14
+        ]
+      },
+      {
+        "kind": "paragraph",
+        "text": "Ingenuity Team Meetings Media Reel http://go.nasa.gov/ingenuity-team-meetings",
+        "source_indices": [
+          25,
+          26,
+          27,
+          28
+        ]
+      }
+    ]
+  }
+]
