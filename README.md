@@ -1,10 +1,77 @@
 # RAG-NASA
 
-RAG-NASA prepares NASA mission documents, Mars images and scientific tables for multimodal retrieval-augmented generation (RAG). The PDF pipeline reconstructs reading order, groups lines into paragraphs and embeds passages with their source page and section recorded alongside each vector.
+Search NASA press kits about the Perseverance rover and Ingenuity helicopter by asking a question in plain English. The [command-line search](Retrieval/semantic_search.py) returns five passages with their PDF filename, page number and section. You can read the evidence in context before citing it.
 
-**3 press kits · 168 PDF pages · 162 content pages · 380 text embeddings**
+**3 press kits · 168 PDF pages · 162 searchable pages · 380 passages**
 
-The [embedding files](Data/processed/embeddings/) cover PDF text only. Images and tables have been validated. The project does not yet include a search index, query interface or answer generation.
+This project implements retrieval for a retrieval-augmented generation (RAG) system. It returns the original passages without generating an answer. The [Mars images and scientific tables](#explore-the-data) have been collected and validated separately. Search currently covers PDF text only.
+
+[Run a search](#run-a-search) · [Understand the results](#understand-the-results) · [Explore the data](#explore-the-data) · [Rebuild the pipeline](#rebuild-the-pipeline) · [Troubleshooting](#troubleshooting)
+
+## Run a search
+
+The [saved embeddings](Data/processed/embeddings/) are included, so you can search without reprocessing the PDFs. You need Python 3.12 and the [search script](Retrieval/semantic_search.py). The commands below use a macOS or Linux shell from the project root.
+
+> You can [inspect the saved vectors](#trace-a-vector-to-its-source) using NumPy alone, without downloading the search model.
+
+If you need a copy of the repository, start here. Skip this step if you already have the project open.
+
+```bash
+git clone https://github.com/HetSuhagiya/RAG-NASA.git
+cd RAG-NASA
+```
+
+### 1. Set up the search environment
+
+For a new environment, run these commands once. The versions match the local Python 3.12 environment used to test search.
+
+```bash
+python3.12 -m venv .venv312
+source .venv312/bin/activate
+python -m pip install sentence-transformers==6.3.0 torch==2.16.0 transformers==5.27.1 numpy==2.6.0
+```
+
+### 2. Start the interactive prompt
+
+```bash
+source .venv312/bin/activate
+python Retrieval/semantic_search.py
+```
+
+The first run downloads `BAAI/bge-large-en-v1.5` unless it is already cached. Search uses Apple MPS when available and falls back to CPU. Once you see `Enter your question:`, type a question and press Enter. You can ask more questions without reloading the model. Type `exit` to quit.
+
+## Understand the results
+
+These two questions were tested against the included passages. Each link opens the source PDF. Use the listed page number if your viewer opens the cover.
+
+| Question | Highest-ranked passage | What to look for |
+| --- | --- | --- |
+| How does Ingenuity fly in the thin Martian atmosphere? | [Ingenuity landing press kit, p. 4](Data/raw/pdf/45586_ingenuity_landing_press_kit.pdf#page=4) | The helicopter's low mass and large, fast-spinning rotor blades |
+| Where did Perseverance land? | [Perseverance landing press kit, p. 63](Data/raw/pdf/45585_mars_2020_landing_press_kit.pdf#page=63) | Jezero Crater and its location within Isidis Planitia |
+
+For the Ingenuity question, the first result began with this metadata.
+
+```text
+RANK: 1
+Similarity: 0.8301
+Document: 45586_ingenuity_landing_press_kit.pdf
+Page: 4
+Chunk ID: 45586_ingenuity_landing_press_kit_p4_c2
+Section: Introduction > 7 Things to Know About Ingenuity
+Tokens: 188
+```
+
+- **Similarity** measures how closely the passage matches the question. The score ranks matches and does not estimate the probability that an answer is correct. The script always returns the nearest passages, even for an unrelated question.
+- **Document and page** identify the source. Page numbers start at 1 and include the cover. The suffix `p4_c2` means the second passage on PDF page 4.
+- **Section and tokens** show where the passage belongs and its length under the chunking tokenizer. The passage text follows the metadata.
+
+These press kits describe the missions at the time of publication. For example, the landing kit describes Jezero Crater as the planned landing site. Use the source wording when distinguishing plans from later outcomes.
+
+### How ranking works
+
+[semantic_search.py](Retrieval/semantic_search.py) loads the saved vectors, passage metadata and model configuration. It prefixes the question with the BGE retrieval instruction and encodes it with the same model used for the passages. Both query and passage vectors have unit length, so their dot product gives cosine similarity.
+
+NumPy compares the query with all 380 rows and sorts the scores from highest to lowest. No vector database or separate indexing step is needed. Change `TOP_K` in the script to adjust the number of results. The terminal reports query encoding time separately from vector search time.
 
 ## Explore the data
 
@@ -17,31 +84,28 @@ The [embedding files](Data/processed/embeddings/) cover PDF text only. Images an
 | [InSight weather](Data/raw/csv/mars_weather.csv) | 7 Martian days of temperature, pressure and wind data | [InSight Weather API](Ingestion/download_mars_weather.py) |
 | [Mission press kits](Data/raw/pdf/) | 3 PDFs covering Perseverance and Ingenuity, 168 pages total | [PDF extraction script](Processing/extract_pdf.py) |
 
-## Quick start
+## Rebuild the pipeline
 
-The raw data and cleaned pages are included. These commands use a macOS or Linux shell and Python 3.9.6 for data processing. Embedding generation uses a separate Python 3.12 environment. Run the scripts from the project root.
+Skip this section if you only want to search. Rebuilding replaces the corresponding JSON, text and NumPy outputs. The processing scripts leave the raw inputs unchanged.
 
-> The repository includes the processed passages and embeddings. To inspect them without downloading the model, go directly to [Trace a vector to its source](#trace-a-vector-to-its-source).
+The project has two paths through the PDFs.
+
+| Goal | Steps |
+| --- | --- |
+| Rebuild the passages used in search | [PDF layout and paragraphs](#build-passages-from-pdf-layout) → [text embeddings](#generate-text-embeddings) → [semantic search](#run-a-search) |
+| Inspect plain-text extraction or compare chunking strategies | [Extract and clean pages](#validate-the-data-and-clean-pdf-text) → [fixed-size chunks](#compare-with-fixed-size-chunks) |
+
+Use a separate environment for ingestion and PDF processing. These versions were tested with Python 3.9.6. Run the following from the repository root in a new shell. The first use of the MiniLM tokenizer requires internet access unless it is cached.
 
 ```bash
-git clone https://github.com/HetSuhagiya/RAG-NASA.git
-cd RAG-NASA
-python3 -m venv .venv
+python3.9 -m venv .venv
 source .venv/bin/activate
-python -m pip install pandas==2.3.3 numpy==2.0.2 Pillow==11.3.0 PyMuPDF==1.26.5
+python -m pip install pandas==2.3.3 numpy==2.0.2 Pillow==11.3.0 PyMuPDF==1.26.5 transformers==4.57.6
 ```
-
-To check the existing outputs without rewriting any files, run the cleaning comparison first.
-
-```bash
-python Processing/validate_cleaning.py
-```
-
-For the included snapshot, expect **0 unexpected changes** across all three documents. The comparison allows for intentional edits such as removing standalone page numbers and expanding ligatures.
 
 ## Validate the data and clean PDF text
 
-Validation replaces the report, and extraction and cleaning replace their respective JSON files. The raw inputs stay unchanged.
+Run the validator to check all three data types. The remaining scripts extract and compare PDF text. The included snapshot has zero unexpected word changes across all three documents.
 
 ```bash
 python Ingestion/validate_data.py
@@ -62,10 +126,9 @@ python Processing/validate_cleaning.py
 
 ## Build passages from PDF layout
 
-This workflow starts from [raw PDFs](Data/raw/pdf/) and uses page geometry to reconstruct the text. The cleaned JSON from the previous section is used for the fixed-size comparison below. The first tokenizer run needs internet access unless the model files are cached.
+This workflow starts from [raw PDFs](Data/raw/pdf/) and uses page geometry to reconstruct the text. The cleaned JSON from the previous section is used for the fixed-size comparison below.
 
 ```bash
-python -m pip install transformers==4.57.6
 python Processing/inspect_structure.py
 python Processing/extract_layout.py
 python Processing/build_hierarchy.py
@@ -105,12 +168,10 @@ The [374 baseline chunks](Data/processed/chunks/fixed_200/) include character of
 
 [generate_embeddings.py](Embeddings/generate_embeddings.py) encodes passage text with `BAAI/bge-large-en-v1.5`. It checks for empty text, duplicate IDs and passages that exceed the BGE token budget. It selects Apple MPS, CUDA or CPU in that order. The first run downloads the model unless it is already cached.
 
-Run from the project root using Python 3.12. The virtual environment below lives outside the repository.
+Switch back to the [Python 3.12 search environment](#1-set-up-the-search-environment) after producing new paragraph chunks.
 
 ```bash
-python3.12 -m venv ~/.venvs/rag-nasa-embeddings
-source ~/.venvs/rag-nasa-embeddings/bin/activate
-python -m pip install sentence-transformers==6.3.0 torch==2.16.0 transformers==5.27.1 numpy==2.6.0
+source .venv312/bin/activate
 python Embeddings/generate_embeddings.py
 ```
 
@@ -122,9 +183,9 @@ The script replaces three files in [Data/processed/embeddings/](Data/processed/e
 | [chunks.json](Data/processed/embeddings/chunks.json) | Passage text, source metadata and BGE token counts in vector row order |
 | [embedding_config.json](Data/processed/embeddings/embedding_config.json) | Model, sequence limit, batch size, device and run totals, including 54,140 content tokens |
 
-### Trace a vector to its source
+## Trace a vector to its source
 
-Row `i` in the NumPy array corresponds to record `i` in the metadata. Run this example from the repository root to find a passage about Curiosity’s robotic arm in the Perseverance Rover section on [page 29 of the landing press kit](Data/raw/pdf/45585_mars_2020_landing_press_kit.pdf#page=29).
+Row `i` in the NumPy array corresponds to record `i` in the metadata. Run this example in Python from the repository root with NumPy installed to find a passage about Curiosity’s robotic arm in the Perseverance Rover section on [page 29 of the landing press kit](Data/raw/pdf/45585_mars_2020_landing_press_kit.pdf#page=29).
 
 ```python
 import json
@@ -151,6 +212,16 @@ print(vectors[i].shape, chunk["text"][:120])
 
 ## Refresh the raw data
 
-Install the optional download dependencies with `python -m pip install requests lxml`. Run individual scripts from [Ingestion/](Ingestion/) only when you want to refresh a collection. For example, `python Ingestion/download_mars_weather.py` replaces the InSight CSV and raw JSON using NASA's `DEMO_KEY`. Place additional PDFs directly in [Data/raw/pdf/](Data/raw/pdf/).
+Activate the processing environment with `source .venv/bin/activate`. Install the optional download dependencies with `python -m pip install requests lxml`. Run individual scripts from [Ingestion/](Ingestion/) only when you want to refresh a collection. For example, `python Ingestion/download_mars_weather.py` replaces the InSight CSV and raw JSON using NASA's `DEMO_KEY`. Place additional PDFs directly in [Data/raw/pdf/](Data/raw/pdf/).
 
 On case-sensitive filesystems, the image, exoplanet and planetary downloaders write to `data/raw/` while the checked-in files live under `Data/raw/`. Check the destination before rebuilding to avoid mixing snapshots.
+
+## Troubleshooting
+
+| Symptom | What to check |
+| --- | --- |
+| Python cannot import `sentence_transformers` | Activate `.venv312` for search and embedding generation. Use `.venv` for PDF processing. |
+| The model cannot load offline | Run once with internet access so the model can be cached. The saved passage vectors alone cannot encode a new question. |
+| Search reports a count mismatch or expects normalised embeddings | Restore all three [embedding files](Data/processed/embeddings/) from the same run or regenerate them together. Matching counts alone cannot detect shuffled metadata. |
+| A new PDF is missing from results | Confirm it has a corresponding [chunk file](Data/processed/chunks/), regenerate embeddings and restart the search prompt. |
+| A new PDF fails hierarchy extraction | Check its second page and heading styles. The [hierarchy rules](Processing/build_hierarchy.py) assume the format of these three press kits. |
