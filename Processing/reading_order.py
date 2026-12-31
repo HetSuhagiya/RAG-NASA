@@ -1,4 +1,4 @@
-"""Order text in Astra's three NASA press kits. Python 3.9+, no packages.
+"""Order text in three NASA press kits. Python 3.9+, no packages.
 Original elements stay unchanged. reading_order references their zero-based indices.
 """
 import argparse

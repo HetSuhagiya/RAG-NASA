@@ -1,4 +1,4 @@
-"""Group wrapped lines in Astra's reading-order JSON. Python 3.9+, no installs."""
+"""Group wrapped lines in reading-order JSON. Python 3.9+, no installs."""
 import json
 import re
 from pathlib import Path

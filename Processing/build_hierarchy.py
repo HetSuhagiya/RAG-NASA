@@ -1,4 +1,4 @@
-"""Astra: add page-level section metadata to the three NASA press kit layouts.
+"""Add page-level section metadata to the three NASA press kit layouts.
 Run from Processing/ with Python 3.9+. Uses only the standard library.
 """
 import argparse
