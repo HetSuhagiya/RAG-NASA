@@ -80,7 +80,7 @@ NumPy compares the query with all 380 rows and sorts the scores from highest to 
 | [Mars images](Data/raw/images/) | 100 JPEGs with NASA IDs, descriptions and source URLs in [image_metadata.csv](Data/raw/images/image_metadata.csv) | [NASA Image and Video Library](Ingestion/download_images.py) |
 | [Exoplanets](Data/raw/csv/exoplanet_composite.csv) | 6,488 planets from the `pscomppars` table | [NASA Exoplanet Archive](Ingestion/download_csv.py) |
 | [Planetary facts](Data/raw/csv/planetary_table_1.csv) | Measurements for 10 solar system bodies | [NASA Planetary Fact Sheet](Ingestion/download_planetary_data.py) |
-| [Curiosity weather](Data/raw/csv/curiosity_weather.csv) | 4,745 observations with [field descriptions](Data/raw/csv/curiosity_weather_metadata.json) | [Curiosity weather feed](Ingestion/download_curosity_weather.py) |
+| [Curiosity weather](Data/raw/csv/curiosity_weather.csv) | 4,745 observations with [field descriptions](Data/raw/csv/curiosity_weather_metadata.json) | [Curiosity weather feed](Ingestion/download_curiosity_weather.py) |
 | [InSight weather](Data/raw/csv/mars_weather.csv) | 7 Martian days of temperature, pressure and wind data | [InSight Weather API](Ingestion/download_mars_weather.py) |
 | [Mission press kits](Data/raw/pdf/) | 3 PDFs covering Perseverance and Ingenuity, 168 pages total | [PDF extraction script](Processing/extract_pdf.py) |
 
@@ -212,9 +212,7 @@ print(vectors[i].shape, chunk["text"][:120])
 
 ## Refresh the raw data
 
-Activate the processing environment with `source .venv/bin/activate`. Install the optional download dependencies with `python -m pip install requests lxml`. Run individual scripts from [Ingestion/](Ingestion/) only when you want to refresh a collection. For example, `python Ingestion/download_mars_weather.py` replaces the InSight CSV and raw JSON using NASA's `DEMO_KEY`. Place additional PDFs directly in [Data/raw/pdf/](Data/raw/pdf/).
-
-On case-sensitive filesystems, the image, exoplanet and planetary downloaders write to `data/raw/` while the checked-in files live under `Data/raw/`. Check the destination before rebuilding to avoid mixing snapshots.
+Activate the processing environment with `source .venv/bin/activate`. Install the optional download dependencies with `python -m pip install requests lxml`. Run individual scripts from [Ingestion/](Ingestion/) only when you want to refresh a collection. For example, `python Ingestion/download_mars_weather.py` replaces the InSight CSV and raw JSON using NASA's `DEMO_KEY`, or `NASA_API_KEY` if that environment variable is set. Place additional PDFs directly in [Data/raw/pdf/](Data/raw/pdf/). Download scripts write into `Data/raw/`.
 
 ## Troubleshooting
 

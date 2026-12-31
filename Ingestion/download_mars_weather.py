@@ -1,7 +1,8 @@
-
-import requests
-import pandas as pd
 import json
+import os
+
+import pandas as pd
+import requests
 
 from pathlib import Path
 
@@ -9,93 +10,99 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parents[1]
 OUTPUT_DIR = BASE_DIR / "Data" / "raw" / "csv"
 
-OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
-
 # NASA InSight Weather API
 URL = "https://api.nasa.gov/insight_weather/"
 
-params = {
-    "api_key": "DEMO_KEY",
-    "feedtype": "json",
-    "ver": "1.0"
-}
 
-print("Requesting Mars weather data...")
+def main():
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
-response = requests.get(
-    URL,
-    params=params,
-    timeout=60
-)
+    params = {
+        "api_key": os.environ.get("NASA_API_KEY", "DEMO_KEY"),
+        "feedtype": "json",
+        "ver": "1.0"
+    }
 
-response.raise_for_status()
+    print("Requesting Mars weather data...")
 
-data = response.json()
-
-sol_keys = data.get("sol_keys", [])
-
-if not sol_keys:
-    raise ValueError(
-        "No weather observations returned by NASA."
+    response = requests.get(
+        URL,
+        params=params,
+        timeout=60
     )
 
-records = []
+    response.raise_for_status()
 
-for sol in sol_keys:
+    data = response.json()
 
-    observation = data.get(sol, {})
+    sol_keys = data.get("sol_keys", [])
 
-    temperature = observation.get("AT", {})
-    pressure = observation.get("PRE", {})
-    wind = observation.get("HWS", {})
+    if not sol_keys:
+        raise ValueError(
+            "No weather observations returned by NASA."
+        )
 
-    records.append({
-        "sol": int(sol),
-        "season": observation.get("Season"),
-        "first_utc": observation.get("First_UTC"),
-        "last_utc": observation.get("Last_UTC"),
+    records = []
 
-        "temperature_avg_c": temperature.get("av"),
-        "temperature_min_c": temperature.get("mn"),
-        "temperature_max_c": temperature.get("mx"),
-        "temperature_samples": temperature.get("ct"),
+    for sol in sol_keys:
 
-        "pressure_avg_pa": pressure.get("av"),
-        "pressure_min_pa": pressure.get("mn"),
-        "pressure_max_pa": pressure.get("mx"),
-        "pressure_samples": pressure.get("ct"),
+        observation = data.get(sol, {})
 
-        "wind_avg_ms": wind.get("av"),
-        "wind_min_ms": wind.get("mn"),
-        "wind_max_ms": wind.get("mx"),
-        "wind_samples": wind.get("ct"),
+        temperature = observation.get("AT", {})
+        pressure = observation.get("PRE", {})
+        wind = observation.get("HWS", {})
 
-        "source": "NASA InSight Weather API"
-    })
+        records.append({
+            "sol": int(sol),
+            "season": observation.get("Season"),
+            "first_utc": observation.get("First_UTC"),
+            "last_utc": observation.get("Last_UTC"),
 
-df = pd.DataFrame(records)
+            "temperature_avg_c": temperature.get("av"),
+            "temperature_min_c": temperature.get("mn"),
+            "temperature_max_c": temperature.get("mx"),
+            "temperature_samples": temperature.get("ct"),
 
-df = df.sort_values("sol")
+            "pressure_avg_pa": pressure.get("av"),
+            "pressure_min_pa": pressure.get("mn"),
+            "pressure_max_pa": pressure.get("mx"),
+            "pressure_samples": pressure.get("ct"),
 
-# Save structured CSV
-csv_path = OUTPUT_DIR / "mars_weather.csv"
+            "wind_avg_ms": wind.get("av"),
+            "wind_min_ms": wind.get("mn"),
+            "wind_max_ms": wind.get("mx"),
+            "wind_samples": wind.get("ct"),
 
-df.to_csv(csv_path, index=False)
+            "source": "NASA InSight Weather API"
+        })
 
-# Preserve original API response
-json_path = OUTPUT_DIR / "mars_weather_raw.json"
+    df = pd.DataFrame(records)
 
-with open(json_path, "w") as file:
-    json.dump(data, file, indent=4)
+    df = df.sort_values("sol")
 
-print("\nDownload successful")
-print(f"Rows: {df.shape[0]}")
-print(f"Columns: {df.shape[1]}")
-print(f"CSV saved: {csv_path}")
-print(f"JSON saved: {json_path}")
+    # Save structured CSV
+    csv_path = OUTPUT_DIR / "mars_weather.csv"
 
-print("\nDataset preview:")
-print(df.head())
+    df.to_csv(csv_path, index=False)
 
-print("\nMissing values:")
-print(df.isnull().sum())
+    # Preserve original API response
+    json_path = OUTPUT_DIR / "mars_weather_raw.json"
+
+    with open(json_path, "w", encoding="utf-8") as file:
+        json.dump(data, file, indent=4, ensure_ascii=False)
+
+    print("\nDownload successful")
+    print(f"Rows: {df.shape[0]}")
+    print(f"Columns: {df.shape[1]}")
+    print(f"CSV saved: {csv_path}")
+    print(f"JSON saved: {json_path}")
+
+    print("\nDataset preview:")
+    print(df.head())
+
+    print("\nMissing values:")
+    print(df.isnull().sum())
+
+
+if __name__ == "__main__":
+    main()
