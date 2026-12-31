@@ -1,4 +1,3 @@
-
 import requests
 import pandas as pd
 import time
@@ -9,9 +8,7 @@ from io import BytesIO
 
 # Directory configuration
 BASE_DIR = Path(__file__).resolve().parents[1]
-OUTPUT_DIR = BASE_DIR / "data" / "raw" / "images"
-
-OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
+OUTPUT_DIR = BASE_DIR / "Data" / "raw" / "images"
 
 # NASA API configuration
 API_URL = "https://images-api.nasa.gov/search"
@@ -26,125 +23,131 @@ SEARCH_QUERIES = [
 
 IMAGES_PER_QUERY = 20
 
-metadata = []
-downloaded_ids = set()
 
-session = requests.Session()
+def main():
+    OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
-for query in SEARCH_QUERIES:
+    metadata = []
+    downloaded_ids = set()
 
-    print(f"\nSearching: {query}")
+    session = requests.Session()
 
-    params = {
-        "q": query,
-        "media_type": "image",
-        "page_size": 100
-    }
+    for query in SEARCH_QUERIES:
 
-    response = session.get(
-        API_URL,
-        params=params,
-        timeout=60
-    )
+        print(f"\nSearching: {query}")
 
-    response.raise_for_status()
+        params = {
+            "q": query,
+            "media_type": "image",
+            "page_size": 100
+        }
 
-    items = response.json()["collection"]["items"]
+        response = session.get(
+            API_URL,
+            params=params,
+            timeout=60
+        )
 
-    downloaded = 0
+        response.raise_for_status()
 
-    for item in items:
+        items = response.json()["collection"]["items"]
 
-        if downloaded >= IMAGES_PER_QUERY:
-            break
+        downloaded = 0
 
-        try:
-            data = item["data"][0]
-            nasa_id = data["nasa_id"]
+        for item in items:
 
-            # Prevent duplicate images
-            if nasa_id in downloaded_ids:
-                continue
+            if downloaded >= IMAGES_PER_QUERY:
+                break
 
-            links = item.get("links", [])
+            try:
+                data = item["data"][0]
+                nasa_id = data["nasa_id"]
 
-            image_url = next(
-                (
-                    link["href"]
-                    for link in links
-                    if link.get("rel") == "preview"
-                ),
-                None
-            )
+                # Prevent duplicate images
+                if nasa_id in downloaded_ids:
+                    continue
 
-            if not image_url:
-                continue
+                links = item.get("links", [])
 
-            image_response = session.get(
-                image_url,
-                timeout=60
-            )
+                image_url = next(
+                    (
+                        link["href"]
+                        for link in links
+                        if link.get("rel") == "preview"
+                    ),
+                    None
+                )
 
-            image_response.raise_for_status()
+                if not image_url:
+                    continue
 
-            # Validate the image
-            image = Image.open(
-                BytesIO(image_response.content)
-            ).convert("RGB")
+                image_response = session.get(
+                    image_url,
+                    timeout=60
+                )
 
-            safe_id = "".join(
-                c if c.isalnum() or c in "-_" else "_"
-                for c in nasa_id
-            )
+                image_response.raise_for_status()
 
-            filename = f"{safe_id}.jpg"
-            filepath = OUTPUT_DIR / filename
+                # Validate the image
+                image = Image.open(
+                    BytesIO(image_response.content)
+                ).convert("RGB")
 
-            image.save(filepath, format="JPEG", quality=95)
+                safe_id = "".join(
+                    c if c.isalnum() or c in "-_" else "_"
+                    for c in nasa_id
+                )
 
-            # Preserve original metadata
-            metadata.append({
-                "nasa_id": nasa_id,
-                "title": data.get("title"),
-                "description": data.get("description"),
-                "date_created": data.get("date_created"),
-                "center": data.get("center"),
-                "keywords": "|".join(
-                    data.get("keywords") or []
-                ),
-                "photographer": data.get("photographer"),
-                "search_query": query,
-                "image_url": image_url,
-                "asset_manifest_url": item.get("href"),
-                "local_path": str(
-                    filepath.relative_to(BASE_DIR)
-                ),
-                "width": image.width,
-                "height": image.height
-            })
+                filename = f"{safe_id}.jpg"
+                filepath = OUTPUT_DIR / filename
 
-            downloaded_ids.add(nasa_id)
-            downloaded += 1
+                image.save(filepath, format="JPEG", quality=95)
 
-            print(
-                f"[{downloaded}/{IMAGES_PER_QUERY}] "
-                f"{filename}"
-            )
+                # Preserve original metadata
+                metadata.append({
+                    "nasa_id": nasa_id,
+                    "title": data.get("title"),
+                    "description": data.get("description"),
+                    "date_created": data.get("date_created"),
+                    "center": data.get("center"),
+                    "keywords": "|".join(
+                        data.get("keywords") or []
+                    ),
+                    "photographer": data.get("photographer"),
+                    "search_query": query,
+                    "image_url": image_url,
+                    "asset_manifest_url": item.get("href"),
+                    "local_path": filepath.relative_to(BASE_DIR).as_posix(),
+                    "width": image.width,
+                    "height": image.height
+                })
 
-            time.sleep(0.5)
+                downloaded_ids.add(nasa_id)
+                downloaded += 1
 
-        except Exception as error:
-            print(f"Failed to download image: {error}")
+                print(
+                    f"[{downloaded}/{IMAGES_PER_QUERY}] "
+                    f"{filename}"
+                )
 
-    print(f"Category total: {downloaded}")
+                time.sleep(0.5)
 
-    # Save progress after each category
-    pd.DataFrame(metadata).to_csv(
-        OUTPUT_DIR / "image_metadata.csv",
-        index=False
-    )
+            except Exception as error:
+                print(f"Failed to download image: {error}")
 
-print("\nDownload complete")
-print(f"Total images: {len(metadata)}")
-print(f"Metadata records: {len(metadata)}")
-print(f"Saved to: {OUTPUT_DIR}")
+        print(f"Category total: {downloaded}")
+
+        # Save progress after each category
+        pd.DataFrame(metadata).to_csv(
+            OUTPUT_DIR / "image_metadata.csv",
+            index=False
+        )
+
+    print("\nDownload complete")
+    print(f"Total images: {len(metadata)}")
+    print(f"Metadata records: {len(metadata)}")
+    print(f"Saved to: {OUTPUT_DIR}")
+
+
+if __name__ == "__main__":
+    main()
