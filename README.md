@@ -6,7 +6,7 @@ Search NASA press kits about the Perseverance rover and Ingenuity helicopter by 
 
 For a written answer with inline citations, [run the local RAG pipeline](#generate-a-cited-answer). It sends the five highest-ranked Qdrant passages to Qwen3 8B through Ollama. The [Mars images and scientific tables](#explore-the-data) have been collected and validated separately. Search currently covers PDF text only.
 
-[Run a search](#run-a-search) · [Generate an answer](#generate-a-cited-answer) · [Evaluation graphs](#evaluation-results) · [Understand the results](#understand-the-results) · [Explore the data](#explore-the-data) · [Rebuild the pipeline](#rebuild-the-pipeline) · [Troubleshooting](#troubleshooting)
+[Run a search](#run-a-search) · [Generate an answer](#generate-a-cited-answer) · [Evaluation results](#evaluation-results) · [What went wrong](#what-went-wrong-and-how-we-responded) · [Understand the results](#understand-the-results) · [Explore the data](#explore-the-data) · [Rebuild the pipeline](#rebuild-the-pipeline) · [Troubleshooting](#troubleshooting)
 
 ## Run a search
 
@@ -99,17 +99,64 @@ The source list maps each citation to a PDF and page. The script flags out-of-ra
 
 ## Evaluation results
 
-At the default **Top-5**, Qdrant retrieved at least one labelled passage for **54 of 60** answerable development questions. It found all required evidence for **50 of 60**. Increasing the cutoff to ten passages covered three more questions in full.
+**We kept Qdrant’s original five passages as the default.** Reranking put a relevant passage first more often, but fewer answers included every requested fact. The reranker runs only in [the evaluation script](Evaluation/rerank.py).
 
-![Evidence coverage rises from 51.7% at Top-1 to 88.3% at Top-10. At Top-5, four of twelve multi-part questions and both misleading questions lacked complete evidence.](Data/evaluation/coverage.svg)
+The [evaluation set](Data/evaluation/golden_dataset.json) contains 100 questions. We used 60 answerable questions to measure retrieval and answer quality, plus 10 unsupported questions to check when Qwen declines to answer. The remaining 30 questions are reserved for a later test.
 
-The first graph shows how much evidence the retriever found. Grey indicates no labelled match. The second shows the share of questions missing any required evidence within each category. The misleading category has only two examples, so its rate is particularly uncertain.
+### How we tested the pipeline
 
-The [100-question dataset](Data/evaluation/golden_dataset.json) includes 70 development questions and 30 held out for later testing. Ten unsupported development questions were excluded from retrieval scores. These are preliminary results. Some equivalent sources were added after reviewing misses, and other valid passages may still be unlabelled.
+We kept the Qwen3 8B model and prompt fixed and changed which passages it received. The reference answers stayed out of the prompt.
 
-In the [ten-answer sample](Data/evaluation/answers.json), Qwen cited sources for all eight answerable questions and declined both unsupported questions. All citation numbers were in range. Factual accuracy and citation support still need review.
+| Evidence supplied to Qwen | Answers with all requested facts | Answers citing every labelled evidence group |
+| --- | ---: | ---: |
+| **Default** · Five passages ranked by Qdrant | **47/60 (78.3%)** | 37/60 (61.7%) |
+| **Reranked** · Five selected from the same ten candidates by a [MiniLM cross-encoder](Evaluation/rerank.py) | 41/60 (68.3%) | 36/60 (60.0%) |
+| **Reference** · One preselected passage per required evidence group | 56/60 (93.3%) | 54/60 (90.0%) |
 
-[Reproduce the evaluation](Evaluation/README.md) or download the [interactive HTML report](Data/evaluation/report.html) and open it locally to inspect individual misses, answers and sources.
+The answer counts come from an assistant review of the requested facts, units and timing in one development run. The citation counts measure whether cited passage IDs matched the labels. A matching ID alone cannot establish that a passage supports a claim. Some equivalent passages may be missing from the labels.
+
+Both search methods in this experiment declined all ten unsupported questions. Qwen also declined all ten when supplied with no passages, an easier check. The two false-premise questions were **answerable** because the documents contained enough evidence to correct the premise.
+
+### Why a better first result did not settle the decision
+
+| Retrieval check | Original ranking | Reranked |
+| --- | ---: | ---: |
+| First passage matched a labelled source | 39/60 | 44/60 |
+| Top five included at least one labelled source | 54/60 | 55/60 |
+| Top five covered every required evidence group | 50/60 | 49/60 |
+| Average share of required evidence groups found in the top five | 86.7% | 86.7% |
+
+At five passages, reranking recovered complete evidence for three questions and lost it for four others. A question asking for two facts can lose its second source even when the first result improves. Reranking also added a median **20.6 ms** per question on Apple MPS, excluding model loading and the initial search.
+
+![Original Qdrant ranking. Complete evidence coverage rose from 51.7% at one passage to 88.3% at ten. Four of twelve multi-part questions lacked complete evidence at five.](Data/evaluation/coverage.svg)
+
+The graph shows the original Qdrant ranking. Increasing the cutoff from five to ten recovered complete evidence for three more questions. We have not tested whether giving Qwen all ten passages improves the answers.
+
+## What went wrong and how we responded
+
+### Missing evidence led to incomplete answers
+
+**Peak rover power (Q019).** Qwen declined to give a figure because the original five passages missed the peak demand. Reranking moved [the relevant passage on page 38](Data/raw/pdf/mars_2020_launch_press_kit.pdf#page=38) into first place, and Qwen correctly answered **900 W**. This fixed the individual example in the experiment.
+
+**Helicopter charging (Q066).** The comparison needed two passages from the Ingenuity kit, one about [charging during cruise](Data/raw/pdf/45586_ingenuity_landing_press_kit.pdf#page=18) and another about [daily solar charging on Mars](Data/raw/pdf/45586_ingenuity_landing_press_kit.pdf#page=28). Reranking lost complete coverage and Qwen declined. The original ranking preserved both facts. This is one reason we kept it as the default.
+
+### The right source was present, but the answer was wrong
+
+**Flight test schedule (Q041).** The [first passage](Data/raw/pdf/45586_ingenuity_landing_press_kit.pdf#page=22) explicitly says each test block lasts three sols. Qwen declined with five passages and answered correctly with that passage alone, although it omitted the citation. A shorter context helped in this example. We still need a controlled comparison at different passage counts.
+
+**Controlled flight milestone (Q050).** Qwen cited [page 9 of the launch kit](Data/raw/pdf/mars_2020_launch_press_kit.pdf#page=9) but confused the 2016 controlled flight demonstration with the January 2018 full-function test. Both events appear in the same passage. The citation ID passed validation. Reviewing the claim alongside its source exposed the error. The paired report now lets readers expand the cited passages for this check.
+
+**False premises (Q035 and Q046).** Qwen declined questions about joystick control and petrol refills even with evidence describing [autonomous flight](Data/raw/pdf/45586_ingenuity_landing_press_kit.pdf#page=16) and [solar-charged batteries](Data/raw/pdf/45586_ingenuity_landing_press_kit.pdf#page=28). The desired response corrects the assumption. This remains open. A future prompt test should distinguish a contradicted premise from a question the documents cannot answer.
+
+### The benchmark itself was ambiguous
+
+**Touchdown time (Q012).** The question did not specify a press kit. The [launch kit](Data/raw/pdf/mars_2020_launch_press_kit.pdf#page=28) estimated 3:45 p.m. local solar time, while the [landing kit](Data/raw/pdf/45585_mars_2020_landing_press_kit.pdf#page=24) gave 3:53 p.m. The reranked answer cited the earlier estimate correctly. We retained the original scoring for comparability and recorded the alternative. Accepting either estimate raises the reranked result from 41 to 42 of 60. Specify the edition before reusing this question for model selection.
+
+### Inspect the evidence
+
+- [Evaluation guide](Evaluation/README.md) explains how to reproduce the runs and regenerate the Matplotlib graphs.
+- [Original answer review](Data/evaluation/review.md) and [reranking review](Data/evaluation/reranking.md) list the questions that changed and the grading decisions.
+- Open the [retrieval report](Data/evaluation/report.html), [retrieved versus reference comparison](Data/evaluation/comparison.html) or [original versus reranked comparison](Data/evaluation/reranking.html) locally to inspect individual results.
 
 ## Understand the results
 

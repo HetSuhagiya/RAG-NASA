@@ -54,34 +54,51 @@ def retrieve(rows):
     (DATA / "retrieval.json").write_text(json.dumps(output, indent=2) + "\n")
 
 
-def generate(rows):
+def generate(rows, compare=False, reranked=False):
     from rag_pipeline import build_context, build_prompt, generate_answer, TOP_K, LLM_MODEL
 
     chunks = json.loads((ROOT / "Data/processed/embeddings/chunks.json").read_text())
     corpus = {c["chunk_id"]: c for c in chunks}
-    runs = {r["id"]: r for r in json.loads((DATA / "retrieval.json").read_text())}
+    rankings = DATA / ("reranked.json" if reranked else "retrieval.json")
+    runs = {r["id"]: r for r in json.loads(rankings.read_text())}
+    target = DATA / ("comparison.json" if compare else "answers.json")
+    if reranked:
+        target = DATA / "reranked_answers.json"
     output = []
     for row in rows:
-        if row["id"] not in {"Q001", "Q004", "Q008", "Q030", "Q033", "Q065", "Q066", "Q067", "Q086", "Q087"}:
+        if not (compare or reranked) and row["id"] not in {"Q001", "Q004", "Q008", "Q030", "Q033", "Q065", "Q066", "Q067", "Q086", "Q087"}:
             continue
         ids = runs[row["id"]]["ranked"][:TOP_K]
-        results = [dict(corpus[i], document=corpus[i]["document_name"], page=corpus[i]["page_number"]) for i in ids]
-        start = perf_counter()
-        answer = generate_answer(build_prompt(row["question"], build_context(results)))
-        citations = sorted(set(map(int, re.findall(r"\[S(\d+)\]", answer))))
-        output.append(dict(id=row["id"], model=LLM_MODEL, question=row["question"], sources=ids,
-                           answer=answer, citations=citations,
-                           invalid_ids=[i for i in citations if not 1 <= i <= len(ids)],
-                           generation_seconds=round(perf_counter() - start, 2)))
-        (DATA / "answers.json").write_text(json.dumps(output, indent=2, ensure_ascii=False) + "\n")
-        print(row["id"], flush=True)
+        contexts = {"retrieved": ids}
+        if compare:
+            # One labelled passage per required fact. Unsupported controls get no evidence.
+            contexts["gold"] = list(dict.fromkeys(g[0]["chunk_id"] for g in row["evidence"]))
+        for context, ids in contexts.items():
+            results = [dict(corpus[i], document=corpus[i]["document_name"], page=corpus[i]["page_number"]) for i in ids]
+            start = perf_counter()
+            answer = generate_answer(build_prompt(row["question"], build_context(results)))
+            citations = sorted(set(map(int, re.findall(r"\[S(\d+)\]", answer))))
+            output.append(dict(id=row["id"], model=LLM_MODEL, question=row["question"], sources=ids,
+                               answer=answer, citations=citations,
+                               invalid_ids=[i for i in citations if not 1 <= i <= len(ids)],
+                               generation_seconds=round(perf_counter() - start, 2)))
+            if compare:
+                output[-1]["context"] = context
+            target.write_text(json.dumps(output, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            print(row["id"], context, flush=True)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--answers", action="store_true", help="Use stored rankings for ten Ollama checks")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--reranked", action="store_true", help="Generate all development answers from reranked passages")
+    mode.add_argument("--compare", action="store_true", help="Compare top-five and labelled passages on all development questions")
+    mode.add_argument("--answers", action="store_true", help="Use stored rankings for ten Ollama checks")
     args = parser.parse_args()
     dataset = json.loads((DATA / "golden_dataset.json").read_text())
     assert len({r["id"] for r in dataset}) == len(dataset)
     dev = [r for r in dataset if r["split"] == "dev"]
-    (generate if args.answers else retrieve)(dev)
+    if args.answers or args.compare or args.reranked:
+        generate(dev, args.compare, args.reranked)
+    else:
+        retrieve(dev)

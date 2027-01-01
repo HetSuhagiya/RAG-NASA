@@ -1,8 +1,11 @@
 """Render the saved development run as an HTML report and README chart."""
+from base64 import b64encode
 from collections import defaultdict
 from html import escape
 import json
 from statistics import mean, median
+from matplotlib.figure import Figure
+from matplotlib.ticker import PercentFormatter
 from evaluate import DATA, KS, score
 
 
@@ -10,36 +13,36 @@ def read(name):
     return json.loads((DATA / name).read_text(encoding="utf-8"))
 
 
-def bar(label, value, caption, color):
-    return (f'<div class="row"><span>{label}</span><div class="track">'
-            f'<div style="width:{value:.3%};background:{color}"></div></div>'
-            f'<b>{caption}</b></div>')
-
-
 def chart(metrics, categories):
-    svg = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 492" width="840" height="492">',
-           '<rect width="840" height="492" rx="14" fill="#f5f8fc"/>',
-           '<g font-family="Arial, sans-serif" font-size="16" fill="#183047">',
-           '<text x="26" y="37" font-size="22" font-weight="bold">Evidence coverage by retrieval depth</text>',
-           '<text x="26" y="67">Share of questions with all required evidence (teal) or only part (blue)</text>']
-    for i, k in enumerate(KS):
-        y = 87 + i * 32
-        svg.append(f'<text x="26" y="{y+16}">Top {k}</text>')
-        for key, color in [(None, '#dfe6ef'), ('hit', '#88b5ef'), ('complete', '#007767')]:
-            value = mean(m[key] for m in metrics[k]) if key else 1
-            svg.append(f'<rect x="190" y="{y}" width="{500*value:.2f}" height="19" fill="{color}"/>')
-        svg.append(f'<text x="705" y="{y+16}">{value:.1%} full</text>')
-    svg.append('<text x="26" y="252" font-size="22" font-weight="bold">Questions missing evidence at Top-5</text>')
-    for i, (label, values) in enumerate(sorted(categories.items(), key=lambda pair: mean(pair[1]))):
-        y = 271 + i * 30
-        misses = len(values) - sum(values)
-        name = {"multi": "Multi-part", "number": "Numerical", "fact": "Factual"}.get(label, label.title())
-        svg.append(f'<text x="26" y="{y+15}">{escape(name)}</text>'
-                   f'<rect x="190" y="{y}" width="500" height="17" fill="#dfe6ef"/>'
-                   f'<rect x="190" y="{y}" width="{500*misses/len(values):.2f}" height="17" fill="#bf542a"/>'
-                   f'<text x="705" y="{y+15}">{misses} of {len(values)}</text>')
-    svg.append('</g></svg>')
-    (DATA / 'coverage.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
+    fig = Figure(figsize=(10, 7), layout="constrained")
+    coverage, misses = fig.subplots(2, 1, height_ratios=[4, 6])
+    labels = [f"Top {k}" for k in KS]
+    full = [mean(m["complete"] for m in metrics[k]) for k in KS]
+    hit = [mean(m["hit"] for m in metrics[k]) for k in KS]
+    left = [0] * len(KS)
+    for values, color, label in [(full, "#007767", "Complete"), (hit, "#88b5ef", "Partial"),
+                                 ([1] * len(KS), "#e1e7ef", "No match")]:
+        coverage.barh(labels, [v - l for v, l in zip(values, left)], left=left, color=color, label=label)
+        left = values
+    coverage.bar_label(coverage.containers[0], labels=[f"{v:.1%}" for v in full],
+                       label_type="center", color="white")
+    coverage.set_title("Evidence coverage by retrieval depth", loc="left")
+    coverage.legend(loc="lower right", bbox_to_anchor=(1, 1), ncols=3, frameon=False)
+
+    groups = sorted(categories.items(), key=lambda pair: mean(pair[1]))
+    names = {"multi": "Multi-part", "number": "Numerical", "fact": "Factual"}
+    bars = misses.barh([names.get(k, k.title()) for k, _ in groups],
+                       [1 - mean(v) for _, v in groups], color="#bf542a")
+    misses.bar_label(bars, labels=[f"{len(v)-sum(v)} of {len(v)}" for _, v in groups], padding=5)
+    misses.set_title("Questions missing evidence at Top-5", loc="left")
+    for ax in (coverage, misses):
+        ax.invert_yaxis()
+        ax.set_xlim(0, 1)
+        ax.xaxis.set_major_formatter(PercentFormatter(1))
+        ax.spines[:].set_visible(False)
+    path = DATA / "coverage.svg"
+    fig.savefig(path, bbox_inches="tight", metadata={"Date": None})
+    return b64encode(path.read_bytes()).decode("ascii")
 
 
 def render():
@@ -75,10 +78,8 @@ def render():
 body{font:16px/1.55 system-ui;color:#183047;background:#f2f5f8;margin:auto;max-width:880px;padding:4vw}
 header,section{padding:24px;margin-bottom:18px;border-radius:14px;background:white}
 header{background:#112e48;color:white}h1,h2{line-height:1.18;margin:8px 0 14px}small{letter-spacing:1px}
-.row{display:grid;grid-template-columns:25% 1fr 23%;align-items:center;font-size:14px;margin:8px 0;gap:8px}
-.row b{text-align:right;font-variant-numeric:tabular-nums}.track{background:#edf1f6;border-radius:5px;overflow:hidden}
-.track div{height:17px}details{border-top:1px solid #d9e1eb;padding:11px 0;overflow-wrap:anywhere}
-summary{cursor:pointer;font-weight:600}code,ol{font-size:13px}p{margin:8px 0}article{margin:20px 0}
+img{width:100%;height:auto}details{border-top:1px solid #d9e1eb;padding:11px 0;overflow-wrap:anywhere}
+summary{cursor:pointer;font-weight:600}code,ol{font-size:13px}p{margin:8px 0}
 </style><header><small>RAG-NASA / DEVELOPMENT RUN</small><h1>Can search find the evidence?</h1>''',
            f'<p>At five passages, {n-len(failures)} of {n} answerable questions have all labelled evidence. '
            f'{len(runs)-n} unsupported questions are excluded from ranking metrics.</p>',
@@ -87,15 +88,10 @@ summary{cursor:pointer;font-weight:600}code,ol{font-size:13px}p{margin:8px 0}art
            '<p>Any hit credits one matching passage. Complete requires a match for every required fact group. '
            'Recall averages the fraction of groups found per question. All bars run from 0 to 100%.</p>']
     for k in KS:
-        out.append(f'<article><b>Top {k}</b> · Mean reciprocal rank {mean(m["rr"] for m in metrics[k]):.3f}')
-        for key, label, color in [('hit','Any hit','#5078be'),('recall','Recall','#518497'),('complete','Complete','#007767')]:
-            v = mean(m[key] for m in metrics[k])
-            out.append(bar(label, v, f'{v:.1%}', color))
-        out.append('</article>')
-    out.append('</section><section><h2>Missing evidence at five passages</h2>'
-               '<p>Longer bars mean more questions with incomplete evidence. Small groups are sensitive to a single miss.</p>')
-    for label, values in sorted(categories.items(), key=lambda pair: mean(pair[1])):
-        out.append(bar(label.title(), 1-mean(values), f'{len(values)-sum(values)} / {len(values)}', '#c95a32'))
+        recall = mean(m["recall"] for m in metrics[k])
+        mrr = mean(m["rr"] for m in metrics[k])
+        out.append(f'<p>Top {k} · Recall {recall:.1%} · Mean reciprocal rank {mrr:.3f}</p>')
+    out.append(f'<img alt="Evidence coverage and category misses" src="data:image/svg+xml;base64,{chart(metrics, categories)}">')
     out.append('</section><section><h2>Review missed evidence</h2>'
                '<p>Expand a question to compare the reference with the retrieved passage IDs. '
                'Equivalent passages may still be missing from the labels.</p>')
@@ -114,7 +110,6 @@ summary{cursor:pointer;font-weight:600}code,ol{font-size:13px}p{margin:8px 0}art
                        f'{a["generation_seconds"]} s · Invalid citation IDs {a["invalid_ids"]}</details>')
     out.append('</section></html>')
     (DATA / 'report.html').write_text('\n'.join(out), encoding='utf-8')
-    chart(metrics, categories)
 
 
 if __name__ == '__main__':

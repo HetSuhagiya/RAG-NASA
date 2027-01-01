@@ -1,0 +1,3652 @@
+[
+  {
+    "id": "Q001",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 442.51,
+    "ranked": [
+      "mars_2020_launch_press_kit_p3_c2",
+      "45585_mars_2020_landing_press_kit_p3_c2",
+      "45585_mars_2020_landing_press_kit_p65_c2",
+      "45585_mars_2020_landing_press_kit_p28_c1",
+      "mars_2020_launch_press_kit_p30_c1",
+      "mars_2020_launch_press_kit_p58_c1",
+      "45585_mars_2020_landing_press_kit_p5_c2",
+      "mars_2020_launch_press_kit_p55_c3",
+      "mars_2020_launch_press_kit_p56_c1",
+      "mars_2020_launch_press_kit_p33_c2"
+    ],
+    "scores": [
+      8.358792304992676,
+      8.126615524291992,
+      7.828615188598633,
+      6.828747749328613,
+      6.229257583618164,
+      4.057187080383301,
+      0.8846471309661865,
+      -0.25406959652900696,
+      -1.8426040410995483,
+      -1.865190863609314
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.5
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.5
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.5
+      }
+    }
+  },
+  {
+    "id": "Q002",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 79.49,
+    "ranked": [
+      "mars_2020_launch_press_kit_p31_c3",
+      "mars_2020_launch_press_kit_p31_c1",
+      "45585_mars_2020_landing_press_kit_p29_c2",
+      "45585_mars_2020_landing_press_kit_p5_c2",
+      "mars_2020_launch_press_kit_p5_c2",
+      "45585_mars_2020_landing_press_kit_p30_c1",
+      "mars_2020_launch_press_kit_p31_c2",
+      "45585_mars_2020_landing_press_kit_p31_c1",
+      "mars_2020_launch_press_kit_p5_c1",
+      "45585_mars_2020_landing_press_kit_p46_c4"
+    ],
+    "scores": [
+      6.47720193862915,
+      5.465790748596191,
+      5.259679317474365,
+      5.206928253173828,
+      4.59014892578125,
+      4.478710651397705,
+      4.251215934753418,
+      1.5675380229949951,
+      -0.6236312985420227,
+      -3.195462465286255
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "3": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.25
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.25
+      }
+    }
+  },
+  {
+    "id": "Q003",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 21.59,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p54_c2",
+      "mars_2020_launch_press_kit_p51_c1",
+      "mars_2020_launch_press_kit_p31_c1",
+      "45585_mars_2020_landing_press_kit_p29_c2",
+      "mars_2020_launch_press_kit_p30_c2",
+      "45585_mars_2020_landing_press_kit_p6_c2",
+      "mars_2020_launch_press_kit_p55_c3",
+      "mars_2020_launch_press_kit_p16_c1",
+      "mars_2020_launch_press_kit_p30_c1",
+      "mars_2020_launch_press_kit_p7_c1"
+    ],
+    "scores": [
+      4.8391900062561035,
+      4.577335357666016,
+      0.5555582046508789,
+      0.4076942503452301,
+      -0.26564791798591614,
+      -0.4269252121448517,
+      -1.8579363822937012,
+      -2.4824724197387695,
+      -2.7508339881896973,
+      -5.041301250457764
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "3": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "5": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "10": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      }
+    }
+  },
+  {
+    "id": "Q004",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 21.57,
+    "ranked": [
+      "mars_2020_launch_press_kit_p17_c3",
+      "45585_mars_2020_landing_press_kit_p13_c3",
+      "mars_2020_launch_press_kit_p38_c2",
+      "mars_2020_launch_press_kit_p38_c1",
+      "45585_mars_2020_landing_press_kit_p40_c1",
+      "45585_mars_2020_landing_press_kit_p41_c1",
+      "45585_mars_2020_landing_press_kit_p37_c2",
+      "45586_ingenuity_landing_press_kit_p28_c1",
+      "45585_mars_2020_landing_press_kit_p41_c3",
+      "mars_2020_launch_press_kit_p39_c2"
+    ],
+    "scores": [
+      6.319458961486816,
+      5.17779541015625,
+      4.792912483215332,
+      4.539696216583252,
+      4.43342399597168,
+      4.362349510192871,
+      -2.603630781173706,
+      -6.669755935668945,
+      -7.8844895362854,
+      -8.544239044189453
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q005",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.47,
+    "ranked": [
+      "mars_2020_launch_press_kit_p19_c2",
+      "45585_mars_2020_landing_press_kit_p14_c2",
+      "45586_ingenuity_landing_press_kit_p12_c2",
+      "45585_mars_2020_landing_press_kit_p16_c3",
+      "mars_2020_launch_press_kit_p19_c1",
+      "45585_mars_2020_landing_press_kit_p16_c1",
+      "mars_2020_launch_press_kit_p21_c1",
+      "mars_2020_launch_press_kit_p23_c1",
+      "mars_2020_launch_press_kit_p3_c2",
+      "mars_2020_launch_press_kit_p23_c2"
+    ],
+    "scores": [
+      8.744091033935547,
+      8.484977722167969,
+      8.299657821655273,
+      5.461992263793945,
+      5.461835861206055,
+      4.615880489349365,
+      2.527500629425049,
+      1.434936761856079,
+      1.270569920539856,
+      0.8393892049789429
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.5
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.5
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.5
+      }
+    }
+  },
+  {
+    "id": "Q006",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.15,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p15_c1",
+      "45586_ingenuity_landing_press_kit_p13_c1",
+      "mars_2020_launch_press_kit_p20_c1",
+      "45585_mars_2020_landing_press_kit_p4_c4",
+      "mars_2020_launch_press_kit_p49_c1",
+      "45586_ingenuity_landing_press_kit_p15_c3",
+      "45585_mars_2020_landing_press_kit_p13_c1",
+      "45586_ingenuity_landing_press_kit_p14_c1",
+      "mars_2020_launch_press_kit_p20_c2",
+      "45586_ingenuity_landing_press_kit_p13_c2"
+    ],
+    "scores": [
+      5.396115303039551,
+      0.8738431930541992,
+      0.05219794809818268,
+      -5.927080154418945,
+      -6.000478744506836,
+      -6.205850601196289,
+      -6.691598892211914,
+      -7.264028072357178,
+      -7.794490814208984,
+      -7.927251815795898
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q008",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.04,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p18_c3",
+      "45586_ingenuity_landing_press_kit_p30_c1",
+      "mars_2020_launch_press_kit_p56_c1",
+      "45585_mars_2020_landing_press_kit_p64_c1",
+      "mars_2020_launch_press_kit_p56_c2",
+      "mars_2020_launch_press_kit_p4_c4",
+      "45585_mars_2020_landing_press_kit_p63_c1",
+      "45585_mars_2020_landing_press_kit_p53_c2",
+      "45586_ingenuity_landing_press_kit_p30_c2",
+      "45585_mars_2020_landing_press_kit_p4_c3"
+    ],
+    "scores": [
+      5.233539581298828,
+      2.370500087738037,
+      2.2717881202697754,
+      2.2150702476501465,
+      1.7645785808563232,
+      1.6440162658691406,
+      1.2467005252838135,
+      0.7343475222587585,
+      0.33172371983528137,
+      -1.0302119255065918
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q010",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 109.54,
+    "ranked": [
+      "mars_2020_launch_press_kit_p27_c2",
+      "mars_2020_launch_press_kit_p35_c2",
+      "45585_mars_2020_landing_press_kit_p38_c3",
+      "45585_mars_2020_landing_press_kit_p29_c1",
+      "mars_2020_launch_press_kit_p18_c1",
+      "45585_mars_2020_landing_press_kit_p21_c1",
+      "45585_mars_2020_landing_press_kit_p29_c2",
+      "mars_2020_launch_press_kit_p31_c1",
+      "45586_ingenuity_landing_press_kit_p20_c1",
+      "mars_2020_launch_press_kit_p35_c3"
+    ],
+    "scores": [
+      4.471478462219238,
+      3.9167912006378174,
+      3.2724056243896484,
+      1.6875548362731934,
+      1.6368536949157715,
+      0.14105670154094696,
+      0.02484845370054245,
+      -0.10560295730829239,
+      -1.7412301301956177,
+      -2.0522046089172363
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q012",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 85.73,
+    "ranked": [
+      "45586_ingenuity_landing_press_kit_p13_c1",
+      "45585_mars_2020_landing_press_kit_p14_c2",
+      "mars_2020_launch_press_kit_p19_c2",
+      "mars_2020_launch_press_kit_p28_c2",
+      "mars_2020_launch_press_kit_p27_c2",
+      "mars_2020_launch_press_kit_p4_c4",
+      "45586_ingenuity_landing_press_kit_p30_c1",
+      "mars_2020_launch_press_kit_p56_c1",
+      "45585_mars_2020_landing_press_kit_p18_c3",
+      "45585_mars_2020_landing_press_kit_p63_c1"
+    ],
+    "scores": [
+      3.1407694816589355,
+      2.4582977294921875,
+      1.9272561073303223,
+      0.9262422919273376,
+      -5.672497749328613,
+      -6.679300308227539,
+      -6.999871730804443,
+      -7.264949321746826,
+      -7.463244438171387,
+      -7.768077850341797
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.5
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.5
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.5
+      }
+    }
+  },
+  {
+    "id": "Q013",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.32,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p26_c2",
+      "45586_ingenuity_landing_press_kit_p23_c1",
+      "45585_mars_2020_landing_press_kit_p27_c3",
+      "45586_ingenuity_landing_press_kit_p4_c3",
+      "mars_2020_launch_press_kit_p47_c2",
+      "45586_ingenuity_landing_press_kit_p15_c2",
+      "45586_ingenuity_landing_press_kit_p19_c3",
+      "mars_2020_launch_press_kit_p9_c3",
+      "45585_mars_2020_landing_press_kit_p27_c1",
+      "45586_ingenuity_landing_press_kit_p6_c1"
+    ],
+    "scores": [
+      4.861276626586914,
+      3.633376121520996,
+      1.7907179594039917,
+      1.191937804222107,
+      1.139469861984253,
+      1.0882161855697632,
+      0.18150654435157776,
+      -0.604182243347168,
+      -1.8715732097625732,
+      -2.020075798034668
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q018",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.67,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p38_c2",
+      "mars_2020_launch_press_kit_p35_c1",
+      "45585_mars_2020_landing_press_kit_p38_c1",
+      "mars_2020_launch_press_kit_p17_c1",
+      "45585_mars_2020_landing_press_kit_p50_c1",
+      "45585_mars_2020_landing_press_kit_p29_c2",
+      "mars_2020_launch_press_kit_p31_c1",
+      "mars_2020_launch_press_kit_p32_c2",
+      "mars_2020_launch_press_kit_p32_c1",
+      "mars_2020_launch_press_kit_p32_c3"
+    ],
+    "scores": [
+      3.699939250946045,
+      2.960393190383911,
+      -5.744324684143066,
+      -6.619978904724121,
+      -8.64921760559082,
+      -9.141939163208008,
+      -9.212514877319336,
+      -11.1214599609375,
+      -11.162447929382324,
+      -11.209602355957031
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q019",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.56,
+    "ranked": [
+      "mars_2020_launch_press_kit_p38_c2",
+      "45585_mars_2020_landing_press_kit_p41_c1",
+      "mars_2020_launch_press_kit_p17_c3",
+      "45585_mars_2020_landing_press_kit_p13_c3",
+      "45585_mars_2020_landing_press_kit_p40_c1",
+      "mars_2020_launch_press_kit_p38_c1",
+      "mars_2020_launch_press_kit_p29_c3",
+      "45586_ingenuity_landing_press_kit_p18_c2",
+      "45585_mars_2020_landing_press_kit_p37_c2",
+      "45586_ingenuity_landing_press_kit_p28_c1"
+    ],
+    "scores": [
+      6.021004676818848,
+      5.492818832397461,
+      1.353790283203125,
+      0.7519251108169556,
+      -2.1523962020874023,
+      -2.366518259048462,
+      -4.3134894371032715,
+      -6.604898452758789,
+      -6.823959827423096,
+      -8.41417407989502
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q020",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 19.6,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p41_c3",
+      "mars_2020_launch_press_kit_p39_c2",
+      "45585_mars_2020_landing_press_kit_p41_c2",
+      "mars_2020_launch_press_kit_p39_c1",
+      "45585_mars_2020_landing_press_kit_p41_c1",
+      "mars_2020_launch_press_kit_p38_c2",
+      "45585_mars_2020_landing_press_kit_p13_c3",
+      "mars_2020_launch_press_kit_p17_c3",
+      "45585_mars_2020_landing_press_kit_p71_c3",
+      "mars_2020_launch_press_kit_p39_c3"
+    ],
+    "scores": [
+      6.819734573364258,
+      6.686750411987305,
+      -0.1084974929690361,
+      -0.16171373426914215,
+      -0.5226907730102539,
+      -2.50429105758667,
+      -2.6777455806732178,
+      -3.054830551147461,
+      -6.6821489334106445,
+      -8.0459623336792
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q021",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 23.05,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p43_c1",
+      "mars_2020_launch_press_kit_p41_c3",
+      "mars_2020_launch_press_kit_p41_c1",
+      "45585_mars_2020_landing_press_kit_p44_c1",
+      "45585_mars_2020_landing_press_kit_p23_c2",
+      "mars_2020_launch_press_kit_p41_c2",
+      "45585_mars_2020_landing_press_kit_p43_c3",
+      "45585_mars_2020_landing_press_kit_p23_c3",
+      "45585_mars_2020_landing_press_kit_p42_c1",
+      "45585_mars_2020_landing_press_kit_p43_c2"
+    ],
+    "scores": [
+      5.340419769287109,
+      3.2387712001800537,
+      2.18823504447937,
+      0.03427198529243469,
+      -0.7068052887916565,
+      -0.7836669683456421,
+      -1.3084394931793213,
+      -1.853501558303833,
+      -3.8719868659973145,
+      -3.878103733062744
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q023",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 30.6,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p49_c1",
+      "mars_2020_launch_press_kit_p36_c1",
+      "mars_2020_launch_press_kit_p35_c1",
+      "45585_mars_2020_landing_press_kit_p38_c2",
+      "45585_mars_2020_landing_press_kit_p39_c1",
+      "45585_mars_2020_landing_press_kit_p38_c1",
+      "mars_2020_launch_press_kit_p34_c2",
+      "mars_2020_launch_press_kit_p6_c3",
+      "mars_2020_launch_press_kit_p27_c1",
+      "mars_2020_launch_press_kit_p12_c2"
+    ],
+    "scores": [
+      5.656965255737305,
+      4.193163871765137,
+      3.2912423610687256,
+      3.103803873062134,
+      -1.1415643692016602,
+      -1.6398990154266357,
+      -4.745911121368408,
+      -4.858884811401367,
+      -8.545428276062012,
+      -11.06527328491211
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q024",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 21.49,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p55_c1",
+      "mars_2020_launch_press_kit_p12_c1",
+      "mars_2020_launch_press_kit_p51_c1",
+      "45585_mars_2020_landing_press_kit_p7_c1",
+      "45585_mars_2020_landing_press_kit_p13_c2",
+      "mars_2020_launch_press_kit_p17_c2",
+      "mars_2020_launch_press_kit_p55_c2",
+      "45585_mars_2020_landing_press_kit_p61_c2",
+      "mars_2020_launch_press_kit_p55_c1",
+      "45585_mars_2020_landing_press_kit_p33_c1"
+    ],
+    "scores": [
+      4.237166404724121,
+      1.0867245197296143,
+      1.0692148208618164,
+      -2.625694513320923,
+      -5.9246673583984375,
+      -6.129702091217041,
+      -6.196784973144531,
+      -6.991763114929199,
+      -7.482168197631836,
+      -7.580714225769043
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q025",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.19,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p57_c2",
+      "mars_2020_launch_press_kit_p53_c1",
+      "45585_mars_2020_landing_press_kit_p57_c1",
+      "mars_2020_launch_press_kit_p6_c2",
+      "45585_mars_2020_landing_press_kit_p48_c2",
+      "mars_2020_launch_press_kit_p52_c2",
+      "mars_2020_launch_press_kit_p45_c2",
+      "45585_mars_2020_landing_press_kit_p6_c1",
+      "45585_mars_2020_landing_press_kit_p54_c1",
+      "mars_2020_launch_press_kit_p50_c2"
+    ],
+    "scores": [
+      5.791891098022461,
+      4.995941638946533,
+      -1.7629272937774658,
+      -3.3931703567504883,
+      -3.4519708156585693,
+      -3.525806188583374,
+      -3.567378044128418,
+      -3.9475231170654297,
+      -4.117845058441162,
+      -6.705140113830566
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q027",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 55.22,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p61_c2",
+      "mars_2020_launch_press_kit_p55_c2",
+      "45585_mars_2020_landing_press_kit_p61_c1",
+      "mars_2020_launch_press_kit_p55_c1",
+      "mars_2020_launch_press_kit_p12_c1",
+      "45585_mars_2020_landing_press_kit_p8_c1",
+      "45585_mars_2020_landing_press_kit_p13_c2",
+      "mars_2020_launch_press_kit_p17_c2",
+      "45585_mars_2020_landing_press_kit_p35_c2",
+      "45585_mars_2020_landing_press_kit_p14_c1"
+    ],
+    "scores": [
+      8.812599182128906,
+      8.79231071472168,
+      -1.4104337692260742,
+      -1.4893462657928467,
+      -7.136913299560547,
+      -7.506937503814697,
+      -7.839771270751953,
+      -8.21082592010498,
+      -8.378103256225586,
+      -10.701276779174805
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q029",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 21.59,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p65_c2",
+      "mars_2020_launch_press_kit_p58_c2",
+      "mars_2020_launch_press_kit_p58_c1",
+      "45586_ingenuity_landing_press_kit_p9_c1",
+      "45585_mars_2020_landing_press_kit_p10_c1",
+      "45585_mars_2020_landing_press_kit_p9_c2",
+      "45586_ingenuity_landing_press_kit_p8_c3",
+      "45586_ingenuity_landing_press_kit_p8_c2",
+      "45585_mars_2020_landing_press_kit_p9_c3",
+      "45586_ingenuity_landing_press_kit_p9_c2"
+    ],
+    "scores": [
+      7.311656951904297,
+      5.74256706237793,
+      4.967410087585449,
+      1.0786850452423096,
+      0.4462112486362457,
+      -0.6497254371643066,
+      -0.711561381816864,
+      -0.8752330541610718,
+      -1.1195183992385864,
+      -3.548936367034912
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q030",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 19.98,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p50_c1",
+      "45586_ingenuity_landing_press_kit_p24_c1",
+      "mars_2020_launch_press_kit_p8_c3",
+      "45586_ingenuity_landing_press_kit_p5_c2",
+      "mars_2020_launch_press_kit_p46_c3",
+      "45586_ingenuity_landing_press_kit_p4_c2",
+      "45586_ingenuity_landing_press_kit_p15_c3",
+      "mars_2020_launch_press_kit_p8_c2",
+      "mars_2020_launch_press_kit_p8_c1",
+      "45586_ingenuity_landing_press_kit_p4_c1"
+    ],
+    "scores": [
+      6.645076751708984,
+      6.420557975769043,
+      6.034078598022461,
+      5.993212699890137,
+      5.940178871154785,
+      4.84578275680542,
+      4.810642242431641,
+      3.2215757369995117,
+      2.1067020893096924,
+      2.051666736602783
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "3": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "5": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.16666666666666666
+      }
+    }
+  },
+  {
+    "id": "Q031",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.09,
+    "ranked": [
+      "45586_ingenuity_landing_press_kit_p5_c1",
+      "45585_mars_2020_landing_press_kit_p51_c1",
+      "mars_2020_launch_press_kit_p8_c3",
+      "45586_ingenuity_landing_press_kit_p4_c3",
+      "45586_ingenuity_landing_press_kit_p5_c2",
+      "45586_ingenuity_landing_press_kit_p4_c2",
+      "mars_2020_launch_press_kit_p7_c2",
+      "mars_2020_launch_press_kit_p9_c2",
+      "45586_ingenuity_landing_press_kit_p6_c2",
+      "mars_2020_launch_press_kit_p10_c1"
+    ],
+    "scores": [
+      1.3711731433868408,
+      -1.815976619720459,
+      -5.227038383483887,
+      -5.430798530578613,
+      -7.7470221519470215,
+      -8.22166919708252,
+      -9.20704460144043,
+      -9.350927352905273,
+      -10.068746566772461,
+      -10.16754150390625
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q032",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.66,
+    "ranked": [
+      "mars_2020_launch_press_kit_p9_c2",
+      "45586_ingenuity_landing_press_kit_p11_c1",
+      "45586_ingenuity_landing_press_kit_p3_c2",
+      "45586_ingenuity_landing_press_kit_p3_c1",
+      "mars_2020_launch_press_kit_p7_c2",
+      "mars_2020_launch_press_kit_p8_c1",
+      "45586_ingenuity_landing_press_kit_p4_c3",
+      "mars_2020_launch_press_kit_p12_c3",
+      "45586_ingenuity_landing_press_kit_p4_c2",
+      "mars_2020_launch_press_kit_p9_c3"
+    ],
+    "scores": [
+      7.699504852294922,
+      6.104484558105469,
+      -2.4549083709716797,
+      -3.108426332473755,
+      -3.722898006439209,
+      -5.2158660888671875,
+      -5.407133102416992,
+      -5.971739768981934,
+      -6.663782119750977,
+      -8.142180442810059
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q033",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.2,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p16_c3",
+      "45586_ingenuity_landing_press_kit_p18_c1",
+      "45586_ingenuity_landing_press_kit_p12_c2",
+      "mars_2020_launch_press_kit_p46_c2",
+      "45585_mars_2020_landing_press_kit_p51_c1",
+      "mars_2020_launch_press_kit_p58_c2",
+      "45586_ingenuity_landing_press_kit_p15_c1",
+      "mars_2020_launch_press_kit_p61_c1",
+      "45585_mars_2020_landing_press_kit_p69_c1",
+      "mars_2020_launch_press_kit_p9_c1"
+    ],
+    "scores": [
+      7.7874755859375,
+      7.109562873840332,
+      4.621819496154785,
+      2.3836917877197266,
+      2.1404449939727783,
+      -0.3277645409107208,
+      -0.5306869149208069,
+      -0.5336130261421204,
+      -0.8371180295944214,
+      -2.092982769012451
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q034",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 19.65,
+    "ranked": [
+      "45586_ingenuity_landing_press_kit_p15_c1",
+      "mars_2020_launch_press_kit_p19_c1",
+      "45586_ingenuity_landing_press_kit_p3_c1",
+      "45586_ingenuity_landing_press_kit_p3_c2",
+      "45586_ingenuity_landing_press_kit_p6_c1",
+      "mars_2020_launch_press_kit_p9_c3",
+      "mars_2020_launch_press_kit_p9_c2",
+      "mars_2020_launch_press_kit_p8_c1",
+      "45586_ingenuity_landing_press_kit_p4_c1",
+      "mars_2020_launch_press_kit_p7_c2"
+    ],
+    "scores": [
+      6.126258373260498,
+      1.4409229755401611,
+      0.8332265615463257,
+      -0.40865176916122437,
+      -0.8268952965736389,
+      -0.8930257558822632,
+      -1.1632702350616455,
+      -2.165142059326172,
+      -2.9573254585266113,
+      -3.8908514976501465
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q035",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.57,
+    "ranked": [
+      "mars_2020_launch_press_kit_p8_c2",
+      "mars_2020_launch_press_kit_p8_c1",
+      "mars_2020_launch_press_kit_p8_c3",
+      "45586_ingenuity_landing_press_kit_p5_c2",
+      "45586_ingenuity_landing_press_kit_p24_c1",
+      "45586_ingenuity_landing_press_kit_p4_c2",
+      "mars_2020_launch_press_kit_p7_c2",
+      "45586_ingenuity_landing_press_kit_p3_c1",
+      "mars_2020_launch_press_kit_p42_c2",
+      "mars_2020_launch_press_kit_p12_c3"
+    ],
+    "scores": [
+      -1.079740047454834,
+      -1.3561761379241943,
+      -1.6726726293563843,
+      -2.639500617980957,
+      -3.122347831726074,
+      -3.33951473236084,
+      -4.557807922363281,
+      -4.594738960266113,
+      -4.8966522216796875,
+      -6.195746421813965
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q036",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.81,
+    "ranked": [
+      "45586_ingenuity_landing_press_kit_p18_c2",
+      "45586_ingenuity_landing_press_kit_p20_c5",
+      "45586_ingenuity_landing_press_kit_p28_c1",
+      "45586_ingenuity_landing_press_kit_p5_c3",
+      "45586_ingenuity_landing_press_kit_p22_c1",
+      "mars_2020_launch_press_kit_p18_c1",
+      "45586_ingenuity_landing_press_kit_p12_c1",
+      "45585_mars_2020_landing_press_kit_p13_c3",
+      "mars_2020_launch_press_kit_p46_c2",
+      "45586_ingenuity_landing_press_kit_p24_c1"
+    ],
+    "scores": [
+      3.054625988006592,
+      0.7605593204498291,
+      0.7129576206207275,
+      -0.24863041937351227,
+      -0.36567234992980957,
+      -1.3473840951919556,
+      -2.575562000274658,
+      -3.910780429840088,
+      -4.787208557128906,
+      -7.407645225524902
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q037",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.09,
+    "ranked": [
+      "45586_ingenuity_landing_press_kit_p5_c2",
+      "45586_ingenuity_landing_press_kit_p6_c2",
+      "45586_ingenuity_landing_press_kit_p4_c2",
+      "45586_ingenuity_landing_press_kit_p19_c2",
+      "mars_2020_launch_press_kit_p8_c3",
+      "mars_2020_launch_press_kit_p10_c1",
+      "mars_2020_launch_press_kit_p8_c2",
+      "mars_2020_launch_press_kit_p8_c1",
+      "45586_ingenuity_landing_press_kit_p3_c3",
+      "45586_ingenuity_landing_press_kit_p26_c1"
+    ],
+    "scores": [
+      0.576409101486206,
+      -2.163640022277832,
+      -2.6172938346862793,
+      -3.0269088745117188,
+      -3.181489944458008,
+      -3.4445621967315674,
+      -4.220926284790039,
+      -4.919881343841553,
+      -5.779959678649902,
+      -5.934513568878174
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "3": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "5": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "10": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      }
+    }
+  },
+  {
+    "id": "Q038",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 19.96,
+    "ranked": [
+      "45586_ingenuity_landing_press_kit_p20_c4",
+      "45586_ingenuity_landing_press_kit_p27_c1",
+      "45586_ingenuity_landing_press_kit_p20_c2",
+      "45585_mars_2020_landing_press_kit_p26_c1",
+      "mars_2020_launch_press_kit_p46_c2",
+      "45586_ingenuity_landing_press_kit_p21_c1",
+      "45586_ingenuity_landing_press_kit_p19_c3",
+      "45585_mars_2020_landing_press_kit_p21_c2",
+      "45586_ingenuity_landing_press_kit_p15_c1",
+      "mars_2020_launch_press_kit_p9_c3"
+    ],
+    "scores": [
+      5.457863807678223,
+      4.0738091468811035,
+      1.6725081205368042,
+      1.663942813873291,
+      0.8812234401702881,
+      -0.6383489966392517,
+      -2.253019094467163,
+      -2.8574109077453613,
+      -3.0512027740478516,
+      -4.602680683135986
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q041",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.5,
+    "ranked": [
+      "45586_ingenuity_landing_press_kit_p22_c3",
+      "45586_ingenuity_landing_press_kit_p16_c1",
+      "45585_mars_2020_landing_press_kit_p26_c2",
+      "45585_mars_2020_landing_press_kit_p26_c1",
+      "45585_mars_2020_landing_press_kit_p25_c2",
+      "mars_2020_launch_press_kit_p28_c3",
+      "45586_ingenuity_landing_press_kit_p25_c1",
+      "45585_mars_2020_landing_press_kit_p69_c2",
+      "mars_2020_launch_press_kit_p61_c3",
+      "mars_2020_launch_press_kit_p61_c2"
+    ],
+    "scores": [
+      4.705910682678223,
+      -3.9572134017944336,
+      -4.149801254272461,
+      -4.350085735321045,
+      -5.0329084396362305,
+      -6.206316947937012,
+      -11.21461296081543,
+      -11.375717163085938,
+      -11.37733268737793,
+      -11.377721786499023
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q042",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.53,
+    "ranked": [
+      "45586_ingenuity_landing_press_kit_p22_c5",
+      "45586_ingenuity_landing_press_kit_p22_c4",
+      "45586_ingenuity_landing_press_kit_p16_c1",
+      "45586_ingenuity_landing_press_kit_p22_c3",
+      "mars_2020_launch_press_kit_p9_c3",
+      "45586_ingenuity_landing_press_kit_p19_c2",
+      "45586_ingenuity_landing_press_kit_p26_c1",
+      "mars_2020_launch_press_kit_p46_c2",
+      "45586_ingenuity_landing_press_kit_p16_c2",
+      "45586_ingenuity_landing_press_kit_p20_c1"
+    ],
+    "scores": [
+      2.7528209686279297,
+      -3.33890438079834,
+      -3.6878302097320557,
+      -3.781871795654297,
+      -4.586065769195557,
+      -5.141027450561523,
+      -5.649648189544678,
+      -6.785487651824951,
+      -7.085831642150879,
+      -9.022655487060547
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q043",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 19.78,
+    "ranked": [
+      "mars_2020_launch_press_kit_p48_c1",
+      "mars_2020_launch_press_kit_p7_c3",
+      "45586_ingenuity_landing_press_kit_p24_c1",
+      "mars_2020_launch_press_kit_p46_c1",
+      "mars_2020_launch_press_kit_p9_c2",
+      "45586_ingenuity_landing_press_kit_p4_c2",
+      "45586_ingenuity_landing_press_kit_p3_c1",
+      "45586_ingenuity_landing_press_kit_p3_c3",
+      "mars_2020_launch_press_kit_p12_c3",
+      "mars_2020_launch_press_kit_p7_c2"
+    ],
+    "scores": [
+      1.3324744701385498,
+      0.29332098364830017,
+      -1.056398630142212,
+      -1.4871258735656738,
+      -2.8271982669830322,
+      -3.2058510780334473,
+      -3.3075711727142334,
+      -3.5604186058044434,
+      -3.7958931922912598,
+      -4.195847511291504
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "3": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "5": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "10": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      }
+    }
+  },
+  {
+    "id": "Q045",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 19.37,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p51_c1",
+      "mars_2020_launch_press_kit_p46_c2",
+      "45586_ingenuity_landing_press_kit_p27_c1",
+      "mars_2020_launch_press_kit_p46_c1",
+      "45586_ingenuity_landing_press_kit_p5_c1",
+      "mars_2020_launch_press_kit_p12_c3",
+      "mars_2020_launch_press_kit_p9_c1",
+      "45586_ingenuity_landing_press_kit_p24_c1",
+      "mars_2020_launch_press_kit_p60_c2",
+      "mars_2020_launch_press_kit_p8_c2"
+    ],
+    "scores": [
+      7.316827774047852,
+      7.236888885498047,
+      7.097003936767578,
+      1.7163413763046265,
+      0.7879486083984375,
+      -0.7022122144699097,
+      -1.1996607780456543,
+      -1.523389458656311,
+      -2.9881715774536133,
+      -4.007596492767334
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q046",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.1,
+    "ranked": [
+      "45586_ingenuity_landing_press_kit_p4_c3",
+      "45586_ingenuity_landing_press_kit_p4_c2",
+      "45586_ingenuity_landing_press_kit_p18_c2",
+      "45586_ingenuity_landing_press_kit_p3_c2",
+      "45586_ingenuity_landing_press_kit_p4_c1",
+      "45586_ingenuity_landing_press_kit_p24_c1",
+      "mars_2020_launch_press_kit_p8_c1",
+      "mars_2020_launch_press_kit_p7_c2",
+      "mars_2020_launch_press_kit_p8_c2",
+      "mars_2020_launch_press_kit_p9_c2"
+    ],
+    "scores": [
+      -2.2201356887817383,
+      -2.7467973232269287,
+      -3.1751437187194824,
+      -3.7502169609069824,
+      -4.762631416320801,
+      -5.0564985275268555,
+      -5.495718479156494,
+      -5.850283622741699,
+      -6.2935099601745605,
+      -7.182100296020508
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "3": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "5": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "10": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      }
+    }
+  },
+  {
+    "id": "Q047",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.73,
+    "ranked": [
+      "45586_ingenuity_landing_press_kit_p29_c3",
+      "45585_mars_2020_landing_press_kit_p46_c1",
+      "mars_2020_launch_press_kit_p43_c1",
+      "45585_mars_2020_landing_press_kit_p45_c1",
+      "45585_mars_2020_landing_press_kit_p47_c2",
+      "mars_2020_launch_press_kit_p44_c1",
+      "45585_mars_2020_landing_press_kit_p47_c1",
+      "45586_ingenuity_landing_press_kit_p29_c2",
+      "mars_2020_launch_press_kit_p12_c2",
+      "45585_mars_2020_landing_press_kit_p31_c5"
+    ],
+    "scores": [
+      4.32307767868042,
+      4.093523025512695,
+      3.6356821060180664,
+      -7.984923362731934,
+      -8.408577919006348,
+      -8.749767303466797,
+      -8.924230575561523,
+      -9.448875427246094,
+      -10.49023151397705,
+      -11.037604331970215
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q048",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 19.92,
+    "ranked": [
+      "mars_2020_launch_press_kit_p4_c4",
+      "45586_ingenuity_landing_press_kit_p30_c1",
+      "mars_2020_launch_press_kit_p56_c1",
+      "45585_mars_2020_landing_press_kit_p63_c1",
+      "45585_mars_2020_landing_press_kit_p4_c3",
+      "45586_ingenuity_landing_press_kit_p30_c2",
+      "45585_mars_2020_landing_press_kit_p18_c3",
+      "mars_2020_launch_press_kit_p56_c2",
+      "45585_mars_2020_landing_press_kit_p64_c1",
+      "45585_mars_2020_landing_press_kit_p53_c2"
+    ],
+    "scores": [
+      9.780006408691406,
+      8.452407836914062,
+      7.808276176452637,
+      7.616860866546631,
+      0.5588513612747192,
+      0.5216730833053589,
+      0.3741370439529419,
+      0.0824950560927391,
+      -1.430694341659546,
+      -3.040788412094116
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q049",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.73,
+    "ranked": [
+      "mars_2020_launch_press_kit_p33_c1",
+      "45585_mars_2020_landing_press_kit_p32_c1",
+      "mars_2020_launch_press_kit_p37_c1",
+      "mars_2020_launch_press_kit_p7_c1",
+      "45585_mars_2020_landing_press_kit_p34_c1",
+      "45585_mars_2020_landing_press_kit_p14_c1",
+      "45585_mars_2020_landing_press_kit_p6_c2",
+      "mars_2020_launch_press_kit_p18_c2",
+      "45585_mars_2020_landing_press_kit_p25_c1",
+      "45585_mars_2020_landing_press_kit_p55_c1"
+    ],
+    "scores": [
+      6.520442962646484,
+      6.3081769943237305,
+      5.43456506729126,
+      5.424443244934082,
+      4.332313537597656,
+      3.2948999404907227,
+      2.5315752029418945,
+      2.236713171005249,
+      1.1982932090759277,
+      -0.3296741545200348
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "3": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.25
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.25
+      }
+    }
+  },
+  {
+    "id": "Q050",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 19.74,
+    "ranked": [
+      "mars_2020_launch_press_kit_p9_c1",
+      "mars_2020_launch_press_kit_p46_c2",
+      "45586_ingenuity_landing_press_kit_p3_c1",
+      "45586_ingenuity_landing_press_kit_p22_c1",
+      "45585_mars_2020_landing_press_kit_p26_c2",
+      "mars_2020_launch_press_kit_p12_c3",
+      "mars_2020_launch_press_kit_p8_c2",
+      "45586_ingenuity_landing_press_kit_p8_c3",
+      "45586_ingenuity_landing_press_kit_p16_c1",
+      "45585_mars_2020_landing_press_kit_p69_c1"
+    ],
+    "scores": [
+      8.037152290344238,
+      3.433223247528076,
+      2.1447434425354004,
+      0.9391515254974365,
+      0.7647718191146851,
+      -0.057441093027591705,
+      -1.928779125213623,
+      -1.9715921878814697,
+      -2.4853672981262207,
+      -4.331168174743652
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q052",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.21,
+    "ranked": [
+      "mars_2020_launch_press_kit_p25_c4",
+      "45585_mars_2020_landing_press_kit_p18_c2",
+      "mars_2020_launch_press_kit_p27_c2",
+      "45585_mars_2020_landing_press_kit_p20_c1",
+      "45585_mars_2020_landing_press_kit_p21_c1",
+      "45585_mars_2020_landing_press_kit_p39_c1",
+      "45586_ingenuity_landing_press_kit_p18_c2",
+      "mars_2020_launch_press_kit_p22_c3",
+      "mars_2020_launch_press_kit_p24_c1",
+      "mars_2020_launch_press_kit_p26_c1"
+    ],
+    "scores": [
+      3.1297805309295654,
+      3.03981351852417,
+      -0.4871222674846649,
+      -2.2981202602386475,
+      -3.659102439880371,
+      -4.983251571655273,
+      -6.22241735458374,
+      -6.791572570800781,
+      -9.6756591796875,
+      -10.92766284942627
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q053",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.0,
+    "ranked": [
+      "mars_2020_launch_press_kit_p27_c1",
+      "45585_mars_2020_landing_press_kit_p20_c2",
+      "45586_ingenuity_landing_press_kit_p4_c3",
+      "45585_mars_2020_landing_press_kit_p49_c1",
+      "45585_mars_2020_landing_press_kit_p18_c1",
+      "mars_2020_launch_press_kit_p25_c3",
+      "45585_mars_2020_landing_press_kit_p5_c3",
+      "mars_2020_launch_press_kit_p36_c1",
+      "45585_mars_2020_landing_press_kit_p37_c1",
+      "mars_2020_launch_press_kit_p34_c1"
+    ],
+    "scores": [
+      1.1143252849578857,
+      -2.992788791656494,
+      -9.333343505859375,
+      -9.856950759887695,
+      -10.216465950012207,
+      -10.300378799438477,
+      -10.517065048217773,
+      -10.945455551147461,
+      -11.222986221313477,
+      -11.242485046386719
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q055",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.39,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p31_c3",
+      "mars_2020_launch_press_kit_p32_c2",
+      "45585_mars_2020_landing_press_kit_p31_c2",
+      "mars_2020_launch_press_kit_p31_c1",
+      "45585_mars_2020_landing_press_kit_p5_c2",
+      "mars_2020_launch_press_kit_p32_c1",
+      "mars_2020_launch_press_kit_p53_c2",
+      "45585_mars_2020_landing_press_kit_p4_c3",
+      "mars_2020_launch_press_kit_p5_c1",
+      "45585_mars_2020_landing_press_kit_p4_c4"
+    ],
+    "scores": [
+      -4.087491512298584,
+      -4.602024555206299,
+      -7.748424530029297,
+      -7.90629768371582,
+      -10.339775085449219,
+      -10.496442794799805,
+      -11.167145729064941,
+      -11.174537658691406,
+      -11.279480934143066,
+      -11.282129287719727
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q056",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.62,
+    "ranked": [
+      "mars_2020_launch_press_kit_p37_c1",
+      "mars_2020_launch_press_kit_p18_c2",
+      "45585_mars_2020_landing_press_kit_p34_c1",
+      "45585_mars_2020_landing_press_kit_p33_c1",
+      "45585_mars_2020_landing_press_kit_p39_c1",
+      "mars_2020_launch_press_kit_p36_c2",
+      "45585_mars_2020_landing_press_kit_p32_c1",
+      "mars_2020_launch_press_kit_p33_c1",
+      "45585_mars_2020_landing_press_kit_p24_c2",
+      "45585_mars_2020_landing_press_kit_p24_c3"
+    ],
+    "scores": [
+      5.474221706390381,
+      5.436668872833252,
+      5.186418533325195,
+      2.3974313735961914,
+      -2.2323689460754395,
+      -3.346238851547241,
+      -4.476611137390137,
+      -4.687495231628418,
+      -7.2163801193237305,
+      -10.40579605102539
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q057",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.84,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p23_c4",
+      "45585_mars_2020_landing_press_kit_p23_c2",
+      "mars_2020_launch_press_kit_p41_c3",
+      "45585_mars_2020_landing_press_kit_p43_c4",
+      "45585_mars_2020_landing_press_kit_p44_c1",
+      "45585_mars_2020_landing_press_kit_p43_c1",
+      "45585_mars_2020_landing_press_kit_p71_c3",
+      "45585_mars_2020_landing_press_kit_p20_c1",
+      "mars_2020_launch_press_kit_p28_c2",
+      "mars_2020_launch_press_kit_p35_c2"
+    ],
+    "scores": [
+      4.032173156738281,
+      3.4525983333587646,
+      2.8544108867645264,
+      1.347405195236206,
+      1.1600195169448853,
+      -1.3806829452514648,
+      -4.91239070892334,
+      -6.71147346496582,
+      -9.937131881713867,
+      -10.31285285949707
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q058",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.8,
+    "ranked": [
+      "mars_2020_launch_press_kit_p44_c1",
+      "45585_mars_2020_landing_press_kit_p47_c1",
+      "45585_mars_2020_landing_press_kit_p31_c5",
+      "45585_mars_2020_landing_press_kit_p45_c1",
+      "mars_2020_launch_press_kit_p42_c1",
+      "45585_mars_2020_landing_press_kit_p47_c2",
+      "mars_2020_launch_press_kit_p44_c2",
+      "45586_ingenuity_landing_press_kit_p29_c3",
+      "mars_2020_launch_press_kit_p43_c1",
+      "45585_mars_2020_landing_press_kit_p46_c1"
+    ],
+    "scores": [
+      4.333374500274658,
+      4.312980651855469,
+      -3.2237119674682617,
+      -3.6901628971099854,
+      -4.047357559204102,
+      -7.16185188293457,
+      -7.4618239402771,
+      -8.478337287902832,
+      -9.466328620910645,
+      -10.552728652954102
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q061",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.79,
+    "ranked": [
+      "mars_2020_launch_press_kit_p53_c1",
+      "45585_mars_2020_landing_press_kit_p57_c1",
+      "45585_mars_2020_landing_press_kit_p57_c2",
+      "45585_mars_2020_landing_press_kit_p54_c1",
+      "mars_2020_launch_press_kit_p52_c2",
+      "mars_2020_launch_press_kit_p6_c2",
+      "45585_mars_2020_landing_press_kit_p48_c1",
+      "mars_2020_launch_press_kit_p47_c1",
+      "mars_2020_launch_press_kit_p45_c1",
+      "mars_2020_launch_press_kit_p46_c3"
+    ],
+    "scores": [
+      7.604069709777832,
+      5.726954460144043,
+      -2.7517995834350586,
+      -3.1822214126586914,
+      -3.7086892127990723,
+      -6.3218889236450195,
+      -7.026272296905518,
+      -7.3446173667907715,
+      -8.432428359985352,
+      -8.537361145019531
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q063",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.18,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p69_c2",
+      "mars_2020_launch_press_kit_p61_c2",
+      "45585_mars_2020_landing_press_kit_p70_c1",
+      "mars_2020_launch_press_kit_p61_c3",
+      "mars_2020_launch_press_kit_p18_c2",
+      "mars_2020_launch_press_kit_p7_c1",
+      "45585_mars_2020_landing_press_kit_p32_c1",
+      "mars_2020_launch_press_kit_p36_c2",
+      "mars_2020_launch_press_kit_p33_c1",
+      "45585_mars_2020_landing_press_kit_p34_c1"
+    ],
+    "scores": [
+      6.947607517242432,
+      6.9421162605285645,
+      3.0393011569976807,
+      1.521814227104187,
+      -10.24617862701416,
+      -10.549997329711914,
+      -10.957392692565918,
+      -11.025749206542969,
+      -11.111793518066406,
+      -11.211004257202148
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.5
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.5
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.5
+      }
+    }
+  },
+  {
+    "id": "Q065",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.7,
+    "ranked": [
+      "mars_2020_launch_press_kit_p38_c2",
+      "45585_mars_2020_landing_press_kit_p41_c1",
+      "mars_2020_launch_press_kit_p38_c1",
+      "45585_mars_2020_landing_press_kit_p40_c1",
+      "45585_mars_2020_landing_press_kit_p54_c2",
+      "mars_2020_launch_press_kit_p6_c2",
+      "45585_mars_2020_landing_press_kit_p5_c2",
+      "mars_2020_launch_press_kit_p3_c2",
+      "45585_mars_2020_landing_press_kit_p65_c2",
+      "45585_mars_2020_landing_press_kit_p53_c1"
+    ],
+    "scores": [
+      3.802168846130371,
+      3.1327688694000244,
+      0.9667000770568848,
+      0.5762172937393188,
+      -1.8977476358413696,
+      -5.810033798217773,
+      -6.728940010070801,
+      -7.50498104095459,
+      -9.248674392700195,
+      -9.46973991394043
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q066",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.68,
+    "ranked": [
+      "45586_ingenuity_landing_press_kit_p28_c1",
+      "45586_ingenuity_landing_press_kit_p20_c5",
+      "mars_2020_launch_press_kit_p18_c1",
+      "45586_ingenuity_landing_press_kit_p5_c3",
+      "45586_ingenuity_landing_press_kit_p19_c1",
+      "45586_ingenuity_landing_press_kit_p22_c1",
+      "45586_ingenuity_landing_press_kit_p18_c2",
+      "mars_2020_launch_press_kit_p46_c2",
+      "mars_2020_launch_press_kit_p8_c2",
+      "mars_2020_launch_press_kit_p9_c1"
+    ],
+    "scores": [
+      2.0404529571533203,
+      -0.6999506950378418,
+      -1.593656063079834,
+      -1.8431072235107422,
+      -1.8441736698150635,
+      -2.047809362411499,
+      -2.7163591384887695,
+      -4.537256240844727,
+      -5.318459510803223,
+      -6.278568267822266
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q067",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.68,
+    "ranked": [
+      "mars_2020_launch_press_kit_p53_c1",
+      "45585_mars_2020_landing_press_kit_p57_c1",
+      "45585_mars_2020_landing_press_kit_p57_c2",
+      "45585_mars_2020_landing_press_kit_p54_c1",
+      "mars_2020_launch_press_kit_p6_c2",
+      "45585_mars_2020_landing_press_kit_p6_c1",
+      "mars_2020_launch_press_kit_p52_c2",
+      "mars_2020_launch_press_kit_p45_c2",
+      "45585_mars_2020_landing_press_kit_p48_c2",
+      "45585_mars_2020_landing_press_kit_p48_c1"
+    ],
+    "scores": [
+      4.887271404266357,
+      1.4872486591339111,
+      -0.41936182975769043,
+      -6.062674522399902,
+      -6.108989715576172,
+      -6.180529594421387,
+      -6.333495140075684,
+      -7.902022838592529,
+      -7.994381904602051,
+      -8.380390167236328
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q068",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.35,
+    "ranked": [
+      "45586_ingenuity_landing_press_kit_p11_c1",
+      "mars_2020_launch_press_kit_p46_c2",
+      "45585_mars_2020_landing_press_kit_p51_c1",
+      "mars_2020_launch_press_kit_p46_c1",
+      "45586_ingenuity_landing_press_kit_p3_c1",
+      "mars_2020_launch_press_kit_p12_c3",
+      "mars_2020_launch_press_kit_p18_c1",
+      "mars_2020_launch_press_kit_p9_c1",
+      "mars_2020_launch_press_kit_p60_c2",
+      "mars_2020_launch_press_kit_p8_c2"
+    ],
+    "scores": [
+      3.0315897464752197,
+      -0.46159180998802185,
+      -0.7830057144165039,
+      -0.9489116668701172,
+      -1.2438603639602661,
+      -1.5403447151184082,
+      -2.0616867542266846,
+      -2.1354918479919434,
+      -2.4393529891967773,
+      -3.5363264083862305
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q070",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.86,
+    "ranked": [
+      "mars_2020_launch_press_kit_p55_c2",
+      "45585_mars_2020_landing_press_kit_p61_c2",
+      "45585_mars_2020_landing_press_kit_p61_c1",
+      "mars_2020_launch_press_kit_p55_c1",
+      "mars_2020_launch_press_kit_p12_c1",
+      "45585_mars_2020_landing_press_kit_p55_c1",
+      "45585_mars_2020_landing_press_kit_p13_c2",
+      "mars_2020_launch_press_kit_p17_c2",
+      "45585_mars_2020_landing_press_kit_p7_c1",
+      "45585_mars_2020_landing_press_kit_p14_c1"
+    ],
+    "scores": [
+      5.540204048156738,
+      5.44844913482666,
+      0.5285161733627319,
+      0.3593760132789612,
+      -1.8612935543060303,
+      -2.0649631023406982,
+      -3.9355216026306152,
+      -4.164475440979004,
+      -6.268311977386475,
+      -7.102784156799316
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 0.5
+      },
+      "5": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 0.5
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.5
+      }
+    }
+  },
+  {
+    "id": "Q071",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 18.19,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p34_c1",
+      "mars_2020_launch_press_kit_p37_c1",
+      "mars_2020_launch_press_kit_p18_c2",
+      "45585_mars_2020_landing_press_kit_p21_c2",
+      "45585_mars_2020_landing_press_kit_p38_c2",
+      "mars_2020_launch_press_kit_p35_c2",
+      "45585_mars_2020_landing_press_kit_p38_c3",
+      "45586_ingenuity_landing_press_kit_p25_c2",
+      "mars_2020_launch_press_kit_p33_c1",
+      "45585_mars_2020_landing_press_kit_p24_c3"
+    ],
+    "scores": [
+      1.5283315181732178,
+      0.8883971571922302,
+      -0.5293440222740173,
+      -0.9658113718032837,
+      -4.612812042236328,
+      -7.168821334838867,
+      -7.863935470581055,
+      -8.870994567871094,
+      -9.485393524169922,
+      -11.142179489135742
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q072",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.99,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p26_c2",
+      "45586_ingenuity_landing_press_kit_p4_c3",
+      "45586_ingenuity_landing_press_kit_p26_c1",
+      "45586_ingenuity_landing_press_kit_p5_c1",
+      "mars_2020_launch_press_kit_p9_c3",
+      "45586_ingenuity_landing_press_kit_p6_c1",
+      "45586_ingenuity_landing_press_kit_p16_c1",
+      "45586_ingenuity_landing_press_kit_p16_c2",
+      "45586_ingenuity_landing_press_kit_p4_c2",
+      "45586_ingenuity_landing_press_kit_p5_c2"
+    ],
+    "scores": [
+      2.9991865158081055,
+      -1.3724584579467773,
+      -2.087644100189209,
+      -3.1170654296875,
+      -4.42415189743042,
+      -4.9571685791015625,
+      -6.0645551681518555,
+      -6.688914775848389,
+      -7.349132537841797,
+      -7.7813873291015625
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q075",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.57,
+    "ranked": [
+      "mars_2020_launch_press_kit_p58_c2",
+      "45585_mars_2020_landing_press_kit_p65_c2",
+      "mars_2020_launch_press_kit_p46_c2",
+      "45586_ingenuity_landing_press_kit_p31_c1",
+      "mars_2020_launch_press_kit_p9_c1",
+      "mars_2020_launch_press_kit_p12_c3",
+      "45586_ingenuity_landing_press_kit_p3_c1",
+      "45585_mars_2020_landing_press_kit_p16_c3",
+      "45586_ingenuity_landing_press_kit_p3_c3",
+      "45586_ingenuity_landing_press_kit_p17_c1"
+    ],
+    "scores": [
+      6.339676856994629,
+      6.026244163513184,
+      3.4195308685302734,
+      2.4558775424957275,
+      0.7739787101745605,
+      -0.6312954425811768,
+      -0.9937743544578552,
+      -1.5077053308486938,
+      -2.342991352081299,
+      -3.212069034576416
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 0.5
+      },
+      "5": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 0.5
+      },
+      "10": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 0.5
+      }
+    }
+  },
+  {
+    "id": "Q076",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 22.18,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p15_c1",
+      "45586_ingenuity_landing_press_kit_p4_c2",
+      "mars_2020_launch_press_kit_p8_c2",
+      "45586_ingenuity_landing_press_kit_p15_c3",
+      "mars_2020_launch_press_kit_p20_c1",
+      "45586_ingenuity_landing_press_kit_p14_c1",
+      "45586_ingenuity_landing_press_kit_p13_c1",
+      "mars_2020_launch_press_kit_p20_c2",
+      "mars_2020_launch_press_kit_p18_c1",
+      "mars_2020_launch_press_kit_p46_c3"
+    ],
+    "scores": [
+      3.49886155128479,
+      2.4523000717163086,
+      2.3391778469085693,
+      0.5382516980171204,
+      -0.18583181500434875,
+      -0.46679747104644775,
+      -1.2434241771697998,
+      -1.2962907552719116,
+      -3.665663003921509,
+      -8.533974647521973
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q077",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 21.2,
+    "ranked": [
+      "mars_2020_launch_press_kit_p9_c1",
+      "45586_ingenuity_landing_press_kit_p15_c1",
+      "45586_ingenuity_landing_press_kit_p3_c1",
+      "45586_ingenuity_landing_press_kit_p5_c3",
+      "45586_ingenuity_landing_press_kit_p22_c1",
+      "45585_mars_2020_landing_press_kit_p16_c3",
+      "mars_2020_launch_press_kit_p12_c3",
+      "45586_ingenuity_landing_press_kit_p16_c1",
+      "45586_ingenuity_landing_press_kit_p22_c3",
+      "45586_ingenuity_landing_press_kit_p20_c2"
+    ],
+    "scores": [
+      2.557758331298828,
+      -0.8414144515991211,
+      -1.5987138748168945,
+      -3.263338327407837,
+      -4.256561756134033,
+      -5.603095054626465,
+      -8.223316192626953,
+      -8.978479385375977,
+      -9.639668464660645,
+      -10.82593822479248
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q079",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.93,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p49_c1",
+      "45585_mars_2020_landing_press_kit_p23_c2",
+      "45585_mars_2020_landing_press_kit_p38_c2",
+      "mars_2020_launch_press_kit_p36_c1",
+      "mars_2020_launch_press_kit_p6_c3",
+      "45585_mars_2020_landing_press_kit_p6_c2",
+      "45585_mars_2020_landing_press_kit_p43_c4",
+      "mars_2020_launch_press_kit_p12_c1",
+      "45586_ingenuity_landing_press_kit_p22_c1",
+      "45585_mars_2020_landing_press_kit_p69_c3"
+    ],
+    "scores": [
+      2.6694788932800293,
+      0.9385350346565247,
+      0.5828782320022583,
+      0.21896718442440033,
+      0.12188006937503815,
+      -1.252345323562622,
+      -1.2911937236785889,
+      -5.224245548248291,
+      -6.81660270690918,
+      -7.863934516906738
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q080",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.99,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p29_c2",
+      "mars_2020_launch_press_kit_p31_c1",
+      "45585_mars_2020_landing_press_kit_p5_c2",
+      "mars_2020_launch_press_kit_p5_c2",
+      "mars_2020_launch_press_kit_p31_c3",
+      "45585_mars_2020_landing_press_kit_p31_c3",
+      "mars_2020_launch_press_kit_p30_c2",
+      "45585_mars_2020_landing_press_kit_p61_c1",
+      "mars_2020_launch_press_kit_p32_c2",
+      "45585_mars_2020_landing_press_kit_p31_c2"
+    ],
+    "scores": [
+      3.429405450820923,
+      3.410121440887451,
+      0.22298386693000793,
+      -0.16179201006889343,
+      -2.4234261512756348,
+      -4.275825500488281,
+      -4.549550533294678,
+      -5.237713813781738,
+      -6.289344310760498,
+      -7.101869106292725
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 0.3333333333333333
+      },
+      "5": {
+        "hit": 1,
+        "recall": 0.5,
+        "complete": 0,
+        "rr": 0.3333333333333333
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.3333333333333333
+      }
+    }
+  },
+  {
+    "id": "Q081",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 19.81,
+    "ranked": [
+      "45586_ingenuity_landing_press_kit_p19_c3",
+      "45586_ingenuity_landing_press_kit_p15_c1",
+      "45585_mars_2020_landing_press_kit_p26_c2",
+      "45586_ingenuity_landing_press_kit_p3_c1",
+      "45586_ingenuity_landing_press_kit_p4_c3",
+      "mars_2020_launch_press_kit_p9_c3",
+      "mars_2020_launch_press_kit_p47_c2",
+      "45586_ingenuity_landing_press_kit_p6_c1",
+      "45586_ingenuity_landing_press_kit_p18_c1",
+      "45586_ingenuity_landing_press_kit_p16_c2"
+    ],
+    "scores": [
+      4.936304569244385,
+      4.316437721252441,
+      3.1622307300567627,
+      1.9558000564575195,
+      1.71322500705719,
+      1.2815799713134766,
+      1.233613133430481,
+      0.8653212785720825,
+      0.4189915955066681,
+      -0.34460705518722534
+    ],
+    "metrics": {
+      "1": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 1.0
+      }
+    }
+  },
+  {
+    "id": "Q082",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.1,
+    "ranked": [
+      "45586_ingenuity_landing_press_kit_p21_c2",
+      "mars_2020_launch_press_kit_p7_c3",
+      "45586_ingenuity_landing_press_kit_p3_c1",
+      "mars_2020_launch_press_kit_p48_c1",
+      "mars_2020_launch_press_kit_p46_c1",
+      "45586_ingenuity_landing_press_kit_p4_c2",
+      "45586_ingenuity_landing_press_kit_p24_c1",
+      "45586_ingenuity_landing_press_kit_p26_c1",
+      "mars_2020_launch_press_kit_p7_c2",
+      "mars_2020_launch_press_kit_p8_c1"
+    ],
+    "scores": [
+      1.4166384935379028,
+      1.3813221454620361,
+      -2.531862735748291,
+      -2.598792314529419,
+      -3.8778700828552246,
+      -3.943143606185913,
+      -4.225963115692139,
+      -5.741395473480225,
+      -6.540424346923828,
+      -7.668581008911133
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.5
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.5
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.5
+      }
+    }
+  },
+  {
+    "id": "Q085",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.14,
+    "ranked": [
+      "45586_ingenuity_landing_press_kit_p21_c1",
+      "mars_2020_launch_press_kit_p8_c1",
+      "mars_2020_launch_press_kit_p47_c2",
+      "mars_2020_launch_press_kit_p20_c2",
+      "45586_ingenuity_landing_press_kit_p4_c1",
+      "45586_ingenuity_landing_press_kit_p16_c2",
+      "mars_2020_launch_press_kit_p47_c1",
+      "mars_2020_launch_press_kit_p46_c2",
+      "45586_ingenuity_landing_press_kit_p16_c3",
+      "mars_2020_launch_press_kit_p8_c2"
+    ],
+    "scores": [
+      3.426568031311035,
+      2.2982053756713867,
+      1.758357286453247,
+      -2.4082298278808594,
+      -2.779449701309204,
+      -3.173571825027466,
+      -4.945865154266357,
+      -6.990589618682861,
+      -9.00369644165039,
+      -10.037382125854492
+    ],
+    "metrics": {
+      "1": {
+        "hit": 0,
+        "recall": 0.0,
+        "complete": 0,
+        "rr": 0
+      },
+      "3": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.3333333333333333
+      },
+      "5": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.3333333333333333
+      },
+      "10": {
+        "hit": 1,
+        "recall": 1.0,
+        "complete": 1,
+        "rr": 0.3333333333333333
+      }
+    }
+  },
+  {
+    "id": "Q086",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 19.9,
+    "ranked": [
+      "45586_ingenuity_landing_press_kit_p4_c3",
+      "45586_ingenuity_landing_press_kit_p16_c1",
+      "45586_ingenuity_landing_press_kit_p3_c2",
+      "45586_ingenuity_landing_press_kit_p26_c1",
+      "45586_ingenuity_landing_press_kit_p5_c2",
+      "45586_ingenuity_landing_press_kit_p4_c2",
+      "mars_2020_launch_press_kit_p9_c3",
+      "mars_2020_launch_press_kit_p7_c2",
+      "45586_ingenuity_landing_press_kit_p24_c1",
+      "mars_2020_launch_press_kit_p8_c1"
+    ],
+    "scores": [
+      -0.9552314281463623,
+      -0.9608259797096252,
+      -1.3281652927398682,
+      -1.430481195449829,
+      -2.4385061264038086,
+      -2.8423235416412354,
+      -3.2471981048583984,
+      -3.529780864715576,
+      -3.6702041625976562,
+      -5.622255802154541
+    ],
+    "metrics": {
+      "1": null,
+      "3": null,
+      "5": null,
+      "10": null
+    }
+  },
+  {
+    "id": "Q087",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.53,
+    "ranked": [
+      "mars_2020_launch_press_kit_p38_c2",
+      "mars_2020_launch_press_kit_p38_c1",
+      "45585_mars_2020_landing_press_kit_p41_c1",
+      "45585_mars_2020_landing_press_kit_p40_c1",
+      "45585_mars_2020_landing_press_kit_p5_c1",
+      "45585_mars_2020_landing_press_kit_p5_c2",
+      "mars_2020_launch_press_kit_p5_c2",
+      "mars_2020_launch_press_kit_p3_c2",
+      "mars_2020_launch_press_kit_p29_c1",
+      "45585_mars_2020_landing_press_kit_p5_c3"
+    ],
+    "scores": [
+      -3.167262554168701,
+      -3.458061695098877,
+      -3.5462191104888916,
+      -4.002045631408691,
+      -5.606151580810547,
+      -6.98051118850708,
+      -6.986472129821777,
+      -7.607419490814209,
+      -8.668466567993164,
+      -9.11223030090332
+    ],
+    "metrics": {
+      "1": null,
+      "3": null,
+      "5": null,
+      "10": null
+    }
+  },
+  {
+    "id": "Q088",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.16,
+    "ranked": [
+      "45586_ingenuity_landing_press_kit_p13_c1",
+      "mars_2020_launch_press_kit_p3_c1",
+      "45585_mars_2020_landing_press_kit_p38_c3",
+      "mars_2020_launch_press_kit_p35_c2",
+      "mars_2020_launch_press_kit_p27_c2",
+      "45585_mars_2020_landing_press_kit_p71_c3",
+      "mars_2020_launch_press_kit_p20_c2",
+      "45585_mars_2020_landing_press_kit_p38_c1",
+      "45585_mars_2020_landing_press_kit_p7_c2",
+      "mars_2020_launch_press_kit_p12_c1"
+    ],
+    "scores": [
+      -9.753103256225586,
+      -10.027587890625,
+      -10.620594024658203,
+      -10.643651008605957,
+      -10.852324485778809,
+      -10.873865127563477,
+      -10.998956680297852,
+      -11.075474739074707,
+      -11.19314956665039,
+      -11.225214004516602
+    ],
+    "metrics": {
+      "1": null,
+      "3": null,
+      "5": null,
+      "10": null
+    }
+  },
+  {
+    "id": "Q089",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 19.91,
+    "ranked": [
+      "45586_ingenuity_landing_press_kit_p15_c1",
+      "45586_ingenuity_landing_press_kit_p3_c1",
+      "mars_2020_launch_press_kit_p9_c3",
+      "45586_ingenuity_landing_press_kit_p21_c1",
+      "45586_ingenuity_landing_press_kit_p6_c1",
+      "45586_ingenuity_landing_press_kit_p16_c1",
+      "mars_2020_launch_press_kit_p8_c1",
+      "45586_ingenuity_landing_press_kit_p4_c2",
+      "mars_2020_launch_press_kit_p7_c2",
+      "45586_ingenuity_landing_press_kit_p26_c1"
+    ],
+    "scores": [
+      1.8064796924591064,
+      0.6899139285087585,
+      -0.9621408581733704,
+      -1.601294755935669,
+      -2.0786170959472656,
+      -2.3658361434936523,
+      -3.5079851150512695,
+      -3.5422449111938477,
+      -4.398821830749512,
+      -4.428214073181152
+    ],
+    "metrics": {
+      "1": null,
+      "3": null,
+      "5": null,
+      "10": null
+    }
+  },
+  {
+    "id": "Q090",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.98,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p4_c3",
+      "mars_2020_launch_press_kit_p56_c2",
+      "mars_2020_launch_press_kit_p5_c1",
+      "mars_2020_launch_press_kit_p4_c4",
+      "45586_ingenuity_landing_press_kit_p30_c1",
+      "45585_mars_2020_landing_press_kit_p64_c1",
+      "45585_mars_2020_landing_press_kit_p53_c2",
+      "45585_mars_2020_landing_press_kit_p18_c3",
+      "45585_mars_2020_landing_press_kit_p4_c4",
+      "45586_ingenuity_landing_press_kit_p30_c2"
+    ],
+    "scores": [
+      -2.9347798824310303,
+      -5.17413330078125,
+      -5.308703422546387,
+      -5.511884689331055,
+      -5.709874153137207,
+      -5.909128665924072,
+      -6.158381462097168,
+      -7.616825103759766,
+      -7.654971599578857,
+      -7.658262729644775
+    ],
+    "metrics": {
+      "1": null,
+      "3": null,
+      "5": null,
+      "10": null
+    }
+  },
+  {
+    "id": "Q091",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 21.84,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p31_c1",
+      "45585_mars_2020_landing_press_kit_p31_c4",
+      "45585_mars_2020_landing_press_kit_p47_c2",
+      "mars_2020_launch_press_kit_p44_c2",
+      "mars_2020_launch_press_kit_p5_c2",
+      "45585_mars_2020_landing_press_kit_p5_c2",
+      "45585_mars_2020_landing_press_kit_p47_c1",
+      "mars_2020_launch_press_kit_p44_c1",
+      "mars_2020_launch_press_kit_p3_c2",
+      "mars_2020_launch_press_kit_p33_c2"
+    ],
+    "scores": [
+      -1.4872839450836182,
+      -1.7491743564605713,
+      -3.4668595790863037,
+      -3.827261447906494,
+      -4.487247467041016,
+      -4.74725341796875,
+      -6.865620136260986,
+      -6.903499603271484,
+      -8.14439582824707,
+      -9.561203002929688
+    ],
+    "metrics": {
+      "1": null,
+      "3": null,
+      "5": null,
+      "10": null
+    }
+  },
+  {
+    "id": "Q092",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.63,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p3_c2",
+      "mars_2020_launch_press_kit_p3_c2",
+      "45585_mars_2020_landing_press_kit_p30_c2",
+      "45585_mars_2020_landing_press_kit_p3_c1",
+      "mars_2020_launch_press_kit_p6_c1",
+      "45585_mars_2020_landing_press_kit_p9_c1",
+      "45585_mars_2020_landing_press_kit_p5_c3",
+      "mars_2020_launch_press_kit_p13_c1",
+      "45585_mars_2020_landing_press_kit_p23_c3",
+      "45585_mars_2020_landing_press_kit_p65_c2"
+    ],
+    "scores": [
+      -4.64886474609375,
+      -4.6847639083862305,
+      -5.528776168823242,
+      -5.651673316955566,
+      -6.175057411193848,
+      -6.436594486236572,
+      -6.789909839630127,
+      -7.164523124694824,
+      -7.914260387420654,
+      -8.974040031433105
+    ],
+    "metrics": {
+      "1": null,
+      "3": null,
+      "5": null,
+      "10": null
+    }
+  },
+  {
+    "id": "Q093",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.9,
+    "ranked": [
+      "mars_2020_launch_press_kit_p4_c4",
+      "mars_2020_launch_press_kit_p8_c1",
+      "mars_2020_launch_press_kit_p27_c2",
+      "mars_2020_launch_press_kit_p3_c1",
+      "45585_mars_2020_landing_press_kit_p4_c3",
+      "45585_mars_2020_landing_press_kit_p18_c3",
+      "45586_ingenuity_landing_press_kit_p30_c1",
+      "45586_ingenuity_landing_press_kit_p30_c2",
+      "45586_ingenuity_landing_press_kit_p15_c2",
+      "45585_mars_2020_landing_press_kit_p5_c3"
+    ],
+    "scores": [
+      -4.174875736236572,
+      -4.806029319763184,
+      -4.905276775360107,
+      -5.374790668487549,
+      -5.42421817779541,
+      -5.464763641357422,
+      -5.698078155517578,
+      -5.8221755027771,
+      -6.785670280456543,
+      -7.5170512199401855
+    ],
+    "metrics": {
+      "1": null,
+      "3": null,
+      "5": null,
+      "10": null
+    }
+  },
+  {
+    "id": "Q094",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.47,
+    "ranked": [
+      "45585_mars_2020_landing_press_kit_p57_c2",
+      "mars_2020_launch_press_kit_p53_c1",
+      "45585_mars_2020_landing_press_kit_p57_c1",
+      "mars_2020_launch_press_kit_p6_c2",
+      "mars_2020_launch_press_kit_p45_c2",
+      "45585_mars_2020_landing_press_kit_p48_c2",
+      "45585_mars_2020_landing_press_kit_p54_c1",
+      "45585_mars_2020_landing_press_kit_p6_c1",
+      "mars_2020_launch_press_kit_p52_c2",
+      "45585_mars_2020_landing_press_kit_p48_c1"
+    ],
+    "scores": [
+      -0.9602155685424805,
+      -1.6262593269348145,
+      -3.795670986175537,
+      -5.159364700317383,
+      -5.55728816986084,
+      -5.676023960113525,
+      -5.737751007080078,
+      -5.741005897521973,
+      -6.243539810180664,
+      -7.987094879150391
+    ],
+    "metrics": {
+      "1": null,
+      "3": null,
+      "5": null,
+      "10": null
+    }
+  },
+  {
+    "id": "Q095",
+    "model": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "rerank_ms": 20.32,
+    "ranked": [
+      "45586_ingenuity_landing_press_kit_p26_c1",
+      "45586_ingenuity_landing_press_kit_p22_c2",
+      "45586_ingenuity_landing_press_kit_p16_c1",
+      "mars_2020_launch_press_kit_p8_c1",
+      "45586_ingenuity_landing_press_kit_p3_c2",
+      "45586_ingenuity_landing_press_kit_p4_c1",
+      "45586_ingenuity_landing_press_kit_p4_c2",
+      "45586_ingenuity_landing_press_kit_p24_c1",
+      "mars_2020_launch_press_kit_p7_c2",
+      "mars_2020_launch_press_kit_p46_c1"
+    ],
+    "scores": [
+      3.5048329830169678,
+      -0.10940532386302948,
+      -2.1382293701171875,
+      -3.713674306869507,
+      -4.008785724639893,
+      -4.536703109741211,
+      -5.242257595062256,
+      -5.716031074523926,
+      -6.037461280822754,
+      -6.465137004852295
+    ],
+    "metrics": {
+      "1": null,
+      "3": null,
+      "5": null,
+      "10": null
+    }
+  }
+]
