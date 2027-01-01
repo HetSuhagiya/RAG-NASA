@@ -1,0 +1,2007 @@
+[
+  {
+    "id": "Q001",
+    "category": "fact",
+    "question": "Which laboratory built the Perseverance rover?",
+    "reference_answer": "NASA’s Jet Propulsion Laboratory in Southern California.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 3,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p3_c2",
+          "anchor": "Very soon, the Perseverance rover, built at"
+        },
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 65,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p65_c2",
+          "anchor": "NASA’s Jet Propulsion Laboratory, a division of Caltech in"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q002",
+    "category": "comparison",
+    "question": "How does Perseverance collect rock differently from Curiosity?",
+    "reference_answer": "Perseverance cuts intact cores while Curiosity pulverises rock.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 5,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p5_c2",
+          "anchor": "The verification of ancient life on Mars"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 5,
+          "chunk_id": "mars_2020_launch_press_kit_p5_c2",
+          "anchor": "leg of a round trip to Mars."
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q003",
+    "category": "number",
+    "question": "How many instruments make up the science payload on Perseverance and what is their combined mass?",
+    "reference_answer": "Seven instruments, 59 kg.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 13,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p13_c2",
+          "anchor": "Payload Instruments: 130 pounds (59 kilograms) for"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 17,
+          "chunk_id": "mars_2020_launch_press_kit_p17_c2",
+          "anchor": "Payload Instruments: 130 pounds (59 kilograms) for"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q004",
+    "category": "number",
+    "question": "What steady electrical output was expected from the rover’s plutonium power source?",
+    "reference_answer": "About 110 watts.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 13,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p13_c3",
+          "anchor": "Power: Multi-Mission Radioisotope Thermoelectric Generator (MMRTG) provided"
+        },
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 40,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p40_c1",
+          "anchor": "Mission: Spacecraft Power Power The Perseverance rover requires electrical"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 17,
+          "chunk_id": "mars_2020_launch_press_kit_p17_c3",
+          "anchor": "Power: Multi-Mission Radioisotope Thermoelectric Generator (MMRTG) provided by the"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 38,
+          "chunk_id": "mars_2020_launch_press_kit_p38_c1",
+          "anchor": "Power The Perseverance rover requires electrical power to operate."
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q005",
+    "category": "number",
+    "question": "What travel distance did the July 30 launch imply for the Mars 2020 spacecraft?",
+    "reference_answer": "293 million miles or 471 million kilometres.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 14,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p14_c2",
+          "anchor": "Spacecraft’s distance to travel, Earth to Mars"
+        },
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 12,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p12_c2",
+          "anchor": "Launch: July 30, 2020, 7:50 a.m. EDT"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q006",
+    "category": "comparison",
+    "question": "How does the diameter of Mars compare with Earth and its Moon?",
+    "reference_answer": "Half Earth’s diameter and twice the Moon’s.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 15,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p15_c1",
+          "anchor": "Size: About half the diameter of Earth"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q007",
+    "category": "explanation",
+    "question": "Why do favourable Mars launch opportunities recur about every 26 months?",
+    "reference_answer": "Earth laps Mars on the inner orbit, repeating the alignment for a short trip.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 17,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p17_c1",
+          "anchor": "Why did Perseverance launch in the summer"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q008",
+    "category": "fact",
+    "question": "What hazards complicated landing in Jezero Crater?",
+    "reference_answer": "Cliffs, dunes, boulders and smaller impact craters.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 18,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p18_c3",
+          "anchor": "While all landings on Mars are difficult,"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 27,
+          "chunk_id": "mars_2020_launch_press_kit_p27_c2",
+          "anchor": "Perseverance is headed toward NASA’s biggest Martian landing challenge"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q009",
+    "category": "number",
+    "question": "What uncertainty in landing time did engineers allow for atmospheric and other factors?",
+    "reference_answer": "Plus or minus one minute.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 20,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p20_c1",
+          "anchor": "If all goes as planned, engineers expect"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q010",
+    "category": "number",
+    "question": "What was the diameter of Perseverance’s parachute?",
+    "reference_answer": "21.5 metres.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 21,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p21_c2",
+          "anchor": "The parachute, which is 70.5 feet (21.5"
+        },
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 38,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p38_c3",
+          "anchor": "Atmospheric friction will slow the entry vehicle to about"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 27,
+          "chunk_id": "mars_2020_launch_press_kit_p27_c2",
+          "anchor": "Perseverance is headed toward NASA’s biggest Martian landing challenge"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 35,
+          "chunk_id": "mars_2020_launch_press_kit_p35_c2",
+          "anchor": "Atmospheric friction will slow the entry vehicle to about"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q011",
+    "category": "number",
+    "question": "How precisely and how quickly must the Lander Vision System locate the rover?",
+    "reference_answer": "Within about 40 metres in less than ten seconds.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 22,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p22_c2",
+          "anchor": "The Lander Vision System’s job is to"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q012",
+    "category": "temporal",
+    "question": "What was the expected local solar time of touchdown at Jezero?",
+    "reference_answer": "3:53 pm local mean solar time.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 24,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p24_c1",
+          "anchor": "The rover is expected to touch down"
+        },
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 14,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p14_c2",
+          "anchor": "Spacecraft’s distance to travel, Earth to Mars"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q013",
+    "category": "number",
+    "question": "How far was Perseverance expected to move away after deploying Ingenuity?",
+    "reference_answer": "About 100 metres.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 26,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p26_c2",
+          "anchor": "After mission controllers have determined that rover"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q014",
+    "category": "number",
+    "question": "What average driving distance was Perseverance designed to cover per sol?",
+    "reference_answer": "About 200 metres.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 27,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p27_c3",
+          "anchor": "Perseverance is expected to cover more ground"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q015",
+    "category": "comparison",
+    "question": "How does the wheel shape of Perseverance differ from Curiosity’s?",
+    "reference_answer": "Slightly narrower and taller.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 30,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p30_c1",
+          "anchor": "Perseverance also has a six-wheel rocker-bogie design"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q016",
+    "category": "fact",
+    "question": "What additional source of electricity did the Mars 2020 cruise stage carry alongside the MMRTG?",
+    "reference_answer": "Solar arrays on the cruise stage.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 34,
+          "chunk_id": "mars_2020_launch_press_kit_p34_c2",
+          "anchor": "The cruise stage also has solar arrays that provide power"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q017",
+    "category": "explanation",
+    "question": "What can scientists infer by listening to SuperCam laser shots?",
+    "reference_answer": "Properties of rocks including hardness.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 35,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p35_c2",
+          "anchor": "Separately, a microphone on the SuperCam instrument"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q018",
+    "category": "explanation",
+    "question": "Why are weights carried in the back shell?",
+    "reference_answer": "They shift the centre of mass for correct flight.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 38,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p38_c2",
+          "anchor": "The back shell contains several components critical"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q019",
+    "category": "number",
+    "question": "How high can the rover’s electrical demand rise during science work?",
+    "reference_answer": "900 watts.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 41,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p41_c1",
+          "anchor": "The MMRTG also charges two lithium-ion batteries,"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 38,
+          "chunk_id": "mars_2020_launch_press_kit_p38_c2",
+          "anchor": "The MMRTG also charges two lithium-ion batteries,"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q020",
+    "category": "comparison",
+    "question": "How long should the MMRTG last relative to the prime mission?",
+    "reference_answer": "At least 14 years versus about two Earth years.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 41,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p41_c3",
+          "anchor": "The MMRTG is expected to operate for"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 39,
+          "chunk_id": "mars_2020_launch_press_kit_p39_c2",
+          "anchor": "The MMRTG is expected to operate for"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q021",
+    "category": "comparison",
+    "question": "How do the landing antennas differ in communicating directly and via orbiters?",
+    "reference_answer": "UHF via orbiters and X-band tones directly to Earth.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 43,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p43_c1",
+          "anchor": "During landing, the spacecraft switches between several"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q022",
+    "category": "temporal",
+    "question": "When was MAVEN scheduled to transmit the landing recording?",
+    "reference_answer": "Several hours after touchdown.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 44,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p44_c1",
+          "anchor": "MAVEN will provide a recording of this"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q023",
+    "category": "fact",
+    "question": "Which quantities does MEDLI2 collect on the heat shield and back shell?",
+    "reference_answer": "Temperature, pressure and heating.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 49,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p49_c1",
+          "anchor": "MEDLI2 (Mars Entry, Descent, and Landing Instrumentation"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 36,
+          "chunk_id": "mars_2020_launch_press_kit_p36_c1",
+          "anchor": "Key Engineering Payloads for Entry, Descent and Landing Technicians"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q024",
+    "category": "fact",
+    "question": "Who led Mastcam-Z and at which university?",
+    "reference_answer": "Jim Bell at Arizona State University.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 55,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p55_c1",
+          "anchor": "Mastcam-Z is a pair of next-generation science"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q025",
+    "category": "number",
+    "question": "What hourly oxygen production rate was MOXIE designed for?",
+    "reference_answer": "10 grams per hour.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 57,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p57_c2",
+          "anchor": "This set of sensors was built by"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q026",
+    "category": "misleading",
+    "question": "Why is Jezero an ideal place to find buried water ice according to the RIMFAX description?",
+    "reference_answer": "It is too warm for subsurface ice.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 59,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p59_c2",
+          "anchor": "Helps pave way for future generations of"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q027",
+    "category": "fact",
+    "question": "Which country built and tested the SuperCam calibration target assembly?",
+    "reference_answer": "Spain.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 61,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p61_c2",
+          "anchor": "SuperCam is a collaboration between Los Alamos"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q028",
+    "category": "explanation",
+    "question": "Why might carbonate-rich rocks in Jezero be useful in a search for ancient life?",
+    "reference_answer": "Carbonates can preserve fossilised signs of life on Earth.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 64,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p64_c1",
+          "anchor": "llustration of a wet Jezero Crater in"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q029",
+    "category": "fact",
+    "question": "Who was the Mars 2020 project manager at JPL in the landing press kit?",
+    "reference_answer": "John McNamee.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 65,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p65_c2",
+          "anchor": "NASA’s Jet Propulsion Laboratory, a division of"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q030",
+    "category": "explanation",
+    "question": "How does Ingenuity fly in the thin Martian atmosphere?",
+    "reference_answer": "Low mass and larger, faster-spinning rotors compensate for low density.",
+    "evidence": [
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 4,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p4_c2",
+          "anchor": "Mars has a rarefied atmosphere – just"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 8,
+          "chunk_id": "mars_2020_launch_press_kit_p8_c2",
+          "anchor": "atmosphere — just 1% of the density of our"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q031",
+    "category": "fact",
+    "question": "How would the delivery system orient Ingenuity before dropping it?",
+    "reference_answer": "Legs down.",
+    "evidence": [
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 5,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p5_c1",
+          "anchor": "Once a suitable site to deploy the"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q032",
+    "category": "fact",
+    "question": "Who submitted the name Ingenuity?",
+    "reference_answer": "Vaneeza Rupani.",
+    "evidence": [
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 11,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p11_c1",
+          "anchor": "Ingenuity Mars Helicopter, submitted by Vaneeza Rupani"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 9,
+          "chunk_id": "mars_2020_launch_press_kit_p9_c2",
+          "anchor": "Vaneeza Rupani of Northport, Alabama, originally submitted the name"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 16,
+          "chunk_id": "mars_2020_launch_press_kit_p16_c1",
+          "anchor": "Mars 2020 The overall name of the mission and"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q033",
+    "category": "fact",
+    "question": "Which rocket and launch complex carried the Mars helicopter to space?",
+    "reference_answer": "Atlas V 541 from Space Launch Complex 41.",
+    "evidence": [
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 12,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p12_c2",
+          "anchor": "Launch: July 30, 2020, 7:50 a.m. EDT"
+        },
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 16,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p16_c3",
+          "anchor": "The Mars 2020 spacecraft, with the Perseverance rover and"
+        },
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 18,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p18_c1",
+          "anchor": "The Perseverance rover, with Ingenuity attached to its belly"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q034",
+    "category": "temporal",
+    "question": "When did Ingenuity leave Florida for Mars?",
+    "reference_answer": "July 30, 2020.",
+    "evidence": [
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 15,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p15_c1",
+          "anchor": "Mission: Overview The Ingenuity Mars Helicopter and"
+        },
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 12,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p12_c2",
+          "anchor": "Launch: July 30, 2020, 7:50 a.m. EDT"
+        },
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 16,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p16_c3",
+          "anchor": "The Mars 2020 spacecraft, with the Perseverance rover and"
+        },
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 18,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p18_c1",
+          "anchor": "The Perseverance rover, with Ingenuity attached to its belly"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q035",
+    "category": "misleading",
+    "question": "Which joystick did Earth-based pilots use to fly Ingenuity in real time?",
+    "reference_answer": "None. The distance requires autonomous flight.",
+    "evidence": [
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 16,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p16_c3",
+          "anchor": "• Like the rover, the helicopter is"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 8,
+          "chunk_id": "mars_2020_launch_press_kit_p8_c2",
+          "anchor": "atmosphere — just 1% of the density of our"
+        },
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 5,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p5_c1",
+          "anchor": "Once a suitable site to deploy the helicopter is"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 47,
+          "chunk_id": "mars_2020_launch_press_kit_p47_c1",
+          "anchor": "in a fuselage just 0.45 feet by 0.54 feet"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q036",
+    "category": "number",
+    "question": "What charge level was targeted during helicopter battery top-ups on the cruise to Mars?",
+    "reference_answer": "About 35 percent.",
+    "evidence": [
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 18,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p18_c2",
+          "anchor": "Among the numerous housekeeping tasks the mission"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q037",
+    "category": "explanation",
+    "question": "Why must Ingenuity’s flight zone have visible terrain features?",
+    "reference_answer": "The navigation camera uses them to track movement.",
+    "evidence": [
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 20,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p20_c2",
+          "anchor": "• Flight zone (flattened oval): The area"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q038",
+    "category": "temporal",
+    "question": "How long was the sequence from debris shield release to helicopter deployment expected to take?",
+    "reference_answer": "Ten sols.",
+    "evidence": [
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 20,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p20_c4",
+          "anchor": "This sequence of activities, which is expected"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q039",
+    "category": "temporal",
+    "question": "How much time was allocated for helicopter commissioning once it reached the surface?",
+    "reference_answer": "About a week.",
+    "evidence": [
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 21,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p21_c1",
+          "anchor": "Once Ingenuity is deployed to the surface,"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q040",
+    "category": "explanation",
+    "question": "Why was the first experimental helicopter flight scheduled for about 11 am?",
+    "reference_answer": "Winds were expected to be lightest and battery charge adequate.",
+    "evidence": [
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 22,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p22_c1",
+          "anchor": "First Experimental Flight Test on Another World"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q041",
+    "category": "number",
+    "question": "How many sols were allocated to each flight test block?",
+    "reference_answer": "Three sols.",
+    "evidence": [
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 22,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p22_c3",
+          "anchor": "Flight tests will be divided into three-sol"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q042",
+    "category": "temporal",
+    "question": "What would determine the plans for helicopter flights four and five if time allowed?",
+    "reference_answer": "Data from the first three tests.",
+    "evidence": [
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 22,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p22_c5",
+          "anchor": "If the project timeline allows for Flight"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q043",
+    "category": "fact",
+    "question": "Which company built the rotor system and landing gear for Ingenuity?",
+    "reference_answer": "AeroVironment.",
+    "evidence": [
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 25,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p25_c1",
+          "anchor": "NASA’s Jet Propulsion Laboratory in Southern California"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q044",
+    "category": "number",
+    "question": "What maximum altitude and time aloft were anticipated for the flight tests?",
+    "reference_answer": "About five metres and no more than 90 seconds.",
+    "evidence": [
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 26,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p26_c1",
+          "anchor": "• Maximum anticipated altitude of Ingenuity during"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q045",
+    "category": "fact",
+    "question": "Which organisations designed the Mars Helicopter Delivery System?",
+    "reference_answer": "Lockheed Martin Space and JPL teams.",
+    "evidence": [
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 27,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p27_c1",
+          "anchor": "Designed collaboratively by Lockheed Martin Space in"
+        },
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 51,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p51_c1",
+          "anchor": "The Mars Helicopter Delivery System – designed"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q046",
+    "category": "misleading",
+    "question": "How often did Ingenuity need its petrol tank refilled on Mars?",
+    "reference_answer": "It used six batteries recharged daily by a solar array.",
+    "evidence": [
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 28,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p28_c1",
+          "anchor": "Mars 2020 Cruise Stage, Aeroshell, and Descent"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q047",
+    "category": "explanation",
+    "question": "How were dust and living microbes controlled in the spacecraft assembly rooms?",
+    "reference_answer": "Powerful air filters and frequent surface cleaning.",
+    "evidence": [
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 29,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p29_c3",
+          "anchor": "To meet these cleanliness standards, engineers assembled"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q048",
+    "category": "fact",
+    "question": "On which edge of Isidis Planitia is Jezero Crater?",
+    "reference_answer": "Western edge.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 4,
+          "chunk_id": "mars_2020_launch_press_kit_p4_c4",
+          "anchor": "Jezero Crater on Mars is a 28-mile-wide"
+        },
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 30,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p30_c1",
+          "anchor": "Location where Perseverance will land, with the"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q049",
+    "category": "number",
+    "question": "How many cameras are on the Perseverance rover itself according to the launch kit introduction?",
+    "reference_answer": "19.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 7,
+          "chunk_id": "mars_2020_launch_press_kit_p7_c1",
+          "anchor": "7. You will get to ride along."
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q050",
+    "category": "temporal",
+    "question": "When did JPL first demonstrate controlled helicopter flight under simulated Martian conditions?",
+    "reference_answer": "2016.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 9,
+          "chunk_id": "mars_2020_launch_press_kit_p9_c1",
+          "anchor": "Using a special space simulation chamber at"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q051",
+    "category": "temporal",
+    "question": "How long after liftoff was Mars 2020 expected to separate from its launch vehicle?",
+    "reference_answer": "Approximately 50 to 60 minutes.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 23,
+          "chunk_id": "mars_2020_launch_press_kit_p23_c2",
+          "anchor": "The spacecraft will ride into the sky"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q052",
+    "category": "number",
+    "question": "What entry speed and duration did the launch kit give for EDL?",
+    "reference_answer": "About 19500 km/h and seven minutes.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 25,
+          "chunk_id": "mars_2020_launch_press_kit_p25_c4",
+          "anchor": "The intense entry, descent and landing (EDL)"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q053",
+    "category": "explanation",
+    "question": "What was guided entry intended to achieve?",
+    "reference_answer": "Shrink the landing ellipse while compensating for atmospheric density variations.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 27,
+          "chunk_id": "mars_2020_launch_press_kit_p27_c1",
+          "anchor": "Atmospheric Entry Ten minutes before the spacecraft"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q054",
+    "category": "explanation",
+    "question": "How was Perseverance to be detached from the sky crane at touchdown?",
+    "reference_answer": "The connecting cords would be severed and the descent stage would fly away.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 28,
+          "chunk_id": "mars_2020_launch_press_kit_p28_c2",
+          "anchor": "When the descent stage determines it is"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q055",
+    "category": "number",
+    "question": "What diameter and length were specified for cylindrical rock cores?",
+    "reference_answer": "About 13 mm diameter and 60 mm long.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 32,
+          "chunk_id": "mars_2020_launch_press_kit_p32_c2",
+          "anchor": "supplemented with swift hammerlike blows to propel"
+        },
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 31,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p31_c3",
+          "anchor": "If the Perseverance science team determines rock or regolith"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q056",
+    "category": "fact",
+    "question": "How many cameras on the back shell were aimed at the parachute?",
+    "reference_answer": "Three.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 37,
+          "chunk_id": "mars_2020_launch_press_kit_p37_c1",
+          "anchor": "The entry, descent and landing color camera"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q057",
+    "category": "comparison",
+    "question": "How did the expected timing of MRO and MAVEN landing relays differ?",
+    "reference_answer": "MRO near real time and MAVEN after landing.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 41,
+          "chunk_id": "mars_2020_launch_press_kit_p41_c3",
+          "anchor": "Perseverance will communicate detailed information during landing"
+        },
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 23,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p23_c4",
+          "anchor": "NASA engineers always have backup plans, so they have"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q058",
+    "category": "explanation",
+    "question": "Why were sample handling components subject to extra cleanliness rules?",
+    "reference_answer": "Samples could return to Earth for scientific analysis.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 44,
+          "chunk_id": "mars_2020_launch_press_kit_p44_c1",
+          "anchor": "Because the samples collected by the Perseverance"
+        },
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 47,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p47_c1",
+          "anchor": "Because samples collected by the Perseverance rover"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q059",
+    "category": "misleading",
+    "question": "Which science instruments did Ingenuity carry on its experimental flights?",
+    "reference_answer": "It carried no science instruments.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 46,
+          "chunk_id": "mars_2020_launch_press_kit_p46_c1",
+          "anchor": "Weighing just about 4.0 pounds (1.8 kilograms),"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q060",
+    "category": "fact",
+    "question": "Which environmental measurements does MEDA take?",
+    "reference_answer": "Wind speed and direction, pressure, humidity, temperature and solar radiation.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 52,
+          "chunk_id": "mars_2020_launch_press_kit_p52_c1",
+          "anchor": "Principal Investigator: Jose Rodriguez Manfredi, Centro de"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q061",
+    "category": "number",
+    "question": "How much larger would MOXIE-like systems need to be for human missions?",
+    "reference_answer": "About 200 times larger.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 53,
+          "chunk_id": "mars_2020_launch_press_kit_p53_c1",
+          "anchor": "astronauts to launch themselves back to Earth."
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q062",
+    "category": "fact",
+    "question": "What is the mythological origin of the name RIMFAX?",
+    "reference_answer": "Hrímfaxi, the horse bringing night in Norse mythology.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 54,
+          "chunk_id": "mars_2020_launch_press_kit_p54_c1",
+          "anchor": "The Norwegian Defense Research Establishment (FFI) in"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q063",
+    "category": "number",
+    "question": "How many photos were returned by Mariner 4?",
+    "reference_answer": "21.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 61,
+          "chunk_id": "mars_2020_launch_press_kit_p61_c2",
+          "anchor": "July 14, 1965; returned 21 photos Zond"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q064",
+    "category": "temporal",
+    "question": "When did Mars Cube One conclude operations?",
+    "reference_answer": "February 2, 2020.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 63,
+          "chunk_id": "mars_2020_launch_press_kit_p63_c1",
+          "anchor": "Mars Cube One: U.S.; May 5, 2018;"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q065",
+    "category": "multi",
+    "question": "What are Perseverance’s steady power supply and peak science demand?",
+    "reference_answer": "About 110 W steady and 900 W peak.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 13,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p13_c3",
+          "anchor": "Power: Multi-Mission Radioisotope Thermoelectric Generator (MMRTG) provided"
+        },
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 40,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p40_c1",
+          "anchor": "Mission: Spacecraft Power Power The Perseverance rover requires electrical"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 17,
+          "chunk_id": "mars_2020_launch_press_kit_p17_c3",
+          "anchor": "Power: Multi-Mission Radioisotope Thermoelectric Generator (MMRTG) provided by the"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 38,
+          "chunk_id": "mars_2020_launch_press_kit_p38_c1",
+          "anchor": "Power The Perseverance rover requires electrical power to operate."
+        }
+      ],
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 41,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p41_c1",
+          "anchor": "The MMRTG also charges two lithium-ion batteries,"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 38,
+          "chunk_id": "mars_2020_launch_press_kit_p38_c2",
+          "anchor": "The MMRTG also charges two lithium-ion batteries,"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q066",
+    "category": "multi",
+    "question": "How does the helicopter’s cruise charging schedule compare with its solar charging schedule on Mars?",
+    "reference_answer": "Biweekly in cruise and daily on Mars.",
+    "evidence": [
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 18,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p18_c2",
+          "anchor": "Among the numerous housekeeping tasks the mission"
+        }
+      ],
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 28,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p28_c1",
+          "anchor": "Mars 2020 Cruise Stage, Aeroshell, and Descent"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q067",
+    "category": "multi",
+    "question": "What was MOXIE’s hourly production target and how much larger might a human mission system need to be?",
+    "reference_answer": "10 g of oxygen per hour and about 200 times larger.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 57,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p57_c2",
+          "anchor": "This set of sensors was built by"
+        }
+      ],
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 53,
+          "chunk_id": "mars_2020_launch_press_kit_p53_c1",
+          "anchor": "astronauts to launch themselves back to Earth."
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q068",
+    "category": "multi",
+    "question": "Who named the Mars helicopter and who built its rotors?",
+    "reference_answer": "Vaneeza Rupani and AeroVironment.",
+    "evidence": [
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 11,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p11_c1",
+          "anchor": "Ingenuity Mars Helicopter, submitted by Vaneeza Rupani"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 9,
+          "chunk_id": "mars_2020_launch_press_kit_p9_c2",
+          "anchor": "Vaneeza Rupani of Northport, Alabama, originally submitted the name"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 16,
+          "chunk_id": "mars_2020_launch_press_kit_p16_c1",
+          "anchor": "Mars 2020 The overall name of the mission and"
+        }
+      ],
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 25,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p25_c1",
+          "anchor": "NASA’s Jet Propulsion Laboratory in Southern California"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q069",
+    "category": "multi",
+    "question": "What is the accuracy goal of the Lander Vision System and how far does the sky crane lower the rover on cords?",
+    "reference_answer": "About 40 m accuracy and 7.6 m of cord descent.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 22,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p22_c2",
+          "anchor": "The Lander Vision System’s job is to"
+        }
+      ],
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 28,
+          "chunk_id": "mars_2020_launch_press_kit_p28_c2",
+          "anchor": "When the descent stage determines it is"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q070",
+    "category": "multi",
+    "question": "Who led Mastcam-Z and which country tested the SuperCam calibration target?",
+    "reference_answer": "Jim Bell and Spain.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 55,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p55_c1",
+          "anchor": "Mastcam-Z is a pair of next-generation science"
+        }
+      ],
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 61,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p61_c2",
+          "anchor": "SuperCam is a collaboration between Los Alamos"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q071",
+    "category": "multi",
+    "question": "What was the parachute diameter and how many back shell cameras watched it open?",
+    "reference_answer": "21.5 m and three cameras.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 21,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p21_c2",
+          "anchor": "The parachute, which is 70.5 feet (21.5"
+        },
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 38,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p38_c3",
+          "anchor": "Atmospheric friction will slow the entry vehicle to about"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 27,
+          "chunk_id": "mars_2020_launch_press_kit_p27_c2",
+          "anchor": "Perseverance is headed toward NASA’s biggest Martian landing challenge"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 35,
+          "chunk_id": "mars_2020_launch_press_kit_p35_c2",
+          "anchor": "Atmospheric friction will slow the entry vehicle to about"
+        }
+      ],
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 37,
+          "chunk_id": "mars_2020_launch_press_kit_p37_c1",
+          "anchor": "The entry, descent and landing color camera"
+        },
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 34,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p34_c1",
+          "anchor": "The six color, off-the-shelf cameras that capture Perseverance’s EDL"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q072",
+    "category": "multi",
+    "question": "How far would the rover retreat after deploying Ingenuity and how wide was the safety margin beyond the flight path?",
+    "reference_answer": "100 m retreat and 15 m margin.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 26,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p26_c2",
+          "anchor": "After mission controllers have determined that rover"
+        }
+      ],
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 20,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p20_c2",
+          "anchor": "• Flight zone (flattened oval): The area"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q073",
+    "category": "multi",
+    "question": "What local time was planned for Ingenuity’s first flight and what maximum duration was expected for any test?",
+    "reference_answer": "About 11 am and at most 90 seconds.",
+    "evidence": [
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 22,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p22_c1",
+          "anchor": "First Experimental Flight Test on Another World"
+        }
+      ],
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 26,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p26_c1",
+          "anchor": "• Maximum anticipated altitude of Ingenuity during"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q074",
+    "category": "multi",
+    "question": "Which instrument could hear the wind and which sensor suite measured its speed and direction?",
+    "reference_answer": "SuperCam microphone and MEDA.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 35,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p35_c2",
+          "anchor": "Separately, a microphone on the SuperCam instrument"
+        }
+      ],
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 52,
+          "chunk_id": "mars_2020_launch_press_kit_p52_c1",
+          "anchor": "Principal Investigator: Jose Rodriguez Manfredi, Centro de"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q075",
+    "category": "multi",
+    "question": "Who managed Mars 2020 at JPL and who proposed the helicopter name?",
+    "reference_answer": "John McNamee and Vaneeza Rupani.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 65,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p65_c2",
+          "anchor": "NASA’s Jet Propulsion Laboratory, a division of"
+        }
+      ],
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 11,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p11_c1",
+          "anchor": "Ingenuity Mars Helicopter, submitted by Vaneeza Rupani"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 9,
+          "chunk_id": "mars_2020_launch_press_kit_p9_c2",
+          "anchor": "Vaneeza Rupani of Northport, Alabama, originally submitted the name"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 16,
+          "chunk_id": "mars_2020_launch_press_kit_p16_c1",
+          "anchor": "Mars 2020 The overall name of the mission and"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q076",
+    "category": "multi",
+    "question": "What fraction of Earth’s gravity and atmospheric density does Mars have according to the size facts and flight discussion?",
+    "reference_answer": "About 38 percent gravity and 1 percent density.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 15,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p15_c1",
+          "anchor": "Size: About half the diameter of Earth"
+        }
+      ],
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 4,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p4_c2",
+          "anchor": "Mars has a rarefied atmosphere – just"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q077",
+    "category": "multi",
+    "question": "When was controlled flight demonstrated in the simulation chamber and when was the helicopter launched from Florida?",
+    "reference_answer": "2016 and July 30, 2020.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 9,
+          "chunk_id": "mars_2020_launch_press_kit_p9_c1",
+          "anchor": "Using a special space simulation chamber at"
+        }
+      ],
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 15,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p15_c1",
+          "anchor": "Mission: Overview The Ingenuity Mars Helicopter and"
+        },
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 12,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p12_c2",
+          "anchor": "Launch: July 30, 2020, 7:50 a.m. EDT"
+        },
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 16,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p16_c3",
+          "anchor": "The Mars 2020 spacecraft, with the Perseverance rover and"
+        },
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 18,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p18_c1",
+          "anchor": "The Perseverance rover, with Ingenuity attached to its belly"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q078",
+    "category": "multi",
+    "question": "Where did RIMFAX get its name and why is subsurface ice unlikely at Jezero?",
+    "reference_answer": "A Norse horse and temperatures that are too warm.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 54,
+          "chunk_id": "mars_2020_launch_press_kit_p54_c1",
+          "anchor": "The Norwegian Defense Research Establishment (FFI) in"
+        }
+      ],
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 59,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p59_c2",
+          "anchor": "Helps pave way for future generations of"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q079",
+    "category": "multi",
+    "question": "What did MEDLI2 measure and which orbiter was expected to relay landing data almost immediately?",
+    "reference_answer": "Temperature, pressure and heating. Mars Reconnaissance Orbiter.",
+    "evidence": [
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 49,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p49_c1",
+          "anchor": "MEDLI2 (Mars Entry, Descent, and Landing Instrumentation"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 36,
+          "chunk_id": "mars_2020_launch_press_kit_p36_c1",
+          "anchor": "Key Engineering Payloads for Entry, Descent and Landing Technicians"
+        }
+      ],
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 41,
+          "chunk_id": "mars_2020_launch_press_kit_p41_c3",
+          "anchor": "Perseverance will communicate detailed information during landing"
+        },
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 23,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p23_c2",
+          "anchor": "NASA’s Mars Reconnaissance Orbiter (MRO) will be flying overhead"
+        },
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 43,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p43_c4",
+          "anchor": "MRO launched more than 15 years ago without this"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q080",
+    "category": "multi",
+    "question": "How did the new drill differ from Curiosity’s and what was the diameter of its rock cores?",
+    "reference_answer": "Intact cores instead of pulverised rock, about 13 mm across.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 32,
+          "chunk_id": "mars_2020_launch_press_kit_p32_c2",
+          "anchor": "supplemented with swift hammerlike blows to propel"
+        },
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 31,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p31_c3",
+          "anchor": "If the Perseverance science team determines rock or regolith"
+        }
+      ],
+      [
+        {
+          "document": "45585_mars_2020_landing_press_kit.pdf",
+          "page": 5,
+          "chunk_id": "45585_mars_2020_landing_press_kit_p5_c2",
+          "anchor": "The verification of ancient life on Mars"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 5,
+          "chunk_id": "mars_2020_launch_press_kit_p5_c2",
+          "anchor": "leg of a round trip to Mars."
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q081",
+    "category": "fact",
+    "question": "Where was Perseverance supposed to wait while Ingenuity tested its flight path?",
+    "reference_answer": "Twitcher’s Point.",
+    "evidence": [
+      [
+        {
+          "document": "45586_ingenuity_landing_press_kit.pdf",
+          "page": 19,
+          "chunk_id": "45586_ingenuity_landing_press_kit_p19_c3",
+          "anchor": "activities. First, Perseverance will drop the debris"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q082",
+    "category": "number",
+    "question": "What rotor speed is listed in the launch press kit for Ingenuity?",
+    "reference_answer": "About 2400 rpm.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 18,
+          "chunk_id": "mars_2020_launch_press_kit_p18_c1",
+          "anchor": "Mass: about 4.0 pounds (1.8 kilograms) Height:"
+        },
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 7,
+          "chunk_id": "mars_2020_launch_press_kit_p7_c3",
+          "anchor": "blades arranged into two 4-foot-long (1.2-meter-long) counter-rotating rotors that"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q083",
+    "category": "temporal",
+    "question": "What landing date was fixed even if the launch date changed?",
+    "reference_answer": "February 18, 2021.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 21,
+          "chunk_id": "mars_2020_launch_press_kit_p21_c1",
+          "anchor": "Overview The Mars 2020 mission spacecraft that"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q084",
+    "category": "number",
+    "question": "How long after heat shield separation would the back shell detach?",
+    "reference_answer": "About 90 seconds.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 27,
+          "chunk_id": "mars_2020_launch_press_kit_p27_c3",
+          "anchor": "(1,512 kph). Twenty seconds after parachute deployment,"
+        }
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Q085",
+    "category": "number",
+    "question": "How cold could the nights get during helicopter operations?",
+    "reference_answer": "Minus 90 Celsius.",
+    "evidence": [
+      [
+        {
+          "document": "mars_2020_launch_press_kit.pdf",
+          "page": 47,
+          "chunk_id": "mars_2020_launch_press_kit_p47_c2",
+          "anchor": "Deploying safely to the Martian surface from"
+        }
+      ]
+    ],
+    "split": "dev"
+  },
+  {
+    "id": "Q086",
+    "category": "unanswerable",
+    "question": "How far did Ingenuity travel over its entire completed flight career?",
+    "reference_answer": null,
+    "evidence": [],
+    "split": "dev"
+  },
+  {
+    "id": "Q087",
+    "category": "unanswerable",
+    "question": "What percentage charge does Perseverance have right now?",
+    "reference_answer": null,
+    "evidence": [],
+    "split": "dev"
+  },
+  {
+    "id": "Q088",
+    "category": "unanswerable",
+    "question": "What was the measured air pressure at Gale Crater on August 25, 2026?",
+    "reference_answer": null,
+    "evidence": [],
+    "split": "dev"
+  },
+  {
+    "id": "Q089",
+    "category": "unanswerable",
+    "question": "What was the actual date of Ingenuity’s final flight?",
+    "reference_answer": null,
+    "evidence": [],
+    "split": "dev"
+  },
+  {
+    "id": "Q090",
+    "category": "unanswerable",
+    "question": "What were the results of the 2025 Jezero sediment analysis published in Nature?",
+    "reference_answer": null,
+    "evidence": [],
+    "split": "dev"
+  },
+  {
+    "id": "Q091",
+    "category": "unanswerable",
+    "question": "How many sample tubes had Perseverance sealed by December 2025?",
+    "reference_answer": null,
+    "evidence": [],
+    "split": "dev"
+  },
+  {
+    "id": "Q092",
+    "category": "unanswerable",
+    "question": "What is the latest firmware revision running on Perseverance today?",
+    "reference_answer": null,
+    "evidence": [],
+    "split": "dev"
+  },
+  {
+    "id": "Q093",
+    "category": "unanswerable",
+    "question": "What were the measured winds at Jezero on January 1, 2026?",
+    "reference_answer": null,
+    "evidence": [],
+    "split": "dev"
+  },
+  {
+    "id": "Q094",
+    "category": "unanswerable",
+    "question": "What was the final cumulative mass of oxygen produced when MOXIE operations ended?",
+    "reference_answer": null,
+    "evidence": [],
+    "split": "dev"
+  },
+  {
+    "id": "Q095",
+    "category": "unanswerable",
+    "question": "What was the actual maximum altitude Ingenuity reached on its last flight?",
+    "reference_answer": null,
+    "evidence": [],
+    "split": "dev"
+  },
+  {
+    "id": "Q096",
+    "category": "unanswerable",
+    "question": "What is the current distance between the rover and Ingenuity?",
+    "reference_answer": null,
+    "evidence": [],
+    "split": "test"
+  },
+  {
+    "id": "Q097",
+    "category": "unanswerable",
+    "question": "What is the transit depth of exoplanet Kepler-101 c?",
+    "reference_answer": null,
+    "evidence": [],
+    "split": "test"
+  },
+  {
+    "id": "Q098",
+    "category": "unanswerable",
+    "question": "What did the first laboratory on Earth to receive returned Perseverance cores discover?",
+    "reference_answer": null,
+    "evidence": [],
+    "split": "test"
+  },
+  {
+    "id": "Q099",
+    "category": "unanswerable",
+    "question": "What was the exact temperature recorded by MEDA at noon on mission sol 1200?",
+    "reference_answer": null,
+    "evidence": [],
+    "split": "test"
+  },
+  {
+    "id": "Q100",
+    "category": "unanswerable",
+    "question": "Which maintenance tasks did the Perseverance team complete last week?",
+    "reference_answer": null,
+    "evidence": [],
+    "split": "test"
+  }
+]
