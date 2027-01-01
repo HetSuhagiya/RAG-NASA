@@ -60,7 +60,7 @@ def create_chunks(text):
 
                 next_character = offsets[end][0]
 
-                if text[next_character - 1].isspace():
+                if next_character > 0 and text[next_character - 1].isspace():
                     break
 
                 end -= 1

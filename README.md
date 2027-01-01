@@ -10,7 +10,7 @@ This project implements retrieval for a retrieval-augmented generation (RAG) sys
 
 ## Run a search
 
-The [saved embeddings](Data/processed/embeddings/) are included, so you can search without reprocessing the PDFs. You need Python 3.12 and the [search script](Retrieval/semantic_search.py). The commands below use a macOS or Linux shell from the project root.
+The [saved embeddings](Data/processed/embeddings/) are included, so you can search without reprocessing the PDFs. You need Python 3.12 and the [search script](Retrieval/semantic_search.py). Run the commands from the project root.
 
 > You can [inspect the saved vectors](#trace-a-vector-to-its-source) using NumPy alone, without downloading the search model.
 
@@ -25,20 +25,39 @@ cd RAG-NASA
 
 For a new environment, run these commands once. The versions match the local Python 3.12 environment used to test search.
 
+macOS or Linux:
+
 ```bash
 python3.12 -m venv .venv312
 source .venv312/bin/activate
-python -m pip install sentence-transformers==6.3.0 torch==2.16.0 transformers==5.27.1 numpy==2.6.0
+python -m pip install -r requirements-search.txt
+```
+
+Windows PowerShell:
+
+```powershell
+py -3.12 -m venv .venv312
+.\.venv312\Scripts\Activate.ps1
+python -m pip install -r requirements-search.txt
 ```
 
 ### 2. Start the interactive prompt
+
+macOS or Linux:
 
 ```bash
 source .venv312/bin/activate
 python Retrieval/semantic_search.py
 ```
 
-The first run downloads `BAAI/bge-large-en-v1.5` unless it is already cached. Search uses Apple MPS when available and falls back to CPU. Once you see `Enter your question:`, type a question and press Enter. You can ask more questions without reloading the model. Type `exit` to quit.
+Windows PowerShell:
+
+```powershell
+.\.venv312\Scripts\Activate.ps1
+python Retrieval/semantic_search.py
+```
+
+The first run downloads `BAAI/bge-large-en-v1.5` unless it is already cached. Search uses Apple MPS when available, then CUDA, then CPU. Once you see `Enter your question:`, type a question and press Enter. You can ask more questions without reloading the model. Type `exit` to quit.
 
 ## Understand the results
 
@@ -97,10 +116,20 @@ The project has two paths through the PDFs.
 
 Use a separate environment for ingestion and PDF processing. These versions were tested with Python 3.9.6. Run the following from the repository root in a new shell. The first use of the MiniLM tokenizer requires internet access unless it is cached.
 
+macOS or Linux:
+
 ```bash
 python3.9 -m venv .venv
 source .venv/bin/activate
-python -m pip install pandas==2.3.3 numpy==2.0.2 Pillow==11.3.0 PyMuPDF==1.26.5 transformers==4.57.6
+python -m pip install -r requirements-processing.txt
+```
+
+Windows PowerShell:
+
+```powershell
+py -3.9 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements-processing.txt
 ```
 
 ## Validate the data and clean PDF text
@@ -170,8 +199,17 @@ The [374 baseline chunks](Data/processed/chunks/fixed_200/) include character of
 
 Switch back to the [Python 3.12 search environment](#1-set-up-the-search-environment) after producing new paragraph chunks.
 
+macOS or Linux:
+
 ```bash
 source .venv312/bin/activate
+python Embeddings/generate_embeddings.py
+```
+
+Windows PowerShell:
+
+```powershell
+.\.venv312\Scripts\Activate.ps1
 python Embeddings/generate_embeddings.py
 ```
 
@@ -221,6 +259,7 @@ On case-sensitive filesystems, the image, exoplanet and planetary downloaders wr
 | Symptom | What to check |
 | --- | --- |
 | Python cannot import `sentence_transformers` | Activate `.venv312` for search and embedding generation. Use `.venv` for PDF processing. |
+| Search stays on CPU on a Windows or Linux GPU machine | Confirm CUDA is available to PyTorch. Search selects MPS, then CUDA, then CPU. |
 | The model cannot load offline | Run once with internet access so the model can be cached. The saved passage vectors alone cannot encode a new question. |
 | Search reports a count mismatch or expects normalised embeddings | Restore all three [embedding files](Data/processed/embeddings/) from the same run or regenerate them together. Matching counts alone cannot detect shuffled metadata. |
 | A new PDF is missing from results | Confirm it has a corresponding [chunk file](Data/processed/chunks/), regenerate embeddings and restart the search prompt. |

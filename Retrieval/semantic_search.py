@@ -19,6 +19,22 @@ EMBEDDING_DIR = (
 
 TOP_K = 5
 
+REQUIRED_FILES = (
+    EMBEDDING_DIR / "embeddings.npy",
+    EMBEDDING_DIR / "chunks.json",
+    EMBEDDING_DIR / "embedding_config.json",
+)
+
+missing_files = [path for path in REQUIRED_FILES if not path.exists()]
+
+if missing_files:
+    missing_list = ", ".join(str(path) for path in missing_files)
+    raise FileNotFoundError(
+        "Missing embedding files: "
+        f"{missing_list}. Restore Data/processed/embeddings "
+        "or regenerate them together."
+    )
+
 
 # ============================================================
 # 2. LOAD EMBEDDINGS
@@ -69,11 +85,14 @@ print(f"Model: {config['model_name']}")
 # 3. LOAD EMBEDDING MODEL
 # ============================================================
 
-device = (
-    "mps"
-    if torch.backends.mps.is_available()
-    else "cpu"
-)
+if torch.backends.mps.is_available():
+    device = "mps"
+
+elif torch.cuda.is_available():
+    device = "cuda"
+
+else:
+    device = "cpu"
 
 
 model = SentenceTransformer(
@@ -198,7 +217,11 @@ if __name__ == "__main__":
 
     while True:
 
-        query = input("\nEnter your question: ").strip()
+        try:
+            query = input("\nEnter your question: ").strip()
+        except EOFError:
+            print()
+            break
 
         if query.lower() == "exit":
             break
