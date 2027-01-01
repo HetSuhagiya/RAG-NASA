@@ -1,4 +1,4 @@
-"""Render the saved development run as a standalone HTML report."""
+"""Render the saved development run as an HTML report and README chart."""
 from collections import defaultdict
 from html import escape
 import json
@@ -14,6 +14,32 @@ def bar(label, value, caption, color):
     return (f'<div class="row"><span>{label}</span><div class="track">'
             f'<div style="width:{value:.3%};background:{color}"></div></div>'
             f'<b>{caption}</b></div>')
+
+
+def chart(metrics, categories):
+    svg = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 492" width="840" height="492">',
+           '<rect width="840" height="492" rx="14" fill="#f5f8fc"/>',
+           '<g font-family="Arial, sans-serif" font-size="16" fill="#183047">',
+           '<text x="26" y="37" font-size="22" font-weight="bold">Evidence coverage by retrieval depth</text>',
+           '<text x="26" y="67">Share of questions with all required evidence (teal) or only part (blue)</text>']
+    for i, k in enumerate(KS):
+        y = 87 + i * 32
+        svg.append(f'<text x="26" y="{y+16}">Top {k}</text>')
+        for key, color in [(None, '#dfe6ef'), ('hit', '#88b5ef'), ('complete', '#007767')]:
+            value = mean(m[key] for m in metrics[k]) if key else 1
+            svg.append(f'<rect x="190" y="{y}" width="{500*value:.2f}" height="19" fill="{color}"/>')
+        svg.append(f'<text x="705" y="{y+16}">{value:.1%} full</text>')
+    svg.append('<text x="26" y="252" font-size="22" font-weight="bold">Questions missing evidence at Top-5</text>')
+    for i, (label, values) in enumerate(sorted(categories.items(), key=lambda pair: mean(pair[1]))):
+        y = 271 + i * 30
+        misses = len(values) - sum(values)
+        name = {"multi": "Multi-part", "number": "Numerical", "fact": "Factual"}.get(label, label.title())
+        svg.append(f'<text x="26" y="{y+15}">{escape(name)}</text>'
+                   f'<rect x="190" y="{y}" width="500" height="17" fill="#dfe6ef"/>'
+                   f'<rect x="190" y="{y}" width="{500*misses/len(values):.2f}" height="17" fill="#bf542a"/>'
+                   f'<text x="705" y="{y+15}">{misses} of {len(values)}</text>')
+    svg.append('</g></svg>')
+    (DATA / 'coverage.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
 
 
 def render():
@@ -88,6 +114,7 @@ summary{cursor:pointer;font-weight:600}code,ol{font-size:13px}p{margin:8px 0}art
                        f'{a["generation_seconds"]} s · Invalid citation IDs {a["invalid_ids"]}</details>')
     out.append('</section></html>')
     (DATA / 'report.html').write_text('\n'.join(out), encoding='utf-8')
+    chart(metrics, categories)
 
 
 if __name__ == '__main__':

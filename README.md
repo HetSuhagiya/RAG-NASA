@@ -4,9 +4,9 @@ Search NASA press kits about the Perseverance rover and Ingenuity helicopter by 
 
 **3 press kits · 168 PDF pages · 162 searchable pages · 380 passages**
 
-This project implements retrieval for a retrieval-augmented generation (RAG) system. It returns the original passages without generating an answer. The [Mars images and scientific tables](#explore-the-data) have been collected and validated separately. Search currently covers PDF text only.
+For a written answer with inline citations, [run the local RAG pipeline](#generate-a-cited-answer). It sends the five highest-ranked Qdrant passages to Qwen3 8B through Ollama. The [Mars images and scientific tables](#explore-the-data) have been collected and validated separately. Search currently covers PDF text only.
 
-[Run a search](#run-a-search) · [Understand the results](#understand-the-results) · [Explore the data](#explore-the-data) · [Rebuild the pipeline](#rebuild-the-pipeline) · [Troubleshooting](#troubleshooting)
+[Run a search](#run-a-search) · [Generate an answer](#generate-a-cited-answer) · [Evaluation graphs](#evaluation-results) · [Understand the results](#understand-the-results) · [Explore the data](#explore-the-data) · [Rebuild the pipeline](#rebuild-the-pipeline) · [Troubleshooting](#troubleshooting)
 
 ## Run a search
 
@@ -82,6 +82,34 @@ At the prompt, type a question and press Enter. You can ask follow-up questions 
 ```text
 Enter your question: How does Ingenuity fly in the thin Martian atmosphere?
 ```
+
+## Generate a cited answer
+
+First [set up Python 3.12](#1-set-up-the-search-environment) and [build the Qdrant collection](#search-with-local-qdrant). Close the search prompt with `exit` to release the local database. With Ollama running locally and `.venv312` active, run the following commands. You only need to pull the model once.
+
+```bash
+ollama pull qwen3:8b
+python -m pip install requests
+python Retrieval/rag_pipeline.py
+```
+
+Ask a question such as `How much oxygen was MOXIE designed to produce per hour?` The [RAG pipeline](Retrieval/rag_pipeline.py) sends the question and five passages to `http://localhost:11434/api/chat`. It asks Qwen to cite evidence using labels such as `[S1]` and to decline questions when the evidence is insufficient.
+
+The source list maps each citation to a PDF and page. The script flags out-of-range citation numbers. Check the passage itself to verify that it supports the claim.
+
+## Evaluation results
+
+At the default **Top-5**, Qdrant retrieved at least one labelled passage for **54 of 60** answerable development questions. It found all required evidence for **50 of 60**. Increasing the cutoff to ten passages covered three more questions in full.
+
+![Evidence coverage rises from 51.7% at Top-1 to 88.3% at Top-10. At Top-5, four of twelve multi-part questions and both misleading questions lacked complete evidence.](Data/evaluation/coverage.svg)
+
+The first graph shows how much evidence the retriever found. Grey indicates no labelled match. The second shows the share of questions missing any required evidence within each category. The misleading category has only two examples, so its rate is particularly uncertain.
+
+The [100-question dataset](Data/evaluation/golden_dataset.json) includes 70 development questions and 30 held out for later testing. Ten unsupported development questions were excluded from retrieval scores. These are preliminary results. Some equivalent sources were added after reviewing misses, and other valid passages may still be unlabelled.
+
+In the [ten-answer sample](Data/evaluation/answers.json), Qwen cited sources for all eight answerable questions and declined both unsupported questions. All citation numbers were in range. Factual accuracy and citation support still need review.
+
+[Reproduce the evaluation](Evaluation/README.md) or download the [interactive HTML report](Data/evaluation/report.html) and open it locally to inspect individual misses, answers and sources.
 
 ## Understand the results
 

@@ -1,5 +1,7 @@
 # NASA retrieval evaluation
 
+![Retrieval coverage and incomplete evidence by category](../Data/evaluation/coverage.svg)
+
 Open [the interactive report](../Data/evaluation/report.html) locally to see the graphs, missed evidence and ten Qwen answers. It works offline. The report uses the current paragraph chunks and local Qdrant collection, with the existing BGE query encoder and prompt from Retrieval.
 
 ## Reproduce the development run
@@ -12,7 +14,7 @@ python Evaluation/evaluate.py --answers
 python Evaluation/report.py
 ```
 
-Commands replace [rankings](../Data/evaluation/retrieval.json), [sample answers](../Data/evaluation/answers.json) and [the report](../Data/evaluation/report.html), respectively. Keep a copy before changing the pipeline. The answer step reuses the first five saved passages for eight selected answerable questions and two unsupported controls. It checks citation ranges only. Review claims against the cited text in [chunks.json](../Data/processed/embeddings/chunks.json).
+Commands replace [rankings](../Data/evaluation/retrieval.json), [sample answers](../Data/evaluation/answers.json) and [the report](../Data/evaluation/report.html) with its README graphs, respectively. Keep a copy before changing the pipeline. The answer step reuses the first five saved passages for eight selected answerable questions and two unsupported controls. It checks citation ranges only. Review claims against the cited text in [chunks.json](../Data/processed/embeddings/chunks.json).
 
 ## What the scores mean
 
