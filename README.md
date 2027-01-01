@@ -1,6 +1,6 @@
 # RAG-NASA
 
-Search NASA press kits about the Perseverance rover and Ingenuity helicopter by asking a question in plain English. The [command-line search](Retrieval/semantic_search.py) returns five passages with their PDF filename, page number and section. You can read the evidence in context before citing it.
+Search NASA press kits about the Perseverance rover and Ingenuity helicopter by asking a question in plain English. Choose [NumPy](#search-with-numpy) for a quick search or [Qdrant](#search-with-local-qdrant) for a persistent local vector database. Both return five passages with their PDF filename, page number and section.
 
 **3 press kits · 168 PDF pages · 162 searchable pages · 380 passages**
 
@@ -10,7 +10,12 @@ This project implements retrieval for a retrieval-augmented generation (RAG) sys
 
 ## Run a search
 
-The [saved embeddings](Data/processed/embeddings/) are included, so you can search without reprocessing the PDFs. You need Python 3.12 and the [search script](Retrieval/semantic_search.py). Run the commands from the project root.
+The repository includes [precomputed embeddings](Data/processed/embeddings/), so you can search without processing the PDFs again. Both options use Python 3.12 and the same BGE model. Run commands from the repository root.
+
+| Search method | Best for | Where passages come from | Query encoding device |
+| --- | --- | --- | --- |
+| [NumPy](Retrieval/semantic_search.py) | Trying a question immediately | Saved NumPy array and JSON metadata | Apple MPS, then CUDA, then CPU |
+| [Local Qdrant](Retrieval/qdrant_search.py) | Searching a persistent collection with text and metadata stored alongside each vector | `document_chunks` in `Data/qdrant/` | Apple MPS, then CPU |
 
 > You can [inspect the saved vectors](#trace-a-vector-to-its-source) using NumPy alone, without downloading the search model.
 
@@ -23,7 +28,7 @@ cd RAG-NASA
 
 ### 1. Set up the search environment
 
-For a new environment, run these commands once. The versions match the local Python 3.12 environment used to test search.
+Choose the commands for your platform. Both search methods use [requirements-search.txt](requirements-search.txt). The Qdrant client is installed separately in step 2.
 
 macOS or Linux:
 
@@ -41,34 +46,53 @@ py -3.12 -m venv .venv312
 python -m pip install -r requirements-search.txt
 ```
 
-### 2. Start the interactive prompt
+### 2. Choose a search method
 
-macOS or Linux:
+Keep `.venv312` active. The following commands work in either shell. On the first search, the script downloads `BAAI/bge-large-en-v1.5` unless the model is already cached. The model turns each question into a vector that can be compared with the saved passages.
+
+#### Search with NumPy
+
+For the quickest start, run the [NumPy search script](Retrieval/semantic_search.py). It reads the saved files directly.
 
 ```bash
-source .venv312/bin/activate
 python Retrieval/semantic_search.py
 ```
 
-Windows PowerShell:
+#### Search with local Qdrant
 
-```powershell
-.\.venv312\Scripts\Activate.ps1
-python Retrieval/semantic_search.py
+Install the client and build the collection once. The database runs locally without Docker, a separate server or a Qdrant API key.
+
+```bash
+python -m pip install qdrant-client==1.21.0
+python VectorDB/create_vector_db.py
 ```
 
-The first run downloads `BAAI/bge-large-en-v1.5` unless it is already cached. Search uses Apple MPS when available, then CUDA, then CPU. Once you see `Enter your question:`, type a question and press Enter. You can ask more questions without reloading the model. Type `exit` to quit.
+The [database builder](VectorDB/create_vector_db.py) reads the existing embeddings and stores them in `Data/qdrant/`. It checks vector dimensions, finite values and unique chunk IDs before writing. For the included snapshot, expect **380 stored points** and a top similarity score of **1.000000** when the builder searches for its first vector.
+
+Once you see `Database validation successful.`, start the [Qdrant search script](Retrieval/qdrant_search.py). On later runs, you only need this command after activating the environment.
+
+```bash
+python Retrieval/qdrant_search.py
+```
+
+### 3. Ask a question
+
+At the prompt, type a question and press Enter. You can ask follow-up questions without reloading the model. Each question is searched independently. Type `exit` to quit.
+
+```text
+Enter your question: How does Ingenuity fly in the thin Martian atmosphere?
+```
 
 ## Understand the results
 
-These two questions were tested against the included passages. Each link opens the source PDF. Use the listed page number if your viewer opens the cover.
+In a local test on Apple MPS, both search methods returned the same five passages in the same order for each question below. Each link opens the source PDF. Use the listed page number if your viewer opens the cover.
 
 | Question | Highest-ranked passage | What to look for |
 | --- | --- | --- |
 | How does Ingenuity fly in the thin Martian atmosphere? | [Ingenuity landing press kit, p. 4](Data/raw/pdf/45586_ingenuity_landing_press_kit.pdf#page=4) | The helicopter's low mass and large, fast-spinning rotor blades |
 | Where did Perseverance land? | [Perseverance landing press kit, p. 63](Data/raw/pdf/45585_mars_2020_landing_press_kit.pdf#page=63) | Jezero Crater and its location within Isidis Planitia |
 
-For the Ingenuity question, the first result began with this metadata.
+The first NumPy result for the Ingenuity question began with this metadata.
 
 ```text
 RANK: 1
@@ -82,15 +106,18 @@ Tokens: 188
 
 - **Similarity** measures how closely the passage matches the question. The score ranks matches and does not estimate the probability that an answer is correct. The script always returns the nearest passages, even for an unrelated question.
 - **Document and page** identify the source. Page numbers start at 1 and include the cover. The suffix `p4_c2` means the second passage on PDF page 4.
-- **Section and tokens** show where the passage belongs and its length under the chunking tokenizer. The passage text follows the metadata.
+- **Section and tokens** show where the passage belongs and how long it is. NumPy displays the MiniLM chunking count. Qdrant displays the BGE embedding count.
 
 These press kits describe the missions at the time of publication. For example, the landing kit describes Jezero Crater as the planned landing site. Use the source wording when distinguishing plans from later outcomes.
 
 ### How ranking works
 
-[semantic_search.py](Retrieval/semantic_search.py) loads the saved vectors, passage metadata and model configuration. It prefixes the question with the BGE retrieval instruction and encodes it with the same model used for the passages. Both query and passage vectors have unit length, so their dot product gives cosine similarity.
+Both scripts add the same retrieval instruction to the question, encode it with the model named in [embedding_config.json](Data/processed/embeddings/embedding_config.json) and normalise the query vector.
 
-NumPy compares the query with all 380 rows and sorts the scores from highest to lowest. No vector database or separate indexing step is needed. Change `TOP_K` in the script to adjust the number of results. The terminal reports query encoding time separately from vector search time.
+- **NumPy** computes a dot product with all 380 stored vectors. Because the vectors have unit length, these scores equal cosine similarity.
+- **Qdrant** queries the `document_chunks` collection using cosine similarity. It returns the score and the stored passage metadata, including the text and source page.
+
+Change `TOP_K` in the search script you use to adjust the result count. Both scripts report query encoding and search time separately. Qdrant also prints their sum, which excludes model loading.
 
 ## Explore the data
 
@@ -114,7 +141,7 @@ The project has two paths through the PDFs.
 | Rebuild the passages used in search | [PDF layout and paragraphs](#build-passages-from-pdf-layout) → [text embeddings](#generate-text-embeddings) → [semantic search](#run-a-search) |
 | Inspect plain-text extraction or compare chunking strategies | [Extract and clean pages](#validate-the-data-and-clean-pdf-text) → [fixed-size chunks](#compare-with-fixed-size-chunks) |
 
-Use a separate environment for ingestion and PDF processing. These versions were tested with Python 3.9.6. Run the following from the repository root in a new shell. The first use of the MiniLM tokenizer requires internet access unless it is cached.
+Use a separate environment with [requirements-processing.txt](requirements-processing.txt) for ingestion and PDF processing. These versions were tested with Python 3.9.6. Run the following from the repository root in a new shell. The first use of the MiniLM tokenizer requires internet access unless it is cached.
 
 macOS or Linux:
 
@@ -221,6 +248,14 @@ The script replaces three files in [Data/processed/embeddings/](Data/processed/e
 | [chunks.json](Data/processed/embeddings/chunks.json) | Passage text, source metadata and BGE token counts in vector row order |
 | [embedding_config.json](Data/processed/embeddings/embedding_config.json) | Model, sequence limit, batch size, device and run totals, including 54,140 content tokens |
 
+### Refresh the Qdrant collection
+
+After regenerating the embeddings, close any running search prompt. NumPy reads the new files on startup. For Qdrant, run `python VectorDB/create_vector_db.py` again before restarting search.
+
+The builder derives a stable UUID from each chunk ID. Running it twice on the same data updates matching points without duplicating them. Each point contains the vector, passage text, source metadata and embedding model name.
+
+If you removed documents or changed chunk IDs, the builder can leave old points behind. It checks the final count and reports a mismatch if extra points remain. To rebuild from scratch, close the database, move `Data/qdrant/` to a backup location and run the builder again.
+
 ## Trace a vector to its source
 
 Row `i` in the NumPy array corresponds to record `i` in the metadata. Run this example in Python from the repository root with NumPy installed to find a passage about Curiosity’s robotic arm in the Perseverance Rover section on [page 29 of the landing press kit](Data/raw/pdf/45585_mars_2020_landing_press_kit.pdf#page=29).
@@ -250,7 +285,7 @@ print(vectors[i].shape, chunk["text"][:120])
 
 ## Refresh the raw data
 
-Activate the processing environment with `source .venv/bin/activate`. Install the optional download dependencies with `python -m pip install requests lxml`. Run individual scripts from [Ingestion/](Ingestion/) only when you want to refresh a collection. For example, `python Ingestion/download_mars_weather.py` replaces the InSight CSV and raw JSON using NASA's `DEMO_KEY`. Place additional PDFs directly in [Data/raw/pdf/](Data/raw/pdf/).
+Activate the processing environment from [Rebuild the pipeline](#rebuild-the-pipeline). Run individual scripts from [Ingestion/](Ingestion/) only when you want to refresh a collection. For example, `python Ingestion/download_mars_weather.py` replaces the InSight CSV and raw JSON using NASA's `DEMO_KEY`. Place additional PDFs directly in [Data/raw/pdf/](Data/raw/pdf/).
 
 On case-sensitive filesystems, the image, exoplanet and planetary downloaders write to `data/raw/` while the checked-in files live under `Data/raw/`. Check the destination before rebuilding to avoid mixing snapshots.
 
@@ -259,8 +294,11 @@ On case-sensitive filesystems, the image, exoplanet and planetary downloaders wr
 | Symptom | What to check |
 | --- | --- |
 | Python cannot import `sentence_transformers` | Activate `.venv312` for search and embedding generation. Use `.venv` for PDF processing. |
-| Search stays on CPU on a Windows or Linux GPU machine | Confirm CUDA is available to PyTorch. Search selects MPS, then CUDA, then CPU. |
+| Search stays on CPU on a CUDA machine | The NumPy search supports CUDA when available to PyTorch. The Qdrant script currently selects MPS or CPU for query encoding. |
+| Python cannot import `qdrant_client` | In `.venv312`, run `python -m pip install qdrant-client==1.21.0`. |
+| Qdrant reports `Collection does not exist.` | Run the [database builder](VectorDB/create_vector_db.py) before starting Qdrant search. |
+| The Qdrant storage folder is locked | Close any other process using the same local database before starting the builder or search. |
 | The model cannot load offline | Run once with internet access so the model can be cached. The saved passage vectors alone cannot encode a new question. |
 | Search reports a count mismatch or expects normalised embeddings | Restore all three [embedding files](Data/processed/embeddings/) from the same run or regenerate them together. Matching counts alone cannot detect shuffled metadata. |
-| A new PDF is missing from results | Confirm it has a corresponding [chunk file](Data/processed/chunks/), regenerate embeddings and restart the search prompt. |
+| A new PDF is missing from results | Confirm it has a corresponding [chunk file](Data/processed/chunks/), regenerate embeddings and [refresh Qdrant](#refresh-the-qdrant-collection) if you use it. Restart the search prompt. |
 | A new PDF fails hierarchy extraction | Check its second page and heading styles. The [hierarchy rules](Processing/build_hierarchy.py) assume the format of these three press kits. |
